@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deutsch Hören · 德语听力逐句点读 (15-1)</title>
+  <meta name="description" content="德语听力逐句点读学习网页，支持点击任意句子精准播放、单句循环、倍速调节、盲听练习与中德双语对照。" />
+  <style>
+    :root {
+      --bg: #f7f4ee;
+      --surface: #ffffff;
+      --surface-soft: #f2ede3;
+      --ink: #1c1d1f;
+      --ink-muted: #64666b;
+      --ink-faint: #92949a;
+      --line: #e4ded2;
+      --line-strong: #cfc7b8;
+      --accent: #c84b31;
+      --accent-soft: #fdf0ec;
+      --accent-ink: #9e3520;
+      --teal: #1d6b5c;
+      --teal-soft: #ebf5f2;
+      --shadow-sm: 0 1px 2px rgba(28, 29, 31, 0.04);
+      --shadow-md: 0 8px 24px rgba(28, 29, 31, 0.06);
+      --radius: 14px;
+      --radius-sm: 9px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      --font-serif: Georgia, "Times New Roman", "Noto Serif", serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.55;
+    }
+
+    .app-shell {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 28px 20px 140px;
+    }
+
+    /* Header */
+    .masthead {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 22px;
+    }
+
+    .masthead-title h1 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 2.5vw, 2.05rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .masthead-title p {
+      margin: 5px 0 0;
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+    }
+
+    .masthead-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .pill-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 0.84rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      user-select: none;
+    }
+
+    .pill-toggle:hover {
+      border-color: var(--ink-muted);
+      background: var(--surface-soft);
+    }
+
+    .pill-toggle[aria-pressed="true"] {
+      background: var(--ink);
+      color: #fff;
+      border-color: var(--ink);
+    }
+
+    /* Track Navigation Tabs */
+    .track-nav {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .track-tab {
+      text-align: left;
+      padding: 11px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--line);
+      background: var(--surface);
+      cursor: pointer;
+      transition: all 0.16s ease;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .track-tab:hover {
+      border-color: var(--line-strong);
+      transform: translateY(-1px);
+    }
+
+    .track-tab.active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      box-shadow: 0 2px 10px rgba(200, 75, 49, 0.1);
+    }
+
+    .track-tab-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .track-tab.active .track-tab-top {
+      color: var(--accent-ink);
+    }
+
+    .track-tab-dur {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 500;
+      color: var(--ink-faint);
+    }
+
+    .track-tab-sub {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Active Track Header Card */
+    .track-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 18px;
+    }
+
+    .track-header-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .track-meta h2 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .track-meta p {
+      margin: 4px 0 0;
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+
+    .pass-switch {
+      display: inline-flex;
+      background: var(--surface-soft);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+
+    .pass-btn {
+      border: none;
+      background: transparent;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .pass-btn.active {
+      background: var(--surface);
+      color: var(--ink);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .prompt-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px dashed var(--line);
+    }
+
+    .prompt-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 11px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: var(--bg);
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .prompt-chip:hover {
+      border-color: var(--accent);
+      color: var(--ink);
+    }
+
+    .prompt-chip.playing {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent-ink);
+      font-weight: 600;
+    }
+
+    /* Sentence List */
+    .sentence-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .sentence-item {
+      position: relative;
+      display: grid;
+      grid-template-columns: 42px 1fr auto;
+      gap: 14px;
+      align-items: start;
+      padding: 15px 18px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      cursor: pointer;
+      transition: border-color 0.16s ease, box-shadow 0.16s ease, transform 0.12s ease, background 0.16s ease;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .sentence-item:hover {
+      border-color: var(--line-strong);
+      box-shadow: var(--shadow-md);
+      transform: translateY(-1px);
+    }
+
+    .sentence-item.playing {
+      border-color: var(--accent);
+      background: #fffaf8;
+      box-shadow: 0 6px 22px rgba(200, 75, 49, 0.11);
+    }
+
+    .sentence-item.played {
+      border-left: 3px solid var(--teal);
+    }
+
+    .sentence-item.playing.played {
+      border-left: 3px solid var(--accent);
+    }
+
+    .sentence-index-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid var(--line);
+      background: var(--surface-soft);
+      color: var(--ink-muted);
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+      transition: all 0.15s ease;
+    }
+
+    .sentence-item:hover .sentence-index-btn {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .sentence-item.playing .sentence-index-btn {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .sentence-body {
+      min-width: 0;
+    }
+
+    .sentence-de {
+      font-size: 1.07rem;
+      font-weight: 500;
+      color: var(--ink);
+      line-height: 1.55;
+      transition: filter 0.2s ease;
+    }
+
+    .blind-mode .sentence-item:not(.revealed):not(.playing) .sentence-de {
+      filter: blur(6px);
+      user-select: none;
+    }
+
+    .blind-mode .sentence-item:not(.revealed):not(.playing):hover .sentence-de {
+      filter: blur(4px);
+    }
+
+    .sentence-zh {
+      margin-top: 5px;
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+      line-height: 1.5;
+    }
+
+    .hide-zh .sentence-zh {
+      display: none;
+    }
+
+    .sentence-side {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .time-badge {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--ink-faint);
+      background: var(--bg);
+      padding: 3px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--line);
+      white-space: nowrap;
+    }
+
+    .sentence-item.playing .time-badge {
+      color: var(--accent-ink);
+      border-color: rgba(200, 75, 49, 0.3);
+      background: var(--accent-soft);
+    }
+
+    .reveal-btn {
+      display: none;
+      font-size: 0.75rem;
+      padding: 2px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--line-strong);
+      background: var(--surface);
+      color: var(--ink-muted);
+      cursor: pointer;
+    }
+
+    .blind-mode .reveal-btn {
+      display: inline-block;
+    }
+
+    /* Sticky Bottom Player Bar */
+    .player-dock {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-top: 1px solid var(--line);
+      box-shadow: 0 -6px 24px rgba(28, 29, 31, 0.06);
+      z-index: 40;
+    }
+
+    .player-inner {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 12px 20px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .progress-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .time-readout {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      min-width: 44px;
+    }
+
+    .time-readout.end {
+      text-align: right;
+    }
+
+    input[type="range"].seek-slider {
+      flex: 1;
+      accent-color: var(--accent);
+      cursor: pointer;
+      height: 5px;
+    }
+
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .transport-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .ctrl-btn {
+      border: 1px solid var(--line-strong);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 9px;
+      padding: 7px 12px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.14s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .ctrl-btn:hover {
+      background: var(--surface-soft);
+    }
+
+    .ctrl-btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+      padding: 8px 16px;
+    }
+
+    .ctrl-btn.primary:hover {
+      background: var(--accent-ink);
+      border-color: var(--accent-ink);
+    }
+
+    .ctrl-btn.active {
+      background: var(--teal-soft);
+      border-color: var(--teal);
+      color: var(--teal);
+    }
+
+    .speed-group {
+      display: inline-flex;
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      overflow: hidden;
+      background: var(--bg);
+    }
+
+    .speed-btn {
+      border: none;
+      background: transparent;
+      padding: 6px 10px;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      cursor: pointer;
+    }
+
+    .speed-btn.active {
+      background: var(--ink);
+      color: #fff;
+    }
+
+    .shortcut-hint {
+      font-size: 0.76rem;
+      color: var(--ink-faint);
+    }
+
+    @media (max-width: 680px) {
+      .sentence-item {
+        grid-template-columns: 36px 1fr;
+        padding: 13px 14px;
+        gap: 10px;
+      }
+      .sentence-side {
+        grid-column: 2;
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-start;
+      }
+      .shortcut-hint {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell" id="appShell">
+    <header class="masthead">
+      <div class="masthead-title">
+        <h1>Deutsch Hören · 德语听力逐句点读</h1>
+        <p>Goethe B1 听力训练 (15-1) · 点击任意句子立即精听，支持第1/2遍切换、单句循环与盲听练习</p>
+      </div>
+      <div class="masthead-actions">
+        <button class="pill-toggle" id="toggleZhBtn" aria-pressed="true" type="button">显示中文翻译</button>
+        <button class="pill-toggle" id="toggleBlindBtn" aria-pressed="false" type="button">盲听遮罩</button>
+      </div>
+    </header>
+
+    <nav class="track-nav" id="trackNav" aria-label="音频选择"></nav>
+
+    <section class="track-card" aria-live="polite">
+      <div class="track-header-row">
+        <div class="track-meta">
+          <h2 id="trackTitle"></h2>
+          <p id="trackSubtitle"></p>
+        </div>
+        <div class="pass-switch" role="group" aria-label="朗读遍数选择">
+          <button class="pass-btn active" data-pass="p1" type="button">第 1 遍音频</button>
+          <button class="pass-btn" data-pass="p2" type="button">第 2 遍音频</button>
+        </div>
+      </div>
+      <div class="prompt-strip" id="promptStrip"></div>
+    </section>
+
+    <main class="sentence-list" id="sentenceList"></main>
+  </div>
+
+  <footer class="player-dock">
+    <div class="player-inner">
+      <div class="progress-row">
+        <span class="time-readout" id="curTime">0:00</span>
+        <input type="range" class="seek-slider" id="seekSlider" min="0" max="100" step="0.05" value="0" aria-label="播放进度" />
+        <span class="time-readout end" id="durTime">0:00</span>
+      </div>
+      <div class="controls-row">
+        <div class="transport-group">
+          <button class="ctrl-btn" id="prevSentBtn" type="button" title="上一句 (↑)">上一句</button>
+          <button class="ctrl-btn primary" id="playPauseBtn" type="button" title="播放/暂停 (Space)">▶ 播放全文</button>
+          <button class="ctrl-btn" id="nextSentBtn" type="button" title="下一句 (↓)">下一句</button>
+          <button class="ctrl-btn" id="loopBtn" type="button" aria-pressed="false" title="单句循环 (L)">单句循环</button>
+          <button class="ctrl-btn" id="autoNextBtn" type="button" aria-pressed="false" title="点读后自动连读下一句">连读</button>
+        </div>
+        <div class="transport-group">
+          <span class="shortcut-hint">快捷键: Space 播放 · ↑/↓ 切句 · R 重听 · L 循环</span>
+          <div class="speed-group" role="group" aria-label="倍速控制">
+            <button class="speed-btn" data-rate="0.75" type="button">0.75×</button>
+            <button class="speed-btn" data-rate="0.85" type="button">0.85×</button>
+            <button class="speed-btn active" data-rate="1" type="button">1.0×</button>
+            <button class="speed-btn" data-rate="1.15" type="button">1.15×</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <audio id="audioPlayer" preload="metadata"></audio>
+
+  <script>
+    const TRACKS = [{"id": "beispiel", "file": "15-1_Beispiel.mp3", "badge": "Beispiel", "title": "Automatische Telefonauskunft — Firma Günthert", "subtitle": "示例 · 自动电话语音通知", "duration": 67.2, "intro": {"de": "Sie hören eine automatische Telefonauskunft.", "zh": "您将听到一则自动电话语音通知。", "start": 0.0, "end": 2.86}, "repeat": {"de": "Sie hören jetzt den Text noch einmal.", "zh": "现在您将再听一遍这段录音。", "start": 33.77, "end": 36.32}, "sentences": [{"index": 1, "de": "Herzlich willkommen bei der Firma Günthert.", "zh": "诚挚欢迎致电 Günthert 公司。", "p1": {"start": 8.24, "end": 10.77}, "p2": {"start": 41.96, "end": 44.37}}, {"index": 2, "de": "Leider rufen Sie außerhalb unserer Geschäftszeiten an.", "zh": "很抱歉，您是在我们的营业时间之外来电。", "p1": {"start": 10.94, "end": 13.6}, "p2": {"start": 44.55, "end": 47.21}}, {"index": 3, "de": "Diese sind montags bis donnerstags von 9 bis 20 Uhr, freitags von 9 bis 19 Uhr.", "zh": "我们的营业时间为周一至周四 9:00 至 20:00，周五 9:00 至 19:00。", "p1": {"start": 14.01, "end": 19.8}, "p2": {"start": 47.62, "end": 53.41}}, {"index": 4, "de": "Sie haben jedoch die Möglichkeit, nach dem Signalton Ihren Namen und Ihre Telefonnummer zu hinterlassen.", "zh": "不过，您可以在提示音后留下您的姓名和电话号码。", "p1": {"start": 20.28, "end": 25.43}, "p2": {"start": 53.89, "end": 59.04}}, {"index": 5, "de": "Wir werden uns schnellstmöglich bei Ihnen melden.", "zh": "我们会尽快与您联系。", "p1": {"start": 25.66, "end": 28.43}, "p2": {"start": 59.27, "end": 62.05}}, {"index": 6, "de": "Besuchen Sie uns auch im Internet unter www.guenthert.de.", "zh": "也欢迎访问我们的网站 www.guenthert.de。", "p1": {"start": 28.62, "end": 33.27}, "p2": {"start": 62.23, "end": 66.46}}]}, {"id": "text1", "file": "15-1_Text1.mp3", "badge": "Text 1", "title": "Durchsage im Radio — Kinderreisepass in Österreich", "subtitle": "短文 1 · 广播通知：奥地利儿童护照新规", "duration": 121.8, "intro": {"de": "Sie hören eine Durchsage im Radio.", "zh": "您将听到一则广播通知。", "start": 0.0, "end": 2.53}, "repeat": {"de": "Sie hören jetzt den Text noch einmal.", "zh": "现在您将再听一遍这段录音。", "start": 61.3, "end": 63.73}, "sentences": [{"index": 1, "de": "Zum Abschluss unseres wöchentlichen Reisekuriers möchten wir Ihnen noch einen wichtigen Hinweis geben.", "zh": "在本期每周旅游快讯的最后，我们想再为您提供一条重要提示。", "p1": {"start": 4.01, "end": 9.19}, "p2": {"start": 64.77, "end": 69.96}}, {"index": 2, "de": "Wie vom Innenministerium beschlossen, benötigen ab 15. Juni Buben und Mädchen in Österreich schon ab der Geburt bei Auslandsreisen einen eigenen Reisepass.", "zh": "根据内政部的决定，自 6 月 15 日起，奥地利的男孩和女孩从出生起在出国旅行时就需要拥有自己的护照。", "p1": {"start": 9.65, "end": 20.05}, "p2": {"start": 70.41, "end": 80.74}}, {"index": 3, "de": "Es handelt sich dabei um eine Maßnahme gegen den weltweiten Kinderschmuggel.", "zh": "这是一项打击全球拐卖儿童行为的举措。", "p1": {"start": 20.31, "end": 24.51}, "p2": {"start": 80.74, "end": 85.31}}, {"index": 4, "de": "Der Ansturm auf die Passämter hat bereits eingesetzt, doch werden noch rund 1,2 Millionen Kinder einen eigenen Pass benötigen, wenn sie heuer im Sommerurlaub ins Ausland reisen wollen.", "zh": "护照办理处已经迎来了办证高峰，如果孩子们今年暑假想要出国旅游，仍将有约 120 万名儿童需要办理个人护照。", "p1": {"start": 24.73, "end": 35.72}, "p2": {"start": 85.49, "end": 96.48}}, {"index": 5, "de": "Wer keinen Pass hat, wird am Flughafen zurückgewiesen und darf nicht an Bord der Maschine.", "zh": "没有护照的人将在机场被拒绝登机，无法搭乘航班。", "p1": {"start": 36.13, "end": 41.42}, "p2": {"start": 96.9, "end": 102.18}}, {"index": 6, "de": "Für Babys bis zwei Jahre ist das Dokument gratis.", "zh": "两岁以下的婴儿可免费办理该证件。", "p1": {"start": 41.87, "end": 44.99}, "p2": {"start": 102.63, "end": 105.75}}, {"index": 7, "de": "Von zwei bis zwölf Jahre sind 30 Euro fällig.", "zh": "两岁至十二岁需缴纳 30 欧元。", "p1": {"start": 45.0, "end": 48.75}, "p2": {"start": 105.78, "end": 109.26}}, {"index": 8, "de": "Für ältere Kinder sind 75,90 Euro zu zahlen.", "zh": "年龄更大的儿童需支付 75.90 欧元。", "p1": {"start": 48.98, "end": 53.31}, "p2": {"start": 109.26, "end": 113.69}}, {"index": 9, "de": "Sollten Sie also eine Reise ins Ausland planen, kümmern Sie sich rechtzeitig um Beantragung des Reisepasses für Ihren Nachwuchs.", "zh": "因此，如果您计划出国旅行，请及时为您的孩子申请办理护照。", "p1": {"start": 53.43, "end": 60.45}, "p2": {"start": 114.28, "end": 121.11}}]}, {"id": "text2", "file": "15-1_Text2.mp3", "badge": "Text 2", "title": "Automatische Telefonauskunft — Handelsblatt Hotline", "subtitle": "短文 2 · 自动电话语音：《商报》热线与在线语言课程", "duration": 131.4, "intro": {"de": "Sie hören eine automatische Telefonauskunft.", "zh": "您将听到一则自动电话语音通知。", "start": 0.02, "end": 3.05}, "repeat": {"de": "Sie hören jetzt den Text noch einmal.", "zh": "现在您将再听一遍这段录音。", "start": 66.17, "end": 68.64}, "sentences": [{"index": 1, "de": "Sie sind mit der Hotline des Handelsblatts verbunden.", "zh": "您已接通《商报》（Handelsblatt）服务热线。", "p1": {"start": 8.25, "end": 11.09}, "p2": {"start": 73.89, "end": 76.73}}, {"index": 2, "de": "Wenn Sie eine Anzeige aufgeben wollen, wählen Sie die 1, Anzeigenschluss jeden Freitag, 15 Uhr.", "zh": "如果您想刊登广告，请按 1，广告截稿时间为每周五 15 点。", "p1": {"start": 11.58, "end": 17.78}, "p2": {"start": 77.22, "end": 83.42}}, {"index": 3, "de": "Wenn Sie sich über das Angebot unseres Online-Sprachkurses informieren wollen, wählen Sie die 2, das Angebot gilt nur bis zum Letzten des Monats.", "zh": "如果您想了解我们的在线语言课程优惠，请按 2，该优惠仅截至本月底。", "p1": {"start": 18.62, "end": 27.98}, "p2": {"start": 84.26, "end": 93.63}}, {"index": 4, "de": "Wollen Sie mit dem Sekretariat verbunden werden, wählen Sie die 3 oder warten Sie bitte.", "zh": "如果您想转接至秘书处，请按 3 或请稍候。", "p1": {"start": 28.24, "end": 33.8}, "p2": {"start": 93.77, "end": 99.44}}, {"index": 5, "de": "Sichern Sie sich jetzt Ihre Karriere am Arbeitsplatz.", "zh": "现在就为您的职场发展做好保障。", "p1": {"start": 35.3, "end": 38.47}, "p2": {"start": 100.94, "end": 104.1}}, {"index": 6, "de": "Wir bieten Ihnen den Online-Sprachkurs „WebPass Business English“, die flexible Alternative zum Privatunterricht, für 3 Monate und zum Preis von nur 99 Euro.", "zh": "我们为您提供在线语言课程“WebPass Business English”，作为一对一私教的灵活替代方案，为期 3 个月，价格仅需 99 欧元。", "p1": {"start": 38.8, "end": 50.78}, "p2": {"start": 104.44, "end": 116.42}}, {"index": 7, "de": "Bestellung unter www.handelsblatt-shop.com oder telefonisch unter 800-302-056.", "zh": "订购请访问 www.handelsblatt-shop.com，或致电 800-302-056。", "p1": {"start": 51.38, "end": 60.84}, "p2": {"start": 116.5, "end": 126.53}}, {"index": 8, "de": "Ich wiederhole: www.handelsblatt-shop.com.", "zh": "我重复一遍：www.handelsblatt-shop.com。", "p1": {"start": 60.9, "end": 66.09}, "p2": {"start": 126.74, "end": 130.64}}]}, {"id": "text3", "file": "15-1_Text3.mp3", "badge": "Text 3", "title": "Wetterbericht im Radio — Berlin & Wochenende", "subtitle": "短文 3 · 广播天气预报：柏林及周末天气", "duration": 118.8, "intro": {"de": "Sie hören den Wetterbericht im Radio.", "zh": "您将听到一则广播天气预报。", "start": 0.0, "end": 2.57}, "repeat": {"de": "Sie hören jetzt den Text noch einmal.", "zh": "现在您将再听一遍这段录音。", "start": 59.9, "end": 62.36}, "sentences": [{"index": 1, "de": "Guten Abend, meine Damen und Herren.", "zh": "女士们、先生们，晚上好。", "p1": {"start": 3.96, "end": 5.81}, "p2": {"start": 63.63, "end": 65.77}}, {"index": 2, "de": "Hören Sie jetzt das Wetter in Berlin für morgen, Donnerstag, 20. Juni, sowie die Wetterprognose für das kommende Wochenende.", "zh": "下面请收听明天（6 月 20 日星期四）的柏林天气，以及即将到来的周末天气预报。", "p1": {"start": 6.31, "end": 13.43}, "p2": {"start": 65.98, "end": 73.1}}, {"index": 3, "de": "Morgen gibt es einen Wechsel von Sonnenschein und Wolken, aber ohne Regenfälle.", "zh": "明天将是晴天与多云交替的天气，但没有降雨。", "p1": {"start": 14.05, "end": 18.5}, "p2": {"start": 73.72, "end": 78.16}}, {"index": 4, "de": "Im Tagesverlauf erreichen die Temperaturen Werte von 8 bis 18 Grad.", "zh": "白天全天气温在 8 到 18 摄氏度之间。", "p1": {"start": 18.97, "end": 23.48}, "p2": {"start": 78.64, "end": 83.15}}, {"index": 5, "de": "Der westnordwestliche Wind weht schwach bis mäßig.", "zh": "西北偏西风风力微弱至中等。", "p1": {"start": 24.08, "end": 27.42}, "p2": {"start": 83.59, "end": 87.33}}, {"index": 6, "de": "Am Freitag scheint häufig die Sonne, und es bleibt überall trocken.", "zh": "星期五阳光充足，各地均保持干燥无雨。", "p1": {"start": 27.42, "end": 31.76}, "p2": {"start": 87.52, "end": 91.45}}, {"index": 7, "de": "Bis zum Nachmittag steigen die Temperaturen auf Werte bis 24 Grad.", "zh": "截至下午，气温将升至最高 24 摄氏度。", "p1": {"start": 31.97, "end": 36.2}, "p2": {"start": 91.64, "end": 95.87}}, {"index": 8, "de": "Mäßiger Wind kommt aus südsüdöstlicher Richtung.", "zh": "中等风力来自东南偏南方向。", "p1": {"start": 36.71, "end": 39.78}, "p2": {"start": 96.37, "end": 99.45}}, {"index": 9, "de": "Am Samstag bestimmen Gewitter und Regen das Himmelsbild.", "zh": "星期六将以雷雨和降雨天气为主。", "p1": {"start": 40.53, "end": 43.76}, "p2": {"start": 100.2, "end": 103.43}}, {"index": 10, "de": "Hin und wieder kann aber auch die Sonne zum Vorschein kommen.", "zh": "不过太阳偶尔也会露面。", "p1": {"start": 44.22, "end": 46.79}, "p2": {"start": 103.89, "end": 106.46}}, {"index": 11, "de": "Die Temperaturen erreichen bis zum Nachmittag Höchstwerte um 29 Grad.", "zh": "到下午气温将达到 29 摄氏度左右的最高值。", "p1": {"start": 47.45, "end": 51.83}, "p2": {"start": 107.12, "end": 111.46}}, {"index": 12, "de": "In der Nacht sinken sie auf Werte um 13 Grad.", "zh": "夜间气温将降至 13 摄氏度左右。", "p1": {"start": 52.13, "end": 55.19}, "p2": {"start": 111.46, "end": 114.86}}, {"index": 13, "de": "Am Sonntag bleibt es überall trocken.", "zh": "星期日各地将持续干燥无雨。", "p1": {"start": 55.84, "end": 58.68}, "p2": {"start": 115.71, "end": 118.13}}]}, {"id": "text4", "file": "15-1_Text4.mp3", "badge": "Text 4", "title": "Veranstaltungstipps — Queen's Lecture an der TU Berlin", "subtitle": "短文 4 · 广播活动推荐：柏林工业大学机器人讲座", "duration": 70.9, "intro": {"de": "Sie hören Veranstaltungstipps im Radio.", "zh": "您将听到广播中的活动推荐。", "start": 0.02, "end": 2.86}, "repeat": {"de": "Sie hören jetzt den Text noch einmal.", "zh": "现在您将再听一遍这段录音。", "start": 35.99, "end": 38.26}, "sentences": [{"index": 1, "de": "Nun möchten wir den technisch Interessierten unter Ihnen eine Veranstaltung empfehlen.", "zh": "接下来，我们想向对技术感兴趣的听众推荐一场活动。", "p1": {"start": 4.15, "end": 8.51}, "p2": {"start": 39.37, "end": 43.59}}, {"index": 2, "de": "Noch sind die meisten Roboter in der Industrie zu finden.", "zh": "目前大多数机器人仍主要出现在工业领域。", "p1": {"start": 8.72, "end": 11.45}, "p2": {"start": 43.95, "end": 46.67}}, {"index": 3, "de": "Doch sie breiten sich zügig aus.", "zh": "但它们正在迅速普及。", "p1": {"start": 11.58, "end": 13.35}, "p2": {"start": 46.81, "end": 48.58}}, {"index": 4, "de": "Man findet sie im Krankenhaus, zu Hause, in der Küche und im Kinderzimmer, sagt Michael Brady.", "zh": "迈克尔·布雷迪（Michael Brady）表示，如今在医院、家里、厨房和儿童房里都能见到它们的身影。", "p1": {"start": 13.56, "end": 19.24}, "p2": {"start": 48.78, "end": 54.46}}, {"index": 5, "de": "Wo die Entwicklung hingeht, wie sich die Robotik entwickelt, darüber spricht der britische Onkologe und Informatiker am 14. Dezember um 17 Uhr bei der Queen's Lecture im Audimax der TU Berlin.", "zh": "关于机器人技术将走向何方以及如何发展，这位英国肿瘤学家兼计算机科学家将于 12 月 14 日 17 点在柏林工业大学大礼堂的“女王讲座”（Queen's Lecture）中发表演讲。", "p1": {"start": 20.06, "end": 32.26}, "p2": {"start": 54.5, "end": 67.48}}, {"index": 6, "de": "In englischer Sprache.", "zh": "讲座使用英语进行。", "p1": {"start": 32.73, "end": 33.97}, "p2": {"start": 67.95, "end": 69.27}}, {"index": 7, "de": "Eintritt frei.", "zh": "免费入场。", "p1": {"start": 34.16, "end": 34.96}, "p2": {"start": 69.39, "end": 70.19}}]}, {"id": "text5", "file": "15-1_Text5.mp3", "badge": "Text 5", "title": "Nachricht auf dem Anrufbeantworter — Treffen im Zoo", "subtitle": "短文 5 · 电话留言：周日柏林动物园路线指引", "duration": 143.0, "intro": {"de": "Sie hören eine Nachricht auf dem Anrufbeantworter.", "zh": "您将听到一则电话答录机留言。", "start": 0.02, "end": 3.09}, "repeat": {"de": "Sie hören jetzt den Text noch einmal.", "zh": "现在您将再听一遍这段录音。", "start": 72.15, "end": 74.44}, "sentences": [{"index": 1, "de": "Hallo Dennis, Claudia am Apparat.", "zh": "你好丹尼斯，我是克劳迪娅。", "p1": {"start": 7.21, "end": 9.09}, "p2": {"start": 78.85, "end": 80.73}}, {"index": 2, "de": "Ich hoffe, es geht dir gut.", "zh": "希望你一切都好。", "p1": {"start": 9.35, "end": 10.57}, "p2": {"start": 80.98, "end": 82.2}}, {"index": 3, "de": "Bei mir ist alles in Ordnung.", "zh": "我这边一切都很好。", "p1": {"start": 10.81, "end": 12.06}, "p2": {"start": 82.44, "end": 83.7}}, {"index": 4, "de": "Ich rufe dich wegen unserer Verabredung am Sonntag an.", "zh": "我打电话给你是为了周日我们约好的事。", "p1": {"start": 12.66, "end": 14.96}, "p2": {"start": 84.29, "end": 86.59}}, {"index": 5, "de": "Wir wollten doch zusammen in den Zoo gehen.", "zh": "我们不是约好一起去动物园嘛。", "p1": {"start": 15.18, "end": 16.9}, "p2": {"start": 86.59, "end": 88.53}}, {"index": 6, "de": "Weil du dich ja in der Stadt noch nicht so gut auskennst, beschreibe ich dir kurz, wie du da am besten hinkommst.", "zh": "因为你对这座城市还不太熟悉，我简单给你说一下怎么去最方便。", "p1": {"start": 17.59, "end": 22.96}, "p2": {"start": 89.23, "end": 94.67}}, {"index": 7, "de": "Also, du steigst am U-Bahnhof Afrikanische Straße in die U6 und fährst in Richtung Alt-Mariendorf bis zur Friedrichstraße.", "zh": "首先，你在地铁 Afrikanische Straße 站乘坐 U6 线，往 Alt-Mariendorf 方向坐到 Friedrichstraße 站。", "p1": {"start": 23.02, "end": 34.01}, "p2": {"start": 95.41, "end": 105.64}}, {"index": 8, "de": "Wenn ich mich nicht täusche, sind das sieben Stationen.", "zh": "如果我没记错的话，一共是七站。", "p1": {"start": 34.91, "end": 37.49}, "p2": {"start": 106.54, "end": 109.45}}, {"index": 9, "de": "Dann steigst du entweder in die U9 um oder du nimmst die S-Bahn in Richtung Spandau.", "zh": "然后你要么换乘 U9，要么乘坐开往 Spandau 方向的 S-Bahn 城铁。", "p1": {"start": 38.04, "end": 44.09}, "p2": {"start": 109.69, "end": 115.72}}, {"index": 10, "de": "So oder so.", "zh": "不管坐哪一种都行。", "p1": {"start": 44.8, "end": 45.72}, "p2": {"start": 115.8, "end": 117.36}}, {"index": 11, "de": "Du fährst bis zur Station Zoologischer Garten.", "zh": "你坐到 Zoologischer Garten（动物园）站下车。", "p1": {"start": 46.17, "end": 49.39}, "p2": {"start": 117.82, "end": 121.08}}, {"index": 12, "de": "Rechne, dass du für die Fahrt so etwa 35 Minuten brauchst.", "zh": "算下来这趟路程大概要花 35 分钟左右。", "p1": {"start": 50.47, "end": 54.13}, "p2": {"start": 122.11, "end": 125.64}}, {"index": 13, "de": "Wenn du aus dem Bahnhof rauskommst, siehst du direkt gegenüber den Eingang zum Zoo.", "zh": "你从车站出来后，正对面就能看到动物园的入口。", "p1": {"start": 55.03, "end": 59.83}, "p2": {"start": 126.67, "end": 131.47}}, {"index": 14, "de": "Da erwarte ich dich gegen 10 Uhr.", "zh": "我大概 10 点钟在那里等你。", "p1": {"start": 60.2, "end": 62.01}, "p2": {"start": 131.83, "end": 133.65}}, {"index": 15, "de": "Ruf mich zurück, wenn du noch etwas fragen möchtest.", "zh": "如果你还有什么想问的，给我回个电话。", "p1": {"start": 62.53, "end": 64.84}, "p2": {"start": 134.17, "end": 136.48}}, {"index": 16, "de": "Ich bin den ganzen Abend zu Hause.", "zh": "我整个晚上都在家。", "p1": {"start": 65.06, "end": 66.65}, "p2": {"start": 136.71, "end": 138.29}}, {"index": 17, "de": "Mach's gut.", "zh": "回见啦 / 保重。", "p1": {"start": 67.21, "end": 67.85}, "p2": {"start": 138.85, "end": 139.47}}]}];
+    const EMBEDDED_AUDIO = null;
+
+    const state = {
+      trackIdx: 0,
+      passKey: "p1",
+      activeSentenceIdx: -1, // -1 none, -2 intro, -3 repeat, >=0 sentence idx
+      segmentStopAt: null,
+      loopSentence: false,
+      autoNext: false,
+      showZh: true,
+      blindMode: false,
+      playbackRate: 1.0,
+      playedSet: new Set(),
+      rafId: null,
+    };
+
+    const audio = document.getElementById("audioPlayer");
+    const appShell = document.getElementById("appShell");
+    const trackNav = document.getElementById("trackNav");
+    const trackTitle = document.getElementById("trackTitle");
+    const trackSubtitle = document.getElementById("trackSubtitle");
+    const promptStrip = document.getElementById("promptStrip");
+    const sentenceList = document.getElementById("sentenceList");
+    const seekSlider = document.getElementById("seekSlider");
+    const curTimeEl = document.getElementById("curTime");
+    const durTimeEl = document.getElementById("durTime");
+    const playPauseBtn = document.getElementById("playPauseBtn");
+    const loopBtn = document.getElementById("loopBtn");
+    const autoNextBtn = document.getElementById("autoNextBtn");
+    const toggleZhBtn = document.getElementById("toggleZhBtn");
+    const toggleBlindBtn = document.getElementById("toggleBlindBtn");
+
+    function fmtTime(sec) {
+      if (!isFinite(sec) || sec < 0) sec = 0;
+      const m = Math.floor(sec / 60);
+      const s = Math.floor(sec % 60);
+      return `${m}:${s < 10 ? "0" : ""}${s}`;
+    }
+
+    function currentTrack() {
+      return TRACKS[state.trackIdx];
+    }
+
+    function getAudioSrc(track) {
+      if (EMBEDDED_AUDIO && EMBEDDED_AUDIO[track.file]) {
+        return EMBEDDED_AUDIO[track.file];
+      }
+      return "./" + encodeURIComponent(track.file);
+    }
+
+    function renderTrackNav() {
+      trackNav.innerHTML = "";
+      TRACKS.forEach((tr, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "track-tab" + (idx === state.trackIdx ? " active" : "");
+        btn.innerHTML = `
+          <div class="track-tab-top">
+            <span>${tr.badge}</span>
+            <span class="track-tab-dur">${fmtTime(tr.duration)}</span>
+          </div>
+          <div class="track-tab-sub">${tr.subtitle.replace(/^.*?·\s*/, "")}</div>
+        `;
+        btn.addEventListener("click", () => selectTrack(idx));
+        trackNav.appendChild(btn);
+      });
+    }
+
+    function renderTrackContent() {
+      const tr = currentTrack();
+      trackTitle.textContent = tr.title;
+      trackSubtitle.textContent = tr.subtitle;
+
+      promptStrip.innerHTML = "";
+      const introChip = document.createElement("button");
+      introChip.type = "button";
+      introChip.className = "prompt-chip" + (state.activeSentenceIdx === -2 ? " playing" : "");
+      introChip.innerHTML = `<span>▶ 开场提示</span><span>${tr.intro.de}</span>`;
+      introChip.addEventListener("click", () => playRange(tr.intro.start, tr.intro.end, -2));
+      promptStrip.appendChild(introChip);
+
+      const repChip = document.createElement("button");
+      repChip.type = "button";
+      repChip.className = "prompt-chip" + (state.activeSentenceIdx === -3 ? " playing" : "");
+      repChip.innerHTML = `<span>▶ 复听提示</span><span>${tr.repeat.de}</span>`;
+      repChip.addEventListener("click", () => playRange(tr.repeat.start, tr.repeat.end, -3));
+      promptStrip.appendChild(repChip);
+
+      sentenceList.innerHTML = "";
+      tr.sentences.forEach((s, idx) => {
+        const span = s[state.passKey];
+        const key = `${tr.id}-${idx}`;
+        const el = document.createElement("article");
+        el.className = "sentence-item"
+          + (state.activeSentenceIdx === idx ? " playing" : "")
+          + (state.playedSet.has(key) ? " played" : "");
+        el.dataset.idx = String(idx);
+
+        el.innerHTML = `
+          <button type="button" class="sentence-index-btn" aria-label="播放第 ${s.index} 句">
+            ${state.activeSentenceIdx === idx && !audio.paused ? "❚❚" : s.index}
+          </button>
+          <div class="sentence-body">
+            <div class="sentence-de">${s.de}</div>
+            <div class="sentence-zh">${s.zh}</div>
+          </div>
+          <div class="sentence-side">
+            <span class="time-badge">${fmtTime(span.start)} – ${fmtTime(span.end)}</span>
+            <button type="button" class="reveal-btn">查看原句</button>
+          </div>
+        `;
+
+        el.querySelector(".reveal-btn").addEventListener("click", (e) => {
+          e.stopPropagation();
+          el.classList.toggle("revealed");
+        });
+
+        el.addEventListener("click", () => playSentence(idx));
+        sentenceList.appendChild(el);
+      });
+    }
+
+    function updateHighlightUI() {
+      const chips = promptStrip.querySelectorAll(".prompt-chip");
+      if (chips[0]) chips[0].classList.toggle("playing", state.activeSentenceIdx === -2);
+      if (chips[1]) chips[1].classList.toggle("playing", state.activeSentenceIdx === -3);
+
+      const tr = currentTrack();
+      sentenceList.querySelectorAll(".sentence-item").forEach((el, idx) => {
+        const isActive = state.activeSentenceIdx === idx;
+        el.classList.toggle("playing", isActive);
+        el.classList.toggle("played", state.playedSet.has(`${tr.id}-${idx}`));
+        const idxBtn = el.querySelector(".sentence-index-btn");
+        if (idxBtn) {
+          idxBtn.textContent = isActive && !audio.paused ? "❚❚" : String(idx + 1);
+        }
+      });
+
+      playPauseBtn.textContent = audio.paused ? "▶ 播放" : "❚❚ 暂停";
+    }
+
+    function selectTrack(idx) {
+      state.trackIdx = idx;
+      state.activeSentenceIdx = -1;
+      state.segmentStopAt = null;
+      const tr = currentTrack();
+      audio.pause();
+      audio.src = getAudioSrc(tr);
+      audio.playbackRate = state.playbackRate;
+      seekSlider.max = tr.duration;
+      seekSlider.value = 0;
+      curTimeEl.textContent = "0:00";
+      durTimeEl.textContent = fmtTime(tr.duration);
+      renderTrackNav();
+      renderTrackContent();
+      updateHighlightUI();
+    }
+
+    function playRange(start, end, sentenceIdx) {
+      const wasSameActive = state.activeSentenceIdx === sentenceIdx && !audio.paused && state.segmentStopAt !== null;
+      if (wasSameActive) {
+        audio.pause();
+        updateHighlightUI();
+        return;
+      }
+      state.activeSentenceIdx = sentenceIdx;
+      state.segmentStopAt = end;
+      if (sentenceIdx >= 0) {
+        state.playedSet.add(`${currentTrack().id}-${sentenceIdx}`);
+      }
+
+      const startPlayback = () => {
+        audio.currentTime = Math.max(0, start);
+        audio.playbackRate = state.playbackRate;
+        audio.play().catch(() => {});
+        updateHighlightUI();
+        if (sentenceIdx >= 0) {
+          const card = sentenceList.querySelector(`.sentence-item[data-idx="${sentenceIdx}"]`);
+          if (card) card.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+      };
+
+      if (audio.readyState >= 1) {
+        startPlayback();
+      } else {
+        audio.addEventListener("loadedmetadata", startPlayback, { once: true });
+        audio.load();
+      }
+    }
+
+    function playSentence(idx) {
+      const tr = currentTrack();
+      if (idx < 0 || idx >= tr.sentences.length) return;
+      const span = tr.sentences[idx][state.passKey];
+      playRange(span.start, span.end, idx);
+    }
+
+    function findSentenceAtTime(t) {
+      const tr = currentTrack();
+      if (t >= tr.intro.start && t <= tr.intro.end) return -2;
+      if (t >= tr.repeat.start && t <= tr.repeat.end) return -3;
+      for (let i = 0; i < tr.sentences.length; i++) {
+        const s = tr.sentences[i];
+        if (t >= s.p1.start && t <= s.p1.end) {
+          if (state.passKey !== "p1") {
+            state.passKey = "p1";
+            syncPassButtons();
+          }
+          return i;
+        }
+        if (t >= s.p2.start && t <= s.p2.end) {
+          if (state.passKey !== "p2") {
+            state.passKey = "p2";
+            syncPassButtons();
+          }
+          return i;
+        }
+      }
+      return -1;
+    }
+
+    function syncPassButtons() {
+      document.querySelectorAll(".pass-btn").forEach((b) => {
+        b.classList.toggle("active", b.dataset.pass === state.passKey);
+      });
+    }
+
+    function tick() {
+      const t = audio.currentTime;
+      seekSlider.value = t;
+      curTimeEl.textContent = fmtTime(t);
+
+      if (!audio.paused) {
+        if (state.segmentStopAt !== null) {
+          if (t >= state.segmentStopAt) {
+            if (state.loopSentence && state.activeSentenceIdx >= 0) {
+              const span = currentTrack().sentences[state.activeSentenceIdx][state.passKey];
+              audio.currentTime = span.start;
+            } else if (state.autoNext && state.activeSentenceIdx >= 0 && state.activeSentenceIdx + 1 < currentTrack().sentences.length) {
+              playSentence(state.activeSentenceIdx + 1);
+            } else {
+              audio.pause();
+              state.segmentStopAt = null;
+              updateHighlightUI();
+            }
+          }
+        } else {
+          // Full continuous playback: track active sentence
+          const matched = findSentenceAtTime(t);
+          if (matched !== state.activeSentenceIdx) {
+            state.activeSentenceIdx = matched;
+            if (matched >= 0) state.playedSet.add(`${currentTrack().id}-${matched}`);
+            updateHighlightUI();
+          }
+        }
+      }
+      state.rafId = requestAnimationFrame(tick);
+    }
+
+    // Event wiring
+    playPauseBtn.addEventListener("click", () => {
+      if (audio.paused) {
+        state.segmentStopAt = null;
+        audio.playbackRate = state.playbackRate;
+        audio.play().catch(() => {});
+      } else {
+        audio.pause();
+      }
+      updateHighlightUI();
+    });
+
+    seekSlider.addEventListener("input", () => {
+      state.segmentStopAt = null;
+      audio.currentTime = parseFloat(seekSlider.value);
+      curTimeEl.textContent = fmtTime(audio.currentTime);
+    });
+
+    audio.addEventListener("loadedmetadata", () => {
+      if (isFinite(audio.duration) && audio.duration > 0) {
+        seekSlider.max = audio.duration;
+        durTimeEl.textContent = fmtTime(audio.duration);
+      }
+    });
+
+    audio.addEventListener("play", updateHighlightUI);
+    audio.addEventListener("pause", updateHighlightUI);
+    audio.addEventListener("ended", () => {
+      state.segmentStopAt = null;
+      updateHighlightUI();
+    });
+
+    document.getElementById("prevSentBtn").addEventListener("click", () => {
+      const next = state.activeSentenceIdx > 0 ? state.activeSentenceIdx - 1 : 0;
+      playSentence(next);
+    });
+
+    document.getElementById("nextSentBtn").addEventListener("click", () => {
+      const len = currentTrack().sentences.length;
+      const next = state.activeSentenceIdx >= 0 ? Math.min(len - 1, state.activeSentenceIdx + 1) : 0;
+      playSentence(next);
+    });
+
+    loopBtn.addEventListener("click", () => {
+      state.loopSentence = !state.loopSentence;
+      loopBtn.classList.toggle("active", state.loopSentence);
+      loopBtn.setAttribute("aria-pressed", String(state.loopSentence));
+    });
+
+    autoNextBtn.addEventListener("click", () => {
+      state.autoNext = !state.autoNext;
+      autoNextBtn.classList.toggle("active", state.autoNext);
+      autoNextBtn.setAttribute("aria-pressed", String(state.autoNext));
+    });
+
+    toggleZhBtn.addEventListener("click", () => {
+      state.showZh = !state.showZh;
+      toggleZhBtn.setAttribute("aria-pressed", String(state.showZh));
+      appShell.classList.toggle("hide-zh", !state.showZh);
+    });
+
+    toggleBlindBtn.addEventListener("click", () => {
+      state.blindMode = !state.blindMode;
+      toggleBlindBtn.setAttribute("aria-pressed", String(state.blindMode));
+      appShell.classList.toggle("blind-mode", state.blindMode);
+    });
+
+    document.querySelectorAll(".pass-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.passKey = btn.dataset.pass;
+        syncPassButtons();
+        renderTrackContent();
+        updateHighlightUI();
+      });
+    });
+
+    document.querySelectorAll(".speed-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.playbackRate = parseFloat(btn.dataset.rate);
+        audio.playbackRate = state.playbackRate;
+        document.querySelectorAll(".speed-btn").forEach((b) => b.classList.toggle("active", b === btn));
+      });
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.target && ["INPUT", "TEXTAREA", "SELECT"].includes(e.target.tagName)) return;
+      if (e.code === "Space") {
+        e.preventDefault();
+        playPauseBtn.click();
+      } else if (e.code === "ArrowUp" || e.key === "k") {
+        e.preventDefault();
+        document.getElementById("prevSentBtn").click();
+      } else if (e.code === "ArrowDown" || e.key === "j") {
+        e.preventDefault();
+        document.getElementById("nextSentBtn").click();
+      } else if (e.key === "r" || e.key === "R") {
+        e.preventDefault();
+        const idx = state.activeSentenceIdx >= 0 ? state.activeSentenceIdx : 0;
+        playSentence(idx);
+      } else if (e.key === "l" || e.key === "L") {
+        e.preventDefault();
+        loopBtn.click();
+      }
+    });
+
+    // Init
+    selectTrack(0);
+    state.rafId = requestAnimationFrame(tick);
+  </script>
+</body>
+</html>

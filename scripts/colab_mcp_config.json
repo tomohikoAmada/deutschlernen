@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "google-colab": {
+      "type": "http",
+      "url": "https://colaboratory.googleapis.com/mcp",
+      "description": "Official Google Colab MCP endpoint (create_runtime, execute_code, list_runtimes, delete_runtime)"
+    }
+  }
+}
