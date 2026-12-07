@@ -1,0 +1,2320 @@
+{
+  "id": "15-2",
+  "file": "full/15-2.mp3",
+  "badge": "Teil 2",
+  "title": "Dampferschifffahrt auf dem Rhein",
+  "subtitle": "莱茵河蒸汽船之旅 · WhisperX 词级强制对齐",
+  "duration": 260.415,
+  "sentences": [
+    {
+      "index": 1,
+      "group": "intro",
+      "de": "Teil 2 Sie hören nun einen Text.",
+      "zh": "第二部分。现在您将听到一段录音。",
+      "start": 0.751,
+      "end": 5.554,
+      "words": [
+        {
+          "word": "Teil",
+          "start": 0.66,
+          "end": 1.92
+        },
+        {
+          "word": "2",
+          "start": 1.92,
+          "end": 2.94
+        },
+        {
+          "word": "Sie",
+          "start": 2.94,
+          "end": 3.18
+        },
+        {
+          "word": "hören",
+          "start": 3.18,
+          "end": 3.52
+        },
+        {
+          "word": "nun",
+          "start": 3.52,
+          "end": 3.86
+        },
+        {
+          "word": "einen",
+          "start": 3.86,
+          "end": 4.16
+        },
+        {
+          "word": "Text.",
+          "start": 4.16,
+          "end": 4.61
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "group": "intro",
+      "de": "Sie hören den Text einmal.",
+      "zh": "这段录音您只听一遍。",
+      "start": 5.534,
+      "end": 8.095,
+      "words": [
+        {
+          "word": "Sie",
+          "start": 5.46,
+          "end": 5.61
+        },
+        {
+          "word": "hören",
+          "start": 5.61,
+          "end": 5.9
+        },
+        {
+          "word": "den",
+          "start": 5.9,
+          "end": 6.07
+        },
+        {
+          "word": "Text",
+          "start": 6.07,
+          "end": 6.6
+        },
+        {
+          "word": "einmal.",
+          "start": 6.6,
+          "end": 7.12
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "group": "intro",
+      "de": "Dazu lösen Sie fünf Aufgaben.",
+      "zh": "为此您需要完成五道题目。",
+      "start": 8.055,
+      "end": 11.336,
+      "words": [
+        {
+          "word": "Dazu",
+          "start": 7.95,
+          "end": 8.43
+        },
+        {
+          "word": "lösen",
+          "start": 8.43,
+          "end": 8.84
+        },
+        {
+          "word": "Sie",
+          "start": 8.84,
+          "end": 9.01
+        },
+        {
+          "word": "fünf",
+          "start": 9.01,
+          "end": 9.36
+        },
+        {
+          "word": "Aufgaben.",
+          "start": 9.36,
+          "end": 10.0
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "group": "intro",
+      "de": "Wählen Sie bei jeder Aufgabe die richtige Lösung A, B oder C. Lesen Sie jetzt die Aufgaben 11 bis 15.",
+      "zh": "请为每道题选出正确答案 A、B 或 C。现在请阅读第 11 至 15 题。",
+      "start": 11.296,
+      "end": 20.901,
+      "words": [
+        {
+          "word": "Wählen",
+          "start": 11.2,
+          "end": 11.6
+        },
+        {
+          "word": "Sie",
+          "start": 11.6,
+          "end": 11.75
+        },
+        {
+          "word": "bei",
+          "start": 11.75,
+          "end": 11.94
+        },
+        {
+          "word": "jeder",
+          "start": 11.94,
+          "end": 12.25
+        },
+        {
+          "word": "Aufgabe",
+          "start": 12.25,
+          "end": 12.72
+        },
+        {
+          "word": "die",
+          "start": 12.72,
+          "end": 12.9
+        },
+        {
+          "word": "richtige",
+          "start": 12.9,
+          "end": 13.32
+        },
+        {
+          "word": "Lösung",
+          "start": 13.32,
+          "end": 13.83
+        },
+        {
+          "word": "A,",
+          "start": 13.83,
+          "end": 14.6
+        },
+        {
+          "word": "B",
+          "start": 14.6,
+          "end": 15.19
+        },
+        {
+          "word": "oder",
+          "start": 15.19,
+          "end": 15.55
+        },
+        {
+          "word": "C.",
+          "start": 15.55,
+          "end": 17.14
+        },
+        {
+          "word": "Lesen",
+          "start": 17.14,
+          "end": 17.57
+        },
+        {
+          "word": "Sie",
+          "start": 17.57,
+          "end": 17.76
+        },
+        {
+          "word": "jetzt",
+          "start": 17.76,
+          "end": 17.95
+        },
+        {
+          "word": "die",
+          "start": 17.95,
+          "end": 18.23
+        },
+        {
+          "word": "Aufgaben",
+          "start": 18.23,
+          "end": 18.74
+        },
+        {
+          "word": "11",
+          "start": 18.74,
+          "end": 19.02
+        },
+        {
+          "word": "bis",
+          "start": 19.02,
+          "end": 19.27
+        },
+        {
+          "word": "15.",
+          "start": 19.27,
+          "end": 19.85
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "group": "intro",
+      "de": "Dazu haben Sie 60 Sekunden Zeit.",
+      "zh": "您有 60 秒的阅读时间。",
+      "start": 20.881,
+      "end": 23.062,
+      "words": [
+        {
+          "word": "Dazu",
+          "start": 20.78,
+          "end": 21.2
+        },
+        {
+          "word": "haben",
+          "start": 21.2,
+          "end": 21.48
+        },
+        {
+          "word": "Sie",
+          "start": 21.48,
+          "end": 21.81
+        },
+        {
+          "word": "60",
+          "start": 21.81,
+          "end": 22.14
+        },
+        {
+          "word": "Sekunden",
+          "start": 22.14,
+          "end": 22.66
+        },
+        {
+          "word": "Zeit.",
+          "start": 22.66,
+          "end": 23.07
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "group": "main",
+      "de": "Sie nehmen an einer Dampferschifffahrt auf dem Rhein teil.",
+      "zh": "您将参加一次莱茵河上的蒸汽船游览。",
+      "start": 83.638,
+      "end": 88.721,
+      "words": [
+        {
+          "word": "Sie",
+          "start": 83.49,
+          "end": 83.81
+        },
+        {
+          "word": "nehmen",
+          "start": 83.81,
+          "end": 84.06
+        },
+        {
+          "word": "an",
+          "start": 84.06,
+          "end": 84.23
+        },
+        {
+          "word": "einer",
+          "start": 84.23,
+          "end": 84.44
+        },
+        {
+          "word": "Dampferschifffahrt",
+          "start": 84.44,
+          "end": 85.36
+        },
+        {
+          "word": "auf",
+          "start": 85.36,
+          "end": 85.52
+        },
+        {
+          "word": "dem",
+          "start": 85.52,
+          "end": 85.72
+        },
+        {
+          "word": "Rhein",
+          "start": 85.72,
+          "end": 86.03
+        },
+        {
+          "word": "teil.",
+          "start": 86.03,
+          "end": 86.48
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "group": "main",
+      "de": "Schönen guten Morgen, liebe Gäste.",
+      "zh": "各位来宾，早上好。",
+      "start": 88.661,
+      "end": 90.583,
+      "words": [
+        {
+          "word": "Schönen",
+          "start": 88.62,
+          "end": 89.06
+        },
+        {
+          "word": "guten",
+          "start": 89.06,
+          "end": 89.36
+        },
+        {
+          "word": "Morgen,",
+          "start": 89.36,
+          "end": 89.6
+        },
+        {
+          "word": "liebe",
+          "start": 89.6,
+          "end": 89.93
+        },
+        {
+          "word": "Gäste.",
+          "start": 89.93,
+          "end": 90.63
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "group": "main",
+      "de": "Hallo Kinder.",
+      "zh": "小朋友们好。",
+      "start": 90.562,
+      "end": 92.003,
+      "words": [
+        {
+          "word": "Hallo",
+          "start": 90.44,
+          "end": 90.79
+        },
+        {
+          "word": "Kinder.",
+          "start": 90.79,
+          "end": 91.29
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "group": "main",
+      "de": "Ich bin Kapitän Gerd Mainzer und ich begrüße Sie hier auf der Tagesdampferfahrt von Boppard nach Rüdesheim.",
+      "zh": "我是船长 Gerd Mainzer，欢迎大家搭乘本次从博帕德（Boppard）开往吕德斯海姆（Rüdesheim）的日间蒸汽游船。",
+      "start": 91.963,
+      "end": 100.289,
+      "words": [
+        {
+          "word": "Ich",
+          "start": 91.84,
+          "end": 92.1
+        },
+        {
+          "word": "bin",
+          "start": 92.1,
+          "end": 92.35
+        },
+        {
+          "word": "Kapitän",
+          "start": 92.35,
+          "end": 93.1
+        },
+        {
+          "word": "Gerd",
+          "start": 93.1,
+          "end": 93.39
+        },
+        {
+          "word": "Mainzer",
+          "start": 93.39,
+          "end": 94.26
+        },
+        {
+          "word": "und",
+          "start": 94.26,
+          "end": 94.52
+        },
+        {
+          "word": "ich",
+          "start": 94.52,
+          "end": 94.66
+        },
+        {
+          "word": "begrüße",
+          "start": 94.66,
+          "end": 95.2
+        },
+        {
+          "word": "Sie",
+          "start": 95.2,
+          "end": 95.34
+        },
+        {
+          "word": "hier",
+          "start": 95.34,
+          "end": 95.8
+        },
+        {
+          "word": "auf",
+          "start": 95.8,
+          "end": 96.01
+        },
+        {
+          "word": "der",
+          "start": 96.01,
+          "end": 96.24
+        },
+        {
+          "word": "Tagesdampferfahrt",
+          "start": 96.24,
+          "end": 97.76
+        },
+        {
+          "word": "von",
+          "start": 97.76,
+          "end": 98.18
+        },
+        {
+          "word": "Boppard",
+          "start": 98.18,
+          "end": 98.57
+        },
+        {
+          "word": "nach",
+          "start": 98.57,
+          "end": 98.82
+        },
+        {
+          "word": "Rüdesheim.",
+          "start": 98.82,
+          "end": 99.49
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "group": "main",
+      "de": "Sie befinden sich auf dem zurzeit neuesten Schiff der Loreley-Linie Weinand, der Loreley Elegance, gebaut im Jahr 2009.",
+      "zh": "您现在乘坐的是 Weinand 船运公司罗蕾莱航线最新的一艘游船——“罗蕾莱优雅号”（Loreley Elegance），建于 2009 年。",
+      "start": 100.249,
+      "end": 109.154,
+      "words": [
+        {
+          "word": "Sie",
+          "start": 100.15,
+          "end": 100.42
+        },
+        {
+          "word": "befinden",
+          "start": 100.42,
+          "end": 100.85
+        },
+        {
+          "word": "sich",
+          "start": 100.85,
+          "end": 101.22
+        },
+        {
+          "word": "auf",
+          "start": 101.22,
+          "end": 101.48
+        },
+        {
+          "word": "dem",
+          "start": 101.48,
+          "end": 101.73
+        },
+        {
+          "word": "zurzeit",
+          "start": 101.73,
+          "end": 102.24
+        },
+        {
+          "word": "neuesten",
+          "start": 102.24,
+          "end": 102.65
+        },
+        {
+          "word": "Schiff",
+          "start": 102.65,
+          "end": 103.17
+        },
+        {
+          "word": "der",
+          "start": 103.17,
+          "end": 103.43
+        },
+        {
+          "word": "Loreley-Linie",
+          "start": 103.43,
+          "end": 104.42
+        },
+        {
+          "word": "Weinand,",
+          "start": 104.42,
+          "end": 105.45
+        },
+        {
+          "word": "der",
+          "start": 105.45,
+          "end": 105.95
+        },
+        {
+          "word": "Loreley",
+          "start": 105.95,
+          "end": 106.76
+        },
+        {
+          "word": "Elegance,",
+          "start": 106.76,
+          "end": 107.94
+        },
+        {
+          "word": "gebaut",
+          "start": 107.94,
+          "end": 108.38
+        },
+        {
+          "word": "im",
+          "start": 108.38,
+          "end": 108.54
+        },
+        {
+          "word": "Jahr",
+          "start": 108.54,
+          "end": 108.92
+        },
+        {
+          "word": "2009.",
+          "start": 108.92,
+          "end": 109.16
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "group": "main",
+      "de": "Sie haben sich für eine altbewährte Reederei entschieden.",
+      "zh": "您选择了一家历史悠久、久经考验的航运公司。",
+      "start": 110.803,
+      "end": 114.406,
+      "words": [
+        {
+          "word": "Sie",
+          "start": 110.66,
+          "end": 111.02
+        },
+        {
+          "word": "haben",
+          "start": 111.02,
+          "end": 111.07
+        },
+        {
+          "word": "sich",
+          "start": 111.07,
+          "end": 111.45
+        },
+        {
+          "word": "für",
+          "start": 111.45,
+          "end": 111.62
+        },
+        {
+          "word": "eine",
+          "start": 111.62,
+          "end": 111.95
+        },
+        {
+          "word": "altbewährte",
+          "start": 111.95,
+          "end": 112.76
+        },
+        {
+          "word": "Reederei",
+          "start": 112.76,
+          "end": 113.24
+        },
+        {
+          "word": "entschieden.",
+          "start": 113.24,
+          "end": 113.65
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "group": "main",
+      "de": "Denn die Linie Weinand betreibt bereits seit über 100 Jahren die Personenbeförderung auf dem Rhein.",
+      "zh": "因为 Weinand 航运公司已经在莱茵河上经营客运超过一百年了。",
+      "start": 114.366,
+      "end": 120.07,
+      "words": [
+        {
+          "word": "Denn",
+          "start": 114.36,
+          "end": 114.5
+        },
+        {
+          "word": "die",
+          "start": 114.5,
+          "end": 114.64
+        },
+        {
+          "word": "Linie",
+          "start": 114.64,
+          "end": 114.94
+        },
+        {
+          "word": "Weinand",
+          "start": 114.94,
+          "end": 115.52
+        },
+        {
+          "word": "betreibt",
+          "start": 115.52,
+          "end": 115.96
+        },
+        {
+          "word": "bereits",
+          "start": 115.96,
+          "end": 116.24
+        },
+        {
+          "word": "seit",
+          "start": 116.24,
+          "end": 116.72
+        },
+        {
+          "word": "über",
+          "start": 116.72,
+          "end": 117.2
+        },
+        {
+          "word": "100",
+          "start": 117.2,
+          "end": 117.55
+        },
+        {
+          "word": "Jahren",
+          "start": 117.55,
+          "end": 118.1
+        },
+        {
+          "word": "die",
+          "start": 118.1,
+          "end": 118.24
+        },
+        {
+          "word": "Personenbeförderung",
+          "start": 118.24,
+          "end": 119.4
+        },
+        {
+          "word": "auf",
+          "start": 119.4,
+          "end": 119.5
+        },
+        {
+          "word": "dem",
+          "start": 119.5,
+          "end": 119.74
+        },
+        {
+          "word": "Rhein.",
+          "start": 119.74,
+          "end": 120.08
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "group": "main",
+      "de": "Die Strecke, die wir befahren werden, führt vorbei an Bad Salzig mit seinem beliebten Kurpark, an St. Goarshausen mit der Ruine Katz, die ist aber leider nicht zur Besichtigung freigegeben, und der Burg Maus, auf der regelmäßig Vogelflugschauen stattfinden.",
+      "zh": "我们将航行的路线会经过以备受欢迎的疗养公园闻名的巴特萨尔齐希（Bad Salzig），经过圣戈阿尔斯豪森（St. Goarshausen）以及目前暂不对外开放参观的“猫堡”遗址（Ruine Katz），还有定期举办猛禽飞行表演的“鼠堡”（Burg Maus）。",
+      "start": 121.496,
+      "end": 137.342,
+      "words": [
+        {
+          "word": "Die",
+          "start": 121.39,
+          "end": 121.76
+        },
+        {
+          "word": "Strecke,",
+          "start": 121.76,
+          "end": 122.09
+        },
+        {
+          "word": "die",
+          "start": 122.09,
+          "end": 122.23
+        },
+        {
+          "word": "wir",
+          "start": 122.23,
+          "end": 122.35
+        },
+        {
+          "word": "befahren",
+          "start": 122.35,
+          "end": 122.82
+        },
+        {
+          "word": "werden,",
+          "start": 122.82,
+          "end": 123.38
+        },
+        {
+          "word": "führt",
+          "start": 123.38,
+          "end": 123.63
+        },
+        {
+          "word": "vorbei",
+          "start": 123.63,
+          "end": 124.12
+        },
+        {
+          "word": "an",
+          "start": 124.12,
+          "end": 124.3
+        },
+        {
+          "word": "Bad",
+          "start": 124.3,
+          "end": 124.46
+        },
+        {
+          "word": "Salzig",
+          "start": 124.46,
+          "end": 125.12
+        },
+        {
+          "word": "mit",
+          "start": 125.12,
+          "end": 125.26
+        },
+        {
+          "word": "seinem",
+          "start": 125.26,
+          "end": 125.56
+        },
+        {
+          "word": "beliebten",
+          "start": 125.56,
+          "end": 125.92
+        },
+        {
+          "word": "Kurpark,",
+          "start": 125.92,
+          "end": 126.84
+        },
+        {
+          "word": "an",
+          "start": 126.84,
+          "end": 127.16
+        },
+        {
+          "word": "St.",
+          "start": 127.16,
+          "end": 127.5
+        },
+        {
+          "word": "Goarshausen",
+          "start": 127.5,
+          "end": 128.19
+        },
+        {
+          "word": "mit",
+          "start": 128.19,
+          "end": 128.41
+        },
+        {
+          "word": "der",
+          "start": 128.41,
+          "end": 128.56
+        },
+        {
+          "word": "Ruine",
+          "start": 128.56,
+          "end": 128.91
+        },
+        {
+          "word": "Katz,",
+          "start": 128.91,
+          "end": 129.56
+        },
+        {
+          "word": "die",
+          "start": 129.56,
+          "end": 129.83
+        },
+        {
+          "word": "ist",
+          "start": 129.83,
+          "end": 129.9
+        },
+        {
+          "word": "aber",
+          "start": 129.9,
+          "end": 130.02
+        },
+        {
+          "word": "leider",
+          "start": 130.02,
+          "end": 130.4
+        },
+        {
+          "word": "nicht",
+          "start": 130.4,
+          "end": 130.49
+        },
+        {
+          "word": "zur",
+          "start": 130.49,
+          "end": 130.66
+        },
+        {
+          "word": "Besichtigung",
+          "start": 130.66,
+          "end": 131.24
+        },
+        {
+          "word": "freigegeben,",
+          "start": 131.24,
+          "end": 132.36
+        },
+        {
+          "word": "und",
+          "start": 132.36,
+          "end": 132.68
+        },
+        {
+          "word": "der",
+          "start": 132.68,
+          "end": 132.88
+        },
+        {
+          "word": "Burg",
+          "start": 132.88,
+          "end": 133.11
+        },
+        {
+          "word": "Maus,",
+          "start": 133.11,
+          "end": 133.91
+        },
+        {
+          "word": "auf",
+          "start": 133.91,
+          "end": 134.2
+        },
+        {
+          "word": "der",
+          "start": 134.2,
+          "end": 134.42
+        },
+        {
+          "word": "regelmäßig",
+          "start": 134.42,
+          "end": 135.05
+        },
+        {
+          "word": "Vogelflugschauen",
+          "start": 135.05,
+          "end": 136.02
+        },
+        {
+          "word": "stattfinden.",
+          "start": 136.02,
+          "end": 136.58
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "group": "main",
+      "de": "Von dort hat man übrigens auch Ausblick auf die gegenüberliegende Burg Rheinfels.",
+      "zh": "顺便一提，从那里还可以远眺对岸的莱茵费尔斯城堡（Burg Rheinfels）。",
+      "start": 137.302,
+      "end": 142.544,
+      "words": [
+        {
+          "word": "Von",
+          "start": 137.29,
+          "end": 137.42
+        },
+        {
+          "word": "dort",
+          "start": 137.42,
+          "end": 137.56
+        },
+        {
+          "word": "hat",
+          "start": 137.56,
+          "end": 137.7
+        },
+        {
+          "word": "man",
+          "start": 137.7,
+          "end": 137.96
+        },
+        {
+          "word": "übrigens",
+          "start": 137.96,
+          "end": 138.34
+        },
+        {
+          "word": "auch",
+          "start": 138.34,
+          "end": 138.6
+        },
+        {
+          "word": "Ausblick",
+          "start": 138.6,
+          "end": 139.16
+        },
+        {
+          "word": "auf",
+          "start": 139.16,
+          "end": 139.36
+        },
+        {
+          "word": "die",
+          "start": 139.36,
+          "end": 139.5
+        },
+        {
+          "word": "gegenüberliegende",
+          "start": 139.5,
+          "end": 140.2
+        },
+        {
+          "word": "Burg",
+          "start": 140.2,
+          "end": 140.44
+        },
+        {
+          "word": "Rheinfels.",
+          "start": 140.44,
+          "end": 141.44
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "group": "main",
+      "de": "Wir passieren ebenfalls das romantische Bacharach mit der Burg Stahleck, die heute als eine der schönsten Jugendherbergen im Rheintal gilt.",
+      "zh": "我们还会经过充满浪漫气息的巴哈拉赫（Bacharach）以及那里的施塔莱克城堡（Burg Stahleck），它如今被公认为莱茵河谷最美的青年旅舍之一。",
+      "start": 142.504,
+      "end": 151.107,
+      "words": [
+        {
+          "word": "Wir",
+          "start": 142.37,
+          "end": 142.88
+        },
+        {
+          "word": "passieren",
+          "start": 142.88,
+          "end": 143.38
+        },
+        {
+          "word": "ebenfalls",
+          "start": 143.38,
+          "end": 143.9
+        },
+        {
+          "word": "das",
+          "start": 143.9,
+          "end": 144.12
+        },
+        {
+          "word": "romantische",
+          "start": 144.12,
+          "end": 144.84
+        },
+        {
+          "word": "Bacharach",
+          "start": 144.84,
+          "end": 145.72
+        },
+        {
+          "word": "mit",
+          "start": 145.72,
+          "end": 145.84
+        },
+        {
+          "word": "der",
+          "start": 145.84,
+          "end": 146.0
+        },
+        {
+          "word": "Burg",
+          "start": 146.0,
+          "end": 146.36
+        },
+        {
+          "word": "Stahleck,",
+          "start": 146.36,
+          "end": 147.39
+        },
+        {
+          "word": "die",
+          "start": 147.39,
+          "end": 147.61
+        },
+        {
+          "word": "heute",
+          "start": 147.61,
+          "end": 147.96
+        },
+        {
+          "word": "als",
+          "start": 147.96,
+          "end": 148.26
+        },
+        {
+          "word": "eine",
+          "start": 148.26,
+          "end": 148.46
+        },
+        {
+          "word": "der",
+          "start": 148.46,
+          "end": 148.6
+        },
+        {
+          "word": "schönsten",
+          "start": 148.6,
+          "end": 149.22
+        },
+        {
+          "word": "Jugendherbergen",
+          "start": 149.22,
+          "end": 150.06
+        },
+        {
+          "word": "im",
+          "start": 150.06,
+          "end": 150.28
+        },
+        {
+          "word": "Rheintal",
+          "start": 150.28,
+          "end": 150.8
+        },
+        {
+          "word": "gilt.",
+          "start": 150.8,
+          "end": 151.12
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "group": "main",
+      "de": "Über Bacharach hat schon der französische Schriftsteller Victor Hugo im 19. Jahrhundert geschrieben, dass es eine der schönsten Städte der Welt ist.",
+      "zh": "法国作家维克多·雨果早在 19 世纪就曾写过，巴哈拉赫是世界上最美丽的城市之一。",
+      "start": 152.077,
+      "end": 162.205,
+      "words": [
+        {
+          "word": "Über",
+          "start": 151.95,
+          "end": 152.3
+        },
+        {
+          "word": "Bacharach",
+          "start": 152.3,
+          "end": 152.87
+        },
+        {
+          "word": "hat",
+          "start": 152.87,
+          "end": 153.04
+        },
+        {
+          "word": "schon",
+          "start": 153.04,
+          "end": 153.28
+        },
+        {
+          "word": "der",
+          "start": 153.28,
+          "end": 153.45
+        },
+        {
+          "word": "französische",
+          "start": 153.45,
+          "end": 154.14
+        },
+        {
+          "word": "Schriftsteller",
+          "start": 154.14,
+          "end": 155.02
+        },
+        {
+          "word": "Victor",
+          "start": 155.02,
+          "end": 155.64
+        },
+        {
+          "word": "Hugo",
+          "start": 155.64,
+          "end": 156.5
+        },
+        {
+          "word": "im",
+          "start": 156.5,
+          "end": 156.7
+        },
+        {
+          "word": "19.",
+          "start": 156.7,
+          "end": 157.18
+        },
+        {
+          "word": "Jahrhundert",
+          "start": 157.18,
+          "end": 157.66
+        },
+        {
+          "word": "geschrieben,",
+          "start": 157.66,
+          "end": 158.53
+        },
+        {
+          "word": "dass",
+          "start": 158.53,
+          "end": 158.77
+        },
+        {
+          "word": "es",
+          "start": 158.77,
+          "end": 159.0
+        },
+        {
+          "word": "eine",
+          "start": 159.0,
+          "end": 159.2
+        },
+        {
+          "word": "der",
+          "start": 159.2,
+          "end": 159.36
+        },
+        {
+          "word": "schönsten",
+          "start": 159.36,
+          "end": 160.14
+        },
+        {
+          "word": "Städte",
+          "start": 160.14,
+          "end": 160.39
+        },
+        {
+          "word": "der",
+          "start": 160.39,
+          "end": 160.62
+        },
+        {
+          "word": "Welt",
+          "start": 160.62,
+          "end": 160.83
+        },
+        {
+          "word": "ist.",
+          "start": 160.83,
+          "end": 161.19
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "group": "main",
+      "de": "Unsere Fahrt dauert drei Stunden und 45 Minuten.",
+      "zh": "我们的航程历时 3 小时 45 分钟。",
+      "start": 162.165,
+      "end": 165.948,
+      "words": [
+        {
+          "word": "Unsere",
+          "start": 162.08,
+          "end": 162.36
+        },
+        {
+          "word": "Fahrt",
+          "start": 162.36,
+          "end": 162.72
+        },
+        {
+          "word": "dauert",
+          "start": 162.72,
+          "end": 163.22
+        },
+        {
+          "word": "drei",
+          "start": 163.22,
+          "end": 163.6
+        },
+        {
+          "word": "Stunden",
+          "start": 163.6,
+          "end": 164.0
+        },
+        {
+          "word": "und",
+          "start": 164.0,
+          "end": 164.36
+        },
+        {
+          "word": "45",
+          "start": 164.36,
+          "end": 164.87
+        },
+        {
+          "word": "Minuten.",
+          "start": 164.87,
+          "end": 165.37
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "group": "main",
+      "de": "In Rüdesheim haben Sie dann etwa drei Stunden Aufenthalt.",
+      "zh": "到达吕德斯海姆后，您大约有三个小时的停留游览时间。",
+      "start": 165.908,
+      "end": 169.631,
+      "words": [
+        {
+          "word": "In",
+          "start": 165.81,
+          "end": 166.16
+        },
+        {
+          "word": "Rüdesheim",
+          "start": 166.16,
+          "end": 166.7
+        },
+        {
+          "word": "haben",
+          "start": 166.7,
+          "end": 167.0
+        },
+        {
+          "word": "Sie",
+          "start": 167.0,
+          "end": 167.12
+        },
+        {
+          "word": "dann",
+          "start": 167.12,
+          "end": 167.36
+        },
+        {
+          "word": "etwa",
+          "start": 167.36,
+          "end": 167.64
+        },
+        {
+          "word": "drei",
+          "start": 167.64,
+          "end": 168.06
+        },
+        {
+          "word": "Stunden",
+          "start": 168.06,
+          "end": 168.33
+        },
+        {
+          "word": "Aufenthalt.",
+          "start": 168.33,
+          "end": 168.91
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "group": "main",
+      "de": "Dort haben Sie die Möglichkeit, Siegfrieds mechanisches Musikkabinett, das Niederwalddenkmal oder die Drosselgasse zu besuchen.",
+      "zh": "在那里您可以参观齐格弗里德机械音乐博物馆、尼德瓦尔德纪念碑，或逛一逛画眉鸟小巷（Drosselgasse）。",
+      "start": 169.591,
+      "end": 177.578,
+      "words": [
+        {
+          "word": "Dort",
+          "start": 169.56,
+          "end": 169.68
+        },
+        {
+          "word": "haben",
+          "start": 169.68,
+          "end": 169.84
+        },
+        {
+          "word": "Sie",
+          "start": 169.84,
+          "end": 170.03
+        },
+        {
+          "word": "die",
+          "start": 170.03,
+          "end": 170.22
+        },
+        {
+          "word": "Möglichkeit,",
+          "start": 170.22,
+          "end": 170.69
+        },
+        {
+          "word": "Siegfrieds",
+          "start": 170.69,
+          "end": 171.36
+        },
+        {
+          "word": "mechanisches",
+          "start": 171.36,
+          "end": 172.05
+        },
+        {
+          "word": "Musikkabinett,",
+          "start": 172.05,
+          "end": 173.2
+        },
+        {
+          "word": "das",
+          "start": 173.2,
+          "end": 173.77
+        },
+        {
+          "word": "Niederwalddenkmal",
+          "start": 173.77,
+          "end": 175.13
+        },
+        {
+          "word": "oder",
+          "start": 175.13,
+          "end": 175.42
+        },
+        {
+          "word": "die",
+          "start": 175.42,
+          "end": 175.61
+        },
+        {
+          "word": "Drosselgasse",
+          "start": 175.61,
+          "end": 176.36
+        },
+        {
+          "word": "zu",
+          "start": 176.36,
+          "end": 176.48
+        },
+        {
+          "word": "besuchen.",
+          "start": 176.48,
+          "end": 176.93
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "group": "main",
+      "de": "Um 16 Uhr brechen wir dann zur Rückfahrt auf.",
+      "zh": "16 点整我们将启程返航。",
+      "start": 177.538,
+      "end": 179.86,
+      "words": [
+        {
+          "word": "Um",
+          "start": 177.5,
+          "end": 177.58
+        },
+        {
+          "word": "16",
+          "start": 177.58,
+          "end": 178.0
+        },
+        {
+          "word": "Uhr",
+          "start": 178.0,
+          "end": 178.27
+        },
+        {
+          "word": "brechen",
+          "start": 178.27,
+          "end": 178.49
+        },
+        {
+          "word": "wir",
+          "start": 178.49,
+          "end": 178.63
+        },
+        {
+          "word": "dann",
+          "start": 178.63,
+          "end": 178.94
+        },
+        {
+          "word": "zur",
+          "start": 178.94,
+          "end": 179.11
+        },
+        {
+          "word": "Rückfahrt",
+          "start": 179.11,
+          "end": 179.56
+        },
+        {
+          "word": "auf.",
+          "start": 179.56,
+          "end": 179.88
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "group": "main",
+      "de": "So, kommen wir nun zum Praktischen.",
+      "zh": "好，下面说一些实用信息。",
+      "start": 180.818,
+      "end": 184.12,
+      "words": [
+        {
+          "word": "So,",
+          "start": 180.69,
+          "end": 181.42
+        },
+        {
+          "word": "kommen",
+          "start": 181.42,
+          "end": 181.77
+        },
+        {
+          "word": "wir",
+          "start": 181.77,
+          "end": 181.9
+        },
+        {
+          "word": "nun",
+          "start": 181.9,
+          "end": 182.14
+        },
+        {
+          "word": "zum",
+          "start": 182.14,
+          "end": 182.46
+        },
+        {
+          "word": "Praktischen.",
+          "start": 182.46,
+          "end": 183.07
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "group": "main",
+      "de": "Auf dem Dampfer können Sie an der Bar Kaffee und verschiedene andere warme und kalte Getränke kaufen und sich mit einem kleinen Snack versorgen.",
+      "zh": "在蒸汽船的吧台，您可以购买咖啡及各种冷热饮品，还可以买点小点心垫垫肚子。",
+      "start": 184.1,
+      "end": 192.463,
+      "words": [
+        {
+          "word": "Auf",
+          "start": 184.04,
+          "end": 184.18
+        },
+        {
+          "word": "dem",
+          "start": 184.18,
+          "end": 184.33
+        },
+        {
+          "word": "Dampfer",
+          "start": 184.33,
+          "end": 184.64
+        },
+        {
+          "word": "können",
+          "start": 184.64,
+          "end": 184.9
+        },
+        {
+          "word": "Sie",
+          "start": 184.9,
+          "end": 184.99
+        },
+        {
+          "word": "an",
+          "start": 184.99,
+          "end": 185.1
+        },
+        {
+          "word": "der",
+          "start": 185.1,
+          "end": 185.24
+        },
+        {
+          "word": "Bar",
+          "start": 185.24,
+          "end": 185.58
+        },
+        {
+          "word": "Kaffee",
+          "start": 185.58,
+          "end": 186.26
+        },
+        {
+          "word": "und",
+          "start": 186.26,
+          "end": 186.5
+        },
+        {
+          "word": "verschiedene",
+          "start": 186.5,
+          "end": 187.05
+        },
+        {
+          "word": "andere",
+          "start": 187.05,
+          "end": 187.46
+        },
+        {
+          "word": "warme",
+          "start": 187.46,
+          "end": 187.9
+        },
+        {
+          "word": "und",
+          "start": 187.9,
+          "end": 188.08
+        },
+        {
+          "word": "kalte",
+          "start": 188.08,
+          "end": 188.44
+        },
+        {
+          "word": "Getränke",
+          "start": 188.44,
+          "end": 188.94
+        },
+        {
+          "word": "kaufen",
+          "start": 188.94,
+          "end": 189.79
+        },
+        {
+          "word": "und",
+          "start": 189.79,
+          "end": 189.93
+        },
+        {
+          "word": "sich",
+          "start": 189.93,
+          "end": 190.16
+        },
+        {
+          "word": "mit",
+          "start": 190.16,
+          "end": 190.28
+        },
+        {
+          "word": "einem",
+          "start": 190.28,
+          "end": 190.5
+        },
+        {
+          "word": "kleinen",
+          "start": 190.5,
+          "end": 190.86
+        },
+        {
+          "word": "Snack",
+          "start": 190.86,
+          "end": 191.12
+        },
+        {
+          "word": "versorgen.",
+          "start": 191.12,
+          "end": 191.7
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "group": "main",
+      "de": "Oder Sie besuchen unser Bordrestaurant.",
+      "zh": "或者您也可以光顾我们的船上餐厅。",
+      "start": 192.423,
+      "end": 195.104,
+      "words": [
+        {
+          "word": "Oder",
+          "start": 192.35,
+          "end": 192.66
+        },
+        {
+          "word": "Sie",
+          "start": 192.66,
+          "end": 192.81
+        },
+        {
+          "word": "besuchen",
+          "start": 192.81,
+          "end": 193.26
+        },
+        {
+          "word": "unser",
+          "start": 193.26,
+          "end": 193.52
+        },
+        {
+          "word": "Bordrestaurant.",
+          "start": 193.52,
+          "end": 194.29
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "group": "main",
+      "de": "Dort können Sie deftige warme Mahlzeiten aus der Bordküche und bekömmliche Weine vom Mittelrhein genießen.",
+      "zh": "在那里您可以享用船上厨房烹制的丰盛热餐以及中莱茵产区的醇香葡萄酒。",
+      "start": 195.064,
+      "end": 201.167,
+      "words": [
+        {
+          "word": "Dort",
+          "start": 195.0,
+          "end": 195.26
+        },
+        {
+          "word": "können",
+          "start": 195.26,
+          "end": 195.55
+        },
+        {
+          "word": "Sie",
+          "start": 195.55,
+          "end": 195.78
+        },
+        {
+          "word": "deftige",
+          "start": 195.78,
+          "end": 196.34
+        },
+        {
+          "word": "warme",
+          "start": 196.34,
+          "end": 196.7
+        },
+        {
+          "word": "Mahlzeiten",
+          "start": 196.7,
+          "end": 197.4
+        },
+        {
+          "word": "aus",
+          "start": 197.4,
+          "end": 197.58
+        },
+        {
+          "word": "der",
+          "start": 197.58,
+          "end": 197.76
+        },
+        {
+          "word": "Bordküche",
+          "start": 197.76,
+          "end": 198.7
+        },
+        {
+          "word": "und",
+          "start": 198.7,
+          "end": 198.98
+        },
+        {
+          "word": "bekömmliche",
+          "start": 198.98,
+          "end": 199.58
+        },
+        {
+          "word": "Weine",
+          "start": 199.58,
+          "end": 199.96
+        },
+        {
+          "word": "vom",
+          "start": 199.96,
+          "end": 200.2
+        },
+        {
+          "word": "Mittelrhein",
+          "start": 200.2,
+          "end": 200.68
+        },
+        {
+          "word": "genießen.",
+          "start": 200.68,
+          "end": 201.18
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "group": "main",
+      "de": "Leider ist das Rauchen sowohl in den Innenräumen als auch auf den Freidecks verboten.",
+      "zh": "很抱歉，无论是在室内舱室还是在露天甲板上都禁止吸烟。",
+      "start": 202.228,
+      "end": 207.869,
+      "words": [
+        {
+          "word": "Leider",
+          "start": 202.05,
+          "end": 202.6
+        },
+        {
+          "word": "ist",
+          "start": 202.6,
+          "end": 202.76
+        },
+        {
+          "word": "das",
+          "start": 202.76,
+          "end": 202.99
+        },
+        {
+          "word": "Rauchen",
+          "start": 202.99,
+          "end": 203.5
+        },
+        {
+          "word": "sowohl",
+          "start": 203.5,
+          "end": 203.92
+        },
+        {
+          "word": "in",
+          "start": 203.92,
+          "end": 204.04
+        },
+        {
+          "word": "den",
+          "start": 204.04,
+          "end": 204.22
+        },
+        {
+          "word": "Innenräumen",
+          "start": 204.22,
+          "end": 205.18
+        },
+        {
+          "word": "als",
+          "start": 205.18,
+          "end": 205.56
+        },
+        {
+          "word": "auch",
+          "start": 205.56,
+          "end": 205.69
+        },
+        {
+          "word": "auf",
+          "start": 205.69,
+          "end": 205.92
+        },
+        {
+          "word": "den",
+          "start": 205.92,
+          "end": 206.14
+        },
+        {
+          "word": "Freidecks",
+          "start": 206.14,
+          "end": 206.76
+        },
+        {
+          "word": "verboten.",
+          "start": 206.76,
+          "end": 207.28
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "group": "main",
+      "de": "Nur in der Raucherkabine rechts hinter dem Restaurant ist es gestattet.",
+      "zh": "仅允许在餐厅右后方的吸烟室吸烟。",
+      "start": 207.849,
+      "end": 213.15,
+      "words": [
+        {
+          "word": "Nur",
+          "start": 207.74,
+          "end": 208.12
+        },
+        {
+          "word": "in",
+          "start": 208.12,
+          "end": 208.26
+        },
+        {
+          "word": "der",
+          "start": 208.26,
+          "end": 208.5
+        },
+        {
+          "word": "Raucherkabine",
+          "start": 208.5,
+          "end": 209.52
+        },
+        {
+          "word": "rechts",
+          "start": 209.52,
+          "end": 210.05
+        },
+        {
+          "word": "hinter",
+          "start": 210.05,
+          "end": 210.3
+        },
+        {
+          "word": "dem",
+          "start": 210.3,
+          "end": 210.46
+        },
+        {
+          "word": "Restaurant",
+          "start": 210.46,
+          "end": 211.26
+        },
+        {
+          "word": "ist",
+          "start": 211.26,
+          "end": 211.51
+        },
+        {
+          "word": "es",
+          "start": 211.51,
+          "end": 211.72
+        },
+        {
+          "word": "gestattet.",
+          "start": 211.72,
+          "end": 212.23
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "group": "main",
+      "de": "Die Toiletten befinden sich im Innenraum links von der Bar.",
+      "zh": "洗手间位于室内吧台的左侧。",
+      "start": 213.13,
+      "end": 217.711,
+      "words": [
+        {
+          "word": "Die",
+          "start": 213.08,
+          "end": 213.34
+        },
+        {
+          "word": "Toiletten",
+          "start": 213.34,
+          "end": 213.97
+        },
+        {
+          "word": "befinden",
+          "start": 213.97,
+          "end": 214.34
+        },
+        {
+          "word": "sich",
+          "start": 214.34,
+          "end": 214.54
+        },
+        {
+          "word": "im",
+          "start": 214.54,
+          "end": 214.76
+        },
+        {
+          "word": "Innenraum",
+          "start": 214.76,
+          "end": 215.56
+        },
+        {
+          "word": "links",
+          "start": 215.56,
+          "end": 215.98
+        },
+        {
+          "word": "von",
+          "start": 215.98,
+          "end": 216.14
+        },
+        {
+          "word": "der",
+          "start": 216.14,
+          "end": 216.26
+        },
+        {
+          "word": "Bar.",
+          "start": 216.26,
+          "end": 216.48
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "group": "main",
+      "de": "Schauen Sie jetzt bitte nach links und lassen Sie sich von dem einzigartigen Panorama faszinieren.",
+      "zh": "现在请您向左看，尽情欣赏这独一无二的全景风光。",
+      "start": 217.671,
+      "end": 224.472,
+      "words": [
+        {
+          "word": "Schauen",
+          "start": 217.59,
+          "end": 217.97
+        },
+        {
+          "word": "Sie",
+          "start": 217.97,
+          "end": 218.04
+        },
+        {
+          "word": "jetzt",
+          "start": 218.04,
+          "end": 218.36
+        },
+        {
+          "word": "bitte",
+          "start": 218.36,
+          "end": 218.52
+        },
+        {
+          "word": "nach",
+          "start": 218.52,
+          "end": 218.71
+        },
+        {
+          "word": "links",
+          "start": 218.71,
+          "end": 219.35
+        },
+        {
+          "word": "und",
+          "start": 219.35,
+          "end": 219.6
+        },
+        {
+          "word": "lassen",
+          "start": 219.6,
+          "end": 219.98
+        },
+        {
+          "word": "Sie",
+          "start": 219.98,
+          "end": 220.12
+        },
+        {
+          "word": "sich",
+          "start": 220.12,
+          "end": 220.41
+        },
+        {
+          "word": "von",
+          "start": 220.41,
+          "end": 220.58
+        },
+        {
+          "word": "dem",
+          "start": 220.58,
+          "end": 220.79
+        },
+        {
+          "word": "einzigartigen",
+          "start": 220.79,
+          "end": 221.77
+        },
+        {
+          "word": "Panorama",
+          "start": 221.77,
+          "end": 222.49
+        },
+        {
+          "word": "faszinieren.",
+          "start": 222.49,
+          "end": 223.56
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "group": "main",
+      "de": "Sie sehen vor sich den berühmten Loreley-Felsen, der zum UNESCO-Welterbe zählt.",
+      "zh": "您正前方看到的就是著名的罗蕾莱礁石（Loreley-Felsen），它已被列入联合国教科文组织世界遗产。",
+      "start": 224.452,
+      "end": 229.413,
+      "words": [
+        {
+          "word": "Sie",
+          "start": 224.41,
+          "end": 224.46
+        },
+        {
+          "word": "sehen",
+          "start": 224.45,
+          "end": 224.78
+        },
+        {
+          "word": "vor",
+          "start": 224.78,
+          "end": 224.94
+        },
+        {
+          "word": "sich",
+          "start": 224.94,
+          "end": 225.22
+        },
+        {
+          "word": "den",
+          "start": 225.22,
+          "end": 225.42
+        },
+        {
+          "word": "berühmten",
+          "start": 225.42,
+          "end": 226.08
+        },
+        {
+          "word": "Loreley-Felsen,",
+          "start": 226.08,
+          "end": 227.34
+        },
+        {
+          "word": "der",
+          "start": 227.34,
+          "end": 227.5
+        },
+        {
+          "word": "zum",
+          "start": 227.5,
+          "end": 227.76
+        },
+        {
+          "word": "UNESCO-Welterbe",
+          "start": 227.76,
+          "end": 228.98
+        },
+        {
+          "word": "zählt.",
+          "start": 228.98,
+          "end": 229.42
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "group": "main",
+      "de": "Nach der Legende ist Loreley der Name einer Nixe auf dem Felsen, die sich ihre langen, goldenen Haare kämmte und dabei mit ihrem Gesang die Schiffe anzog.",
+      "zh": "根据传说，罗蕾莱是一位坐在礁石上的水妖的名字，她梳理着长长的金色秀发，并用歌声吸引过往船只。",
+      "start": 230.323,
+      "end": 240.208,
+      "words": [
+        {
+          "word": "Nach",
+          "start": 230.23,
+          "end": 230.42
+        },
+        {
+          "word": "der",
+          "start": 230.42,
+          "end": 230.55
+        },
+        {
+          "word": "Legende",
+          "start": 230.55,
+          "end": 231.06
+        },
+        {
+          "word": "ist",
+          "start": 231.06,
+          "end": 231.18
+        },
+        {
+          "word": "Loreley",
+          "start": 231.18,
+          "end": 231.83
+        },
+        {
+          "word": "der",
+          "start": 231.83,
+          "end": 231.97
+        },
+        {
+          "word": "Name",
+          "start": 231.97,
+          "end": 232.34
+        },
+        {
+          "word": "einer",
+          "start": 232.34,
+          "end": 232.53
+        },
+        {
+          "word": "Nixe",
+          "start": 232.53,
+          "end": 233.0
+        },
+        {
+          "word": "auf",
+          "start": 233.0,
+          "end": 233.1
+        },
+        {
+          "word": "dem",
+          "start": 233.1,
+          "end": 233.26
+        },
+        {
+          "word": "Felsen,",
+          "start": 233.26,
+          "end": 234.11
+        },
+        {
+          "word": "die",
+          "start": 234.11,
+          "end": 234.38
+        },
+        {
+          "word": "sich",
+          "start": 234.38,
+          "end": 234.56
+        },
+        {
+          "word": "ihre",
+          "start": 234.56,
+          "end": 234.73
+        },
+        {
+          "word": "langen,",
+          "start": 234.73,
+          "end": 235.24
+        },
+        {
+          "word": "goldenen",
+          "start": 235.24,
+          "end": 235.77
+        },
+        {
+          "word": "Haare",
+          "start": 235.77,
+          "end": 236.12
+        },
+        {
+          "word": "kämmte",
+          "start": 236.12,
+          "end": 237.02
+        },
+        {
+          "word": "und",
+          "start": 237.02,
+          "end": 237.29
+        },
+        {
+          "word": "dabei",
+          "start": 237.29,
+          "end": 237.66
+        },
+        {
+          "word": "mit",
+          "start": 237.66,
+          "end": 237.76
+        },
+        {
+          "word": "ihrem",
+          "start": 237.76,
+          "end": 238.03
+        },
+        {
+          "word": "Gesang",
+          "start": 238.03,
+          "end": 238.5
+        },
+        {
+          "word": "die",
+          "start": 238.5,
+          "end": 238.63
+        },
+        {
+          "word": "Schiffe",
+          "start": 238.63,
+          "end": 239.0
+        },
+        {
+          "word": "anzog.",
+          "start": 239.0,
+          "end": 239.53
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "group": "main",
+      "de": "Die achteten trotz der gefährlichen Strömung nicht mehr auf den Kurs.",
+      "zh": "尽管水流湍急危险，船员们却不再留意航向。",
+      "start": 240.188,
+      "end": 243.69,
+      "words": [
+        {
+          "word": "Die",
+          "start": 240.11,
+          "end": 240.36
+        },
+        {
+          "word": "achteten",
+          "start": 240.36,
+          "end": 241.0
+        },
+        {
+          "word": "trotz",
+          "start": 241.0,
+          "end": 241.33
+        },
+        {
+          "word": "der",
+          "start": 241.33,
+          "end": 241.5
+        },
+        {
+          "word": "gefährlichen",
+          "start": 241.5,
+          "end": 242.16
+        },
+        {
+          "word": "Strömung",
+          "start": 242.16,
+          "end": 242.64
+        },
+        {
+          "word": "nicht",
+          "start": 242.64,
+          "end": 242.84
+        },
+        {
+          "word": "mehr",
+          "start": 242.84,
+          "end": 242.96
+        },
+        {
+          "word": "auf",
+          "start": 242.96,
+          "end": 243.12
+        },
+        {
+          "word": "den",
+          "start": 243.12,
+          "end": 243.27
+        },
+        {
+          "word": "Kurs.",
+          "start": 243.27,
+          "end": 243.68
+        }
+      ]
+    }
+  ]
+}

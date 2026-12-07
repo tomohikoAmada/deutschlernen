@@ -1,0 +1,2658 @@
+{
+  "15-2.mp3": {
+    "duration": 260.415,
+    "model": "whisperx-large-v3",
+    "gpu": "NVIDIA L4",
+    "diarized": false,
+    "segments": [
+      {
+        "id": 1,
+        "start": 0.811,
+        "end": 5.534,
+        "text": "Teil 2 Sie hören nun einen Text.",
+        "words": [
+          {
+            "word": "Teil",
+            "start": 0.811,
+            "end": 1.132,
+            "score": 0.528
+          },
+          {
+            "word": "2",
+            "start": 3.032,
+            "end": 3.052,
+            "score": 0.565
+          },
+          {
+            "word": "Sie",
+            "start": 3.072,
+            "end": 3.253,
+            "score": 0.938
+          },
+          {
+            "word": "hören",
+            "start": 3.293,
+            "end": 3.633,
+            "score": 0.868
+          },
+          {
+            "word": "nun",
+            "start": 3.673,
+            "end": 3.953,
+            "score": 0.959
+          },
+          {
+            "word": "einen",
+            "start": 3.993,
+            "end": 4.253,
+            "score": 0.791
+          },
+          {
+            "word": "Text.",
+            "start": 4.293,
+            "end": 5.534,
+            "score": 0.926
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "start": 5.554,
+        "end": 8.055,
+        "text": "Sie hören den Text einmal.",
+        "words": [
+          {
+            "word": "Sie",
+            "start": 5.554,
+            "end": 5.674,
+            "score": 0.95
+          },
+          {
+            "word": "hören",
+            "start": 5.694,
+            "end": 5.974,
+            "score": 0.879
+          },
+          {
+            "word": "den",
+            "start": 6.014,
+            "end": 6.154,
+            "score": 0.861
+          },
+          {
+            "word": "Text",
+            "start": 6.194,
+            "end": 6.594,
+            "score": 0.998
+          },
+          {
+            "word": "einmal.",
+            "start": 6.654,
+            "end": 8.055,
+            "score": 0.85
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "start": 8.095,
+        "end": 11.296,
+        "text": "Dazu lösen Sie fünf Aufgaben.",
+        "words": [
+          {
+            "word": "Dazu",
+            "start": 8.095,
+            "end": 8.515,
+            "score": 0.962
+          },
+          {
+            "word": "lösen",
+            "start": 8.555,
+            "end": 8.875,
+            "score": 0.915
+          },
+          {
+            "word": "Sie",
+            "start": 8.895,
+            "end": 9.095,
+            "score": 0.971
+          },
+          {
+            "word": "fünf",
+            "start": 9.135,
+            "end": 9.476,
+            "score": 0.827
+          },
+          {
+            "word": "Aufgaben.",
+            "start": 9.516,
+            "end": 11.296,
+            "score": 0.948
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "start": 11.336,
+        "end": 20.881,
+        "text": "Wählen Sie bei jeder Aufgabe die richtige Lösung A, B oder C. Lesen Sie jetzt die Aufgaben 11 bis 15.",
+        "words": [
+          {
+            "word": "Wählen",
+            "start": 11.336,
+            "end": 11.657,
+            "score": 0.917
+          },
+          {
+            "word": "Sie",
+            "start": 11.697,
+            "end": 11.817,
+            "score": 0.87
+          },
+          {
+            "word": "bei",
+            "start": 11.857,
+            "end": 12.037,
+            "score": 0.996
+          },
+          {
+            "word": "jeder",
+            "start": 12.057,
+            "end": 12.337,
+            "score": 0.851
+          },
+          {
+            "word": "Aufgabe",
+            "start": 12.377,
+            "end": 12.837,
+            "score": 0.895
+          },
+          {
+            "word": "die",
+            "start": 12.857,
+            "end": 12.977,
+            "score": 0.749
+          },
+          {
+            "word": "richtige",
+            "start": 13.017,
+            "end": 13.417,
+            "score": 0.921
+          },
+          {
+            "word": "Lösung",
+            "start": 13.457,
+            "end": 13.898,
+            "score": 0.873
+          },
+          {
+            "word": "A,",
+            "start": 13.978,
+            "end": 14.758,
+            "score": 0.898
+          },
+          {
+            "word": "B",
+            "start": 14.798,
+            "end": 15.318,
+            "score": 0.988
+          },
+          {
+            "word": "oder",
+            "start": 15.358,
+            "end": 15.658,
+            "score": 0.952
+          },
+          {
+            "word": "C.",
+            "start": 15.698,
+            "end": 17.299,
+            "score": 0.904
+          },
+          {
+            "word": "Lesen",
+            "start": 17.339,
+            "end": 17.619,
+            "score": 0.849
+          },
+          {
+            "word": "Sie",
+            "start": 17.639,
+            "end": 17.759,
+            "score": 0.878
+          },
+          {
+            "word": "jetzt",
+            "start": 17.799,
+            "end": 18.04,
+            "score": 0.987
+          },
+          {
+            "word": "die",
+            "start": 18.08,
+            "end": 18.22,
+            "score": 0.78
+          },
+          {
+            "word": "Aufgaben",
+            "start": 18.26,
+            "end": 18.8,
+            "score": 0.982
+          },
+          {
+            "word": "11",
+            "start": 18.88,
+            "end": 19.08,
+            "score": 0.94
+          },
+          {
+            "word": "bis",
+            "start": 19.1,
+            "end": 19.34,
+            "score": 0.934
+          },
+          {
+            "word": "15.",
+            "start": 19.38,
+            "end": 20.881,
+            "score": 0.853
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "start": 20.901,
+        "end": 22.982,
+        "text": "Dazu haben Sie 60 Sekunden Zeit.",
+        "words": [
+          {
+            "word": "Dazu",
+            "start": 20.901,
+            "end": 21.241,
+            "score": 0.982
+          },
+          {
+            "word": "haben",
+            "start": 21.281,
+            "end": 21.541,
+            "score": 0.898
+          },
+          {
+            "word": "Sie",
+            "start": 21.581,
+            "end": 21.801,
+            "score": 0.824
+          },
+          {
+            "word": "60",
+            "start": 21.841,
+            "end": 22.222,
+            "score": 0.493
+          },
+          {
+            "word": "Sekunden",
+            "start": 22.242,
+            "end": 22.762,
+            "score": 0.922
+          },
+          {
+            "word": "Zeit.",
+            "start": 22.802,
+            "end": 22.982,
+            "score": 0.578
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "start": 83.698,
+        "end": 88.661,
+        "text": "Sie nehmen an einer Dampferschifffahrt auf dem Rhein teil.",
+        "words": [
+          {
+            "word": "Sie",
+            "start": 83.698,
+            "end": 83.818,
+            "score": 0.751
+          },
+          {
+            "word": "nehmen",
+            "start": 83.858,
+            "end": 84.138,
+            "score": 0.733
+          },
+          {
+            "word": "an",
+            "start": 84.158,
+            "end": 84.258,
+            "score": 0.902
+          },
+          {
+            "word": "einer",
+            "start": 84.299,
+            "end": 84.419,
+            "score": 0.69
+          },
+          {
+            "word": "Dampferschifffahrt",
+            "start": 84.519,
+            "end": 85.399,
+            "score": 0.845
+          },
+          {
+            "word": "auf",
+            "start": 85.439,
+            "end": 85.579,
+            "score": 0.928
+          },
+          {
+            "word": "dem",
+            "start": 85.599,
+            "end": 85.739,
+            "score": 0.89
+          },
+          {
+            "word": "Rhein",
+            "start": 85.799,
+            "end": 86.1,
+            "score": 0.806
+          },
+          {
+            "word": "teil.",
+            "start": 86.16,
+            "end": 88.661,
+            "score": 0.869
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "start": 88.721,
+        "end": 90.562,
+        "text": "Schönen guten Morgen, liebe Gäste.",
+        "words": [
+          {
+            "word": "Schönen",
+            "start": 88.721,
+            "end": 89.102,
+            "score": 0.529
+          },
+          {
+            "word": "guten",
+            "start": 89.122,
+            "end": 89.422,
+            "score": 0.872
+          },
+          {
+            "word": "Morgen,",
+            "start": 89.462,
+            "end": 89.742,
+            "score": 0.854
+          },
+          {
+            "word": "liebe",
+            "start": 89.762,
+            "end": 90.002,
+            "score": 0.916
+          },
+          {
+            "word": "Gäste.",
+            "start": 90.042,
+            "end": 90.562,
+            "score": 0.886
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "start": 90.583,
+        "end": 91.963,
+        "text": "Hallo Kinder.",
+        "words": [
+          {
+            "word": "Hallo",
+            "start": 90.583,
+            "end": 90.863,
+            "score": 0.813
+          },
+          {
+            "word": "Kinder.",
+            "start": 90.883,
+            "end": 91.963,
+            "score": 0.948
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "start": 92.003,
+        "end": 100.249,
+        "text": "Ich bin Kapitän Gerd Mainzer und ich begrüße Sie hier auf der Tagesdampferfahrt von Boppard nach Rödesheim.",
+        "words": [
+          {
+            "word": "Ich",
+            "start": 92.003,
+            "end": 92.164,
+            "score": 0.744
+          },
+          {
+            "word": "bin",
+            "start": 92.184,
+            "end": 92.424,
+            "score": 0.991
+          },
+          {
+            "word": "Kapitän",
+            "start": 92.464,
+            "end": 93.164,
+            "score": 0.931
+          },
+          {
+            "word": "Gerd",
+            "start": 93.184,
+            "end": 93.524,
+            "score": 0.877
+          },
+          {
+            "word": "Mainzer",
+            "start": 93.584,
+            "end": 94.405,
+            "score": 0.819
+          },
+          {
+            "word": "und",
+            "start": 94.445,
+            "end": 94.565,
+            "score": 0.752
+          },
+          {
+            "word": "ich",
+            "start": 94.605,
+            "end": 94.725,
+            "score": 0.833
+          },
+          {
+            "word": "begrüße",
+            "start": 94.765,
+            "end": 95.245,
+            "score": 0.83
+          },
+          {
+            "word": "Sie",
+            "start": 95.285,
+            "end": 95.406,
+            "score": 0.858
+          },
+          {
+            "word": "hier",
+            "start": 95.426,
+            "end": 95.786,
+            "score": 0.761
+          },
+          {
+            "word": "auf",
+            "start": 95.826,
+            "end": 96.066,
+            "score": 0.849
+          },
+          {
+            "word": "der",
+            "start": 96.106,
+            "end": 96.306,
+            "score": 0.937
+          },
+          {
+            "word": "Tagesdampferfahrt",
+            "start": 96.346,
+            "end": 97.907,
+            "score": 0.849
+          },
+          {
+            "word": "von",
+            "start": 97.947,
+            "end": 98.227,
+            "score": 0.943
+          },
+          {
+            "word": "Boppard",
+            "start": 98.267,
+            "end": 98.668,
+            "score": 0.812
+          },
+          {
+            "word": "nach",
+            "start": 98.688,
+            "end": 98.908,
+            "score": 0.918
+          },
+          {
+            "word": "Rödesheim.",
+            "start": 98.968,
+            "end": 100.249,
+            "score": 0.845
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "start": 100.289,
+        "end": 109.074,
+        "text": "Sie befinden sich auf dem zurzeit neuesten Schiff der Loreley-Linie Weinand, der Loreley Elegance, gebaut im Jahr 2009.",
+        "words": [
+          {
+            "word": "Sie",
+            "start": 100.289,
+            "end": 100.509,
+            "score": 0.839
+          },
+          {
+            "word": "befinden",
+            "start": 100.529,
+            "end": 100.929,
+            "score": 0.887
+          },
+          {
+            "word": "sich",
+            "start": 100.969,
+            "end": 101.329,
+            "score": 0.877
+          },
+          {
+            "word": "auf",
+            "start": 101.369,
+            "end": 101.549,
+            "score": 0.949
+          },
+          {
+            "word": "dem",
+            "start": 101.569,
+            "end": 101.81,
+            "score": 0.935
+          },
+          {
+            "word": "zurzeit",
+            "start": 101.85,
+            "end": 102.37,
+            "score": 0.911
+          },
+          {
+            "word": "neuesten",
+            "start": 102.41,
+            "end": 102.79,
+            "score": 0.882
+          },
+          {
+            "word": "Schiff",
+            "start": 102.83,
+            "end": 103.251,
+            "score": 0.871
+          },
+          {
+            "word": "der",
+            "start": 103.271,
+            "end": 103.451,
+            "score": 0.978
+          },
+          {
+            "word": "Loreley-Linie",
+            "start": 103.491,
+            "end": 104.571,
+            "score": 0.789
+          },
+          {
+            "word": "Weinand,",
+            "start": 104.611,
+            "end": 105.572,
+            "score": 0.862
+          },
+          {
+            "word": "der",
+            "start": 105.612,
+            "end": 106.032,
+            "score": 0.957
+          },
+          {
+            "word": "Loreley",
+            "start": 106.072,
+            "end": 106.813,
+            "score": 0.9
+          },
+          {
+            "word": "Elegance,",
+            "start": 106.873,
+            "end": 108.054,
+            "score": 0.834
+          },
+          {
+            "word": "gebaut",
+            "start": 108.074,
+            "end": 108.454,
+            "score": 0.928
+          },
+          {
+            "word": "im",
+            "start": 108.494,
+            "end": 108.614,
+            "score": 0.997
+          },
+          {
+            "word": "Jahr",
+            "start": 108.654,
+            "end": 108.954,
+            "score": 0.912
+          },
+          {
+            "word": "2009.",
+            "start": 108.974,
+            "end": 109.074,
+            "score": 0.952
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "start": 110.863,
+        "end": 114.366,
+        "text": "Sie haben sich für eine altbewährte Reederei entschieden.",
+        "words": [
+          {
+            "word": "Sie",
+            "start": 110.863,
+            "end": 111.003,
+            "score": 0.893
+          },
+          {
+            "word": "haben",
+            "start": 111.043,
+            "end": 111.223,
+            "score": 0.975
+          },
+          {
+            "word": "sich",
+            "start": 111.263,
+            "end": 111.504,
+            "score": 0.738
+          },
+          {
+            "word": "für",
+            "start": 111.524,
+            "end": 111.684,
+            "score": 0.993
+          },
+          {
+            "word": "eine",
+            "start": 111.724,
+            "end": 112.004,
+            "score": 0.987
+          },
+          {
+            "word": "altbewährte",
+            "start": 112.044,
+            "end": 112.785,
+            "score": 0.932
+          },
+          {
+            "word": "Reederei",
+            "start": 112.825,
+            "end": 113.225,
+            "score": 0.827
+          },
+          {
+            "word": "entschieden.",
+            "start": 113.265,
+            "end": 114.366,
+            "score": 0.84
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "start": 114.406,
+        "end": 119.99,
+        "text": "Denn die Linie Weinand betreibt bereits seit über 100 Jahren die Personenbeförderung auf dem Rhein.",
+        "words": [
+          {
+            "word": "Denn",
+            "start": 114.406,
+            "end": 114.546,
+            "score": 0.978
+          },
+          {
+            "word": "die",
+            "start": 114.586,
+            "end": 114.666,
+            "score": 0.833
+          },
+          {
+            "word": "Linie",
+            "start": 114.706,
+            "end": 115.046,
+            "score": 0.836
+          },
+          {
+            "word": "Weinand",
+            "start": 115.066,
+            "end": 115.587,
+            "score": 0.954
+          },
+          {
+            "word": "betreibt",
+            "start": 115.607,
+            "end": 116.007,
+            "score": 0.834
+          },
+          {
+            "word": "bereits",
+            "start": 116.027,
+            "end": 116.327,
+            "score": 0.85
+          },
+          {
+            "word": "seit",
+            "start": 116.367,
+            "end": 116.707,
+            "score": 0.865
+          },
+          {
+            "word": "über",
+            "start": 116.747,
+            "end": 117.088,
+            "score": 0.965
+          },
+          {
+            "word": "100",
+            "start": 117.408,
+            "end": 117.668,
+            "score": 0.633
+          },
+          {
+            "word": "Jahren",
+            "start": 117.708,
+            "end": 118.169,
+            "score": 0.934
+          },
+          {
+            "word": "die",
+            "start": 118.189,
+            "end": 118.309,
+            "score": 0.874
+          },
+          {
+            "word": "Personenbeförderung",
+            "start": 118.349,
+            "end": 119.47,
+            "score": 0.903
+          },
+          {
+            "word": "auf",
+            "start": 119.51,
+            "end": 119.61,
+            "score": 0.997
+          },
+          {
+            "word": "dem",
+            "start": 119.65,
+            "end": 119.75,
+            "score": 0.972
+          },
+          {
+            "word": "Rhein.",
+            "start": 119.81,
+            "end": 119.99,
+            "score": 0.528
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "start": 121.556,
+        "end": 137.302,
+        "text": "Die Strecke, die wir befahren werden, führt vorbei an Bad Salzig mit seinem beliebten Kurpark, an St. Gorshausen mit der Ruine Katz, die ist aber leider nicht zur Besichtigung freigegeben, und der Burg Maus, auf der regelmäßig Vogelflugschauen stattfinden.",
+        "words": [
+          {
+            "word": "Die",
+            "start": 121.556,
+            "end": 121.776,
+            "score": 0.79
+          },
+          {
+            "word": "Strecke,",
+            "start": 121.816,
+            "end": 122.136,
+            "score": 0.958
+          },
+          {
+            "word": "die",
+            "start": 122.156,
+            "end": 122.276,
+            "score": 0.857
+          },
+          {
+            "word": "wir",
+            "start": 122.296,
+            "end": 122.436,
+            "score": 0.755
+          },
+          {
+            "word": "befahren",
+            "start": 122.456,
+            "end": 122.857,
+            "score": 0.778
+          },
+          {
+            "word": "werden,",
+            "start": 122.897,
+            "end": 123.517,
+            "score": 0.971
+          },
+          {
+            "word": "führt",
+            "start": 123.537,
+            "end": 123.737,
+            "score": 0.882
+          },
+          {
+            "word": "vorbei",
+            "start": 123.777,
+            "end": 124.177,
+            "score": 0.908
+          },
+          {
+            "word": "an",
+            "start": 124.197,
+            "end": 124.317,
+            "score": 0.813
+          },
+          {
+            "word": "Bad",
+            "start": 124.357,
+            "end": 124.577,
+            "score": 0.856
+          },
+          {
+            "word": "Salzig",
+            "start": 124.597,
+            "end": 125.177,
+            "score": 0.603
+          },
+          {
+            "word": "mit",
+            "start": 125.197,
+            "end": 125.337,
+            "score": 0.882
+          },
+          {
+            "word": "seinem",
+            "start": 125.357,
+            "end": 125.578,
+            "score": 0.92
+          },
+          {
+            "word": "beliebten",
+            "start": 125.618,
+            "end": 125.958,
+            "score": 0.799
+          },
+          {
+            "word": "Kurpark,",
+            "start": 125.998,
+            "end": 126.998,
+            "score": 0.803
+          },
+          {
+            "word": "an",
+            "start": 127.038,
+            "end": 127.218,
+            "score": 0.912
+          },
+          {
+            "word": "St.",
+            "start": 127.258,
+            "end": 127.558,
+            "score": 0.65
+          },
+          {
+            "word": "Gorshausen",
+            "start": 127.578,
+            "end": 128.319,
+            "score": 0.833
+          },
+          {
+            "word": "mit",
+            "start": 128.339,
+            "end": 128.459,
+            "score": 0.989
+          },
+          {
+            "word": "der",
+            "start": 128.499,
+            "end": 128.619,
+            "score": 0.733
+          },
+          {
+            "word": "Ruine",
+            "start": 128.639,
+            "end": 128.959,
+            "score": 0.884
+          },
+          {
+            "word": "Katz,",
+            "start": 128.999,
+            "end": 129.719,
+            "score": 0.691
+          },
+          {
+            "word": "die",
+            "start": 129.739,
+            "end": 129.839,
+            "score": 0.806
+          },
+          {
+            "word": "ist",
+            "start": 129.859,
+            "end": 129.979,
+            "score": 0.871
+          },
+          {
+            "word": "aber",
+            "start": 130.019,
+            "end": 130.179,
+            "score": 0.929
+          },
+          {
+            "word": "leider",
+            "start": 130.199,
+            "end": 130.399,
+            "score": 0.868
+          },
+          {
+            "word": "nicht",
+            "start": 130.419,
+            "end": 130.579,
+            "score": 0.836
+          },
+          {
+            "word": "zur",
+            "start": 130.599,
+            "end": 130.719,
+            "score": 0.926
+          },
+          {
+            "word": "Besichtigung",
+            "start": 130.759,
+            "end": 131.3,
+            "score": 0.949
+          },
+          {
+            "word": "freigegeben,",
+            "start": 131.34,
+            "end": 132.52,
+            "score": 0.96
+          },
+          {
+            "word": "und",
+            "start": 132.54,
+            "end": 132.74,
+            "score": 0.891
+          },
+          {
+            "word": "der",
+            "start": 132.78,
+            "end": 132.92,
+            "score": 0.942
+          },
+          {
+            "word": "Burg",
+            "start": 132.94,
+            "end": 133.24,
+            "score": 0.882
+          },
+          {
+            "word": "Maus,",
+            "start": 133.28,
+            "end": 134.061,
+            "score": 0.933
+          },
+          {
+            "word": "auf",
+            "start": 134.081,
+            "end": 134.241,
+            "score": 0.837
+          },
+          {
+            "word": "der",
+            "start": 134.281,
+            "end": 134.461,
+            "score": 0.801
+          },
+          {
+            "word": "regelmäßig",
+            "start": 134.501,
+            "end": 135.141,
+            "score": 0.889
+          },
+          {
+            "word": "Vogelflugschauen",
+            "start": 135.181,
+            "end": 136.021,
+            "score": 0.874
+          },
+          {
+            "word": "stattfinden.",
+            "start": 136.061,
+            "end": 137.302,
+            "score": 0.988
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "start": 137.342,
+        "end": 142.504,
+        "text": "Von dort hat man übrigens auch Ausblick auf die gegenüberliegende Burg Rheinfels.",
+        "words": [
+          {
+            "word": "Von",
+            "start": 137.342,
+            "end": 137.462,
+            "score": 0.92
+          },
+          {
+            "word": "dort",
+            "start": 137.502,
+            "end": 137.642,
+            "score": 0.94
+          },
+          {
+            "word": "hat",
+            "start": 137.662,
+            "end": 137.782,
+            "score": 0.876
+          },
+          {
+            "word": "man",
+            "start": 137.822,
+            "end": 137.962,
+            "score": 0.923
+          },
+          {
+            "word": "übrigens",
+            "start": 137.982,
+            "end": 138.402,
+            "score": 0.893
+          },
+          {
+            "word": "auch",
+            "start": 138.442,
+            "end": 138.682,
+            "score": 0.885
+          },
+          {
+            "word": "Ausblick",
+            "start": 138.722,
+            "end": 139.203,
+            "score": 0.868
+          },
+          {
+            "word": "auf",
+            "start": 139.243,
+            "end": 139.403,
+            "score": 0.874
+          },
+          {
+            "word": "die",
+            "start": 139.423,
+            "end": 139.523,
+            "score": 0.683
+          },
+          {
+            "word": "gegenüberliegende",
+            "start": 139.543,
+            "end": 140.243,
+            "score": 0.887
+          },
+          {
+            "word": "Burg",
+            "start": 140.283,
+            "end": 140.543,
+            "score": 0.604
+          },
+          {
+            "word": "Rheinfels.",
+            "start": 140.603,
+            "end": 142.504,
+            "score": 0.694
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "start": 142.544,
+        "end": 151.027,
+        "text": "Wir passieren ebenfalls das romantische Bacharach mit der Burg Stalek, die heute als eine der schönsten Jugendherbergen im Rheintal gilt.",
+        "words": [
+          {
+            "word": "Wir",
+            "start": 142.544,
+            "end": 142.944,
+            "score": 0.99
+          },
+          {
+            "word": "passieren",
+            "start": 142.984,
+            "end": 143.464,
+            "score": 0.89
+          },
+          {
+            "word": "ebenfalls",
+            "start": 143.504,
+            "end": 143.944,
+            "score": 0.815
+          },
+          {
+            "word": "das",
+            "start": 143.984,
+            "end": 144.184,
+            "score": 0.927
+          },
+          {
+            "word": "romantische",
+            "start": 144.224,
+            "end": 144.905,
+            "score": 0.848
+          },
+          {
+            "word": "Bacharach",
+            "start": 144.925,
+            "end": 145.785,
+            "score": 0.86
+          },
+          {
+            "word": "mit",
+            "start": 145.805,
+            "end": 145.905,
+            "score": 0.912
+          },
+          {
+            "word": "der",
+            "start": 145.945,
+            "end": 146.065,
+            "score": 0.867
+          },
+          {
+            "word": "Burg",
+            "start": 146.085,
+            "end": 146.345,
+            "score": 0.852
+          },
+          {
+            "word": "Stalek,",
+            "start": 146.385,
+            "end": 147.546,
+            "score": 0.887
+          },
+          {
+            "word": "die",
+            "start": 147.566,
+            "end": 147.686,
+            "score": 0.842
+          },
+          {
+            "word": "heute",
+            "start": 147.726,
+            "end": 148.046,
+            "score": 0.901
+          },
+          {
+            "word": "als",
+            "start": 148.086,
+            "end": 148.346,
+            "score": 0.937
+          },
+          {
+            "word": "eine",
+            "start": 148.366,
+            "end": 148.546,
+            "score": 0.813
+          },
+          {
+            "word": "der",
+            "start": 148.566,
+            "end": 148.686,
+            "score": 0.945
+          },
+          {
+            "word": "schönsten",
+            "start": 148.726,
+            "end": 149.306,
+            "score": 0.876
+          },
+          {
+            "word": "Jugendherbergen",
+            "start": 149.346,
+            "end": 150.147,
+            "score": 0.927
+          },
+          {
+            "word": "im",
+            "start": 150.187,
+            "end": 150.307,
+            "score": 0.97
+          },
+          {
+            "word": "Rheintal",
+            "start": 150.347,
+            "end": 150.827,
+            "score": 0.604
+          },
+          {
+            "word": "gilt.",
+            "start": 150.847,
+            "end": 151.027,
+            "score": 0.27
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "start": 152.137,
+        "end": 162.165,
+        "text": "Über Bacharach hat schon der französische Schriftsteller Victor Hugo im 19. Jahrhundert geschrieben, dass es eine der schönsten Städte der Welt ist.",
+        "words": [
+          {
+            "word": "Über",
+            "start": 152.137,
+            "end": 152.377,
+            "score": 0.856
+          },
+          {
+            "word": "Bacharach",
+            "start": 152.417,
+            "end": 152.958,
+            "score": 0.821
+          },
+          {
+            "word": "hat",
+            "start": 152.978,
+            "end": 153.138,
+            "score": 0.909
+          },
+          {
+            "word": "schon",
+            "start": 153.158,
+            "end": 153.378,
+            "score": 0.836
+          },
+          {
+            "word": "der",
+            "start": 153.398,
+            "end": 153.578,
+            "score": 0.775
+          },
+          {
+            "word": "französische",
+            "start": 153.618,
+            "end": 154.299,
+            "score": 0.841
+          },
+          {
+            "word": "Schriftsteller",
+            "start": 154.339,
+            "end": 155.12,
+            "score": 0.91
+          },
+          {
+            "word": "Victor",
+            "start": 155.16,
+            "end": 155.68,
+            "score": 0.818
+          },
+          {
+            "word": "Hugo",
+            "start": 155.72,
+            "end": 156.641,
+            "score": 0.702
+          },
+          {
+            "word": "im",
+            "start": 156.681,
+            "end": 156.801,
+            "score": 0.983
+          },
+          {
+            "word": "19.",
+            "start": 156.841,
+            "end": 157.301,
+            "score": 0.597
+          },
+          {
+            "word": "Jahrhundert",
+            "start": 157.321,
+            "end": 157.722,
+            "score": 0.868
+          },
+          {
+            "word": "geschrieben,",
+            "start": 157.762,
+            "end": 158.683,
+            "score": 0.866
+          },
+          {
+            "word": "dass",
+            "start": 158.703,
+            "end": 158.863,
+            "score": 0.88
+          },
+          {
+            "word": "es",
+            "start": 158.903,
+            "end": 159.083,
+            "score": 0.89
+          },
+          {
+            "word": "eine",
+            "start": 159.103,
+            "end": 159.263,
+            "score": 0.906
+          },
+          {
+            "word": "der",
+            "start": 159.283,
+            "end": 159.463,
+            "score": 0.911
+          },
+          {
+            "word": "schönsten",
+            "start": 159.503,
+            "end": 160.124,
+            "score": 0.818
+          },
+          {
+            "word": "Städte",
+            "start": 160.164,
+            "end": 160.544,
+            "score": 0.866
+          },
+          {
+            "word": "der",
+            "start": 160.564,
+            "end": 160.684,
+            "score": 0.897
+          },
+          {
+            "word": "Welt",
+            "start": 160.724,
+            "end": 160.944,
+            "score": 0.997
+          },
+          {
+            "word": "ist.",
+            "start": 161.004,
+            "end": 162.165,
+            "score": 0.901
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "start": 162.205,
+        "end": 165.908,
+        "text": "Unsere Fahrt dauert drei Stunden und 45 Minuten.",
+        "words": [
+          {
+            "word": "Unsere",
+            "start": 162.205,
+            "end": 162.426,
+            "score": 0.857
+          },
+          {
+            "word": "Fahrt",
+            "start": 162.466,
+            "end": 162.786,
+            "score": 0.872
+          },
+          {
+            "word": "dauert",
+            "start": 162.826,
+            "end": 163.286,
+            "score": 0.925
+          },
+          {
+            "word": "drei",
+            "start": 163.326,
+            "end": 163.587,
+            "score": 0.889
+          },
+          {
+            "word": "Stunden",
+            "start": 163.627,
+            "end": 164.027,
+            "score": 0.964
+          },
+          {
+            "word": "und",
+            "start": 164.067,
+            "end": 164.227,
+            "score": 0.888
+          },
+          {
+            "word": "45",
+            "start": 164.647,
+            "end": 164.968,
+            "score": 0.489
+          },
+          {
+            "word": "Minuten.",
+            "start": 164.988,
+            "end": 165.908,
+            "score": 0.927
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "start": 165.948,
+        "end": 169.591,
+        "text": "In Rüdesheim haben Sie dann etwa drei Stunden Aufenthalt.",
+        "words": [
+          {
+            "word": "In",
+            "start": 165.948,
+            "end": 166.189,
+            "score": 0.784
+          },
+          {
+            "word": "Rüdesheim",
+            "start": 166.249,
+            "end": 166.729,
+            "score": 0.822
+          },
+          {
+            "word": "haben",
+            "start": 166.769,
+            "end": 167.069,
+            "score": 0.886
+          },
+          {
+            "word": "Sie",
+            "start": 167.089,
+            "end": 167.189,
+            "score": 0.894
+          },
+          {
+            "word": "dann",
+            "start": 167.21,
+            "end": 167.39,
+            "score": 0.843
+          },
+          {
+            "word": "etwa",
+            "start": 167.41,
+            "end": 167.73,
+            "score": 0.722
+          },
+          {
+            "word": "drei",
+            "start": 167.77,
+            "end": 168.03,
+            "score": 0.906
+          },
+          {
+            "word": "Stunden",
+            "start": 168.09,
+            "end": 168.471,
+            "score": 0.953
+          },
+          {
+            "word": "Aufenthalt.",
+            "start": 168.491,
+            "end": 169.591,
+            "score": 0.802
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "start": 169.631,
+        "end": 177.538,
+        "text": "Dort haben Sie die Möglichkeit, Siegfrieds mechanisches Musikkabinett, das Niederwalddenkmal oder die Drosselgasse zu besuchen.",
+        "words": [
+          {
+            "word": "Dort",
+            "start": 169.631,
+            "end": 169.752,
+            "score": 0.983
+          },
+          {
+            "word": "haben",
+            "start": 169.772,
+            "end": 169.972,
+            "score": 0.905
+          },
+          {
+            "word": "Sie",
+            "start": 170.012,
+            "end": 170.112,
+            "score": 0.939
+          },
+          {
+            "word": "die",
+            "start": 170.152,
+            "end": 170.212,
+            "score": 0.998
+          },
+          {
+            "word": "Möglichkeit,",
+            "start": 170.252,
+            "end": 170.812,
+            "score": 0.932
+          },
+          {
+            "word": "Siegfrieds",
+            "start": 170.832,
+            "end": 171.413,
+            "score": 0.938
+          },
+          {
+            "word": "mechanisches",
+            "start": 171.453,
+            "end": 172.154,
+            "score": 0.854
+          },
+          {
+            "word": "Musikkabinett,",
+            "start": 172.194,
+            "end": 173.355,
+            "score": 0.802
+          },
+          {
+            "word": "das",
+            "start": 173.375,
+            "end": 173.755,
+            "score": 0.941
+          },
+          {
+            "word": "Niederwalddenkmal",
+            "start": 173.795,
+            "end": 175.236,
+            "score": 0.929
+          },
+          {
+            "word": "oder",
+            "start": 175.276,
+            "end": 175.476,
+            "score": 0.883
+          },
+          {
+            "word": "die",
+            "start": 175.496,
+            "end": 175.676,
+            "score": 0.818
+          },
+          {
+            "word": "Drosselgasse",
+            "start": 175.736,
+            "end": 176.457,
+            "score": 0.785
+          },
+          {
+            "word": "zu",
+            "start": 176.477,
+            "end": 176.577,
+            "score": 0.762
+          },
+          {
+            "word": "besuchen.",
+            "start": 176.617,
+            "end": 177.538,
+            "score": 0.921
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "start": 177.578,
+        "end": 179.78,
+        "text": "Um 16 Uhr brechen wir dann zur Rückfahrt auf.",
+        "words": [
+          {
+            "word": "Um",
+            "start": 177.578,
+            "end": 177.738,
+            "score": 0.896
+          },
+          {
+            "word": "16",
+            "start": 177.758,
+            "end": 178.058,
+            "score": 0.578
+          },
+          {
+            "word": "Uhr",
+            "start": 178.118,
+            "end": 178.319,
+            "score": 0.757
+          },
+          {
+            "word": "brechen",
+            "start": 178.339,
+            "end": 178.599,
+            "score": 0.826
+          },
+          {
+            "word": "wir",
+            "start": 178.619,
+            "end": 178.719,
+            "score": 0.906
+          },
+          {
+            "word": "dann",
+            "start": 178.739,
+            "end": 178.959,
+            "score": 0.972
+          },
+          {
+            "word": "zur",
+            "start": 178.979,
+            "end": 179.179,
+            "score": 0.839
+          },
+          {
+            "word": "Rückfahrt",
+            "start": 179.219,
+            "end": 179.64,
+            "score": 0.803
+          },
+          {
+            "word": "auf.",
+            "start": 179.68,
+            "end": 179.78,
+            "score": 0.716
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "start": 180.878,
+        "end": 184.1,
+        "text": "So, kommen wir nun zum Praktischen.",
+        "words": [
+          {
+            "word": "So,",
+            "start": 180.878,
+            "end": 181.578,
+            "score": 0.804
+          },
+          {
+            "word": "kommen",
+            "start": 181.598,
+            "end": 181.819,
+            "score": 0.866
+          },
+          {
+            "word": "wir",
+            "start": 181.839,
+            "end": 181.979,
+            "score": 0.91
+          },
+          {
+            "word": "nun",
+            "start": 181.999,
+            "end": 182.239,
+            "score": 0.819
+          },
+          {
+            "word": "zum",
+            "start": 182.279,
+            "end": 182.539,
+            "score": 0.964
+          },
+          {
+            "word": "Praktischen.",
+            "start": 182.579,
+            "end": 184.1,
+            "score": 0.929
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "start": 184.12,
+        "end": 192.423,
+        "text": "Auf dem Dampfer können Sie an der Bar Kaffee und verschiedene andere warme und kalte Getränke kaufen und sich mit einem kleinen Snack versorgen.",
+        "words": [
+          {
+            "word": "Auf",
+            "start": 184.12,
+            "end": 184.22,
+            "score": 0.92
+          },
+          {
+            "word": "dem",
+            "start": 184.24,
+            "end": 184.36,
+            "score": 0.96
+          },
+          {
+            "word": "Dampfer",
+            "start": 184.4,
+            "end": 184.68,
+            "score": 0.723
+          },
+          {
+            "word": "können",
+            "start": 184.72,
+            "end": 184.94,
+            "score": 0.92
+          },
+          {
+            "word": "Sie",
+            "start": 184.96,
+            "end": 185.04,
+            "score": 0.876
+          },
+          {
+            "word": "an",
+            "start": 185.08,
+            "end": 185.18,
+            "score": 0.544
+          },
+          {
+            "word": "der",
+            "start": 185.2,
+            "end": 185.3,
+            "score": 0.867
+          },
+          {
+            "word": "Bar",
+            "start": 185.34,
+            "end": 185.64,
+            "score": 0.706
+          },
+          {
+            "word": "Kaffee",
+            "start": 185.66,
+            "end": 186.401,
+            "score": 0.84
+          },
+          {
+            "word": "und",
+            "start": 186.441,
+            "end": 186.621,
+            "score": 0.865
+          },
+          {
+            "word": "verschiedene",
+            "start": 186.641,
+            "end": 187.121,
+            "score": 0.82
+          },
+          {
+            "word": "andere",
+            "start": 187.181,
+            "end": 187.541,
+            "score": 0.878
+          },
+          {
+            "word": "warme",
+            "start": 187.581,
+            "end": 187.921,
+            "score": 0.863
+          },
+          {
+            "word": "und",
+            "start": 187.961,
+            "end": 188.141,
+            "score": 0.975
+          },
+          {
+            "word": "kalte",
+            "start": 188.181,
+            "end": 188.461,
+            "score": 0.92
+          },
+          {
+            "word": "Getränke",
+            "start": 188.481,
+            "end": 188.982,
+            "score": 0.911
+          },
+          {
+            "word": "kaufen",
+            "start": 189.022,
+            "end": 189.902,
+            "score": 0.982
+          },
+          {
+            "word": "und",
+            "start": 189.942,
+            "end": 190.042,
+            "score": 0.516
+          },
+          {
+            "word": "sich",
+            "start": 190.082,
+            "end": 190.222,
+            "score": 0.933
+          },
+          {
+            "word": "mit",
+            "start": 190.262,
+            "end": 190.362,
+            "score": 0.952
+          },
+          {
+            "word": "einem",
+            "start": 190.382,
+            "end": 190.582,
+            "score": 0.843
+          },
+          {
+            "word": "kleinen",
+            "start": 190.602,
+            "end": 190.902,
+            "score": 0.942
+          },
+          {
+            "word": "Snack",
+            "start": 190.963,
+            "end": 191.243,
+            "score": 0.731
+          },
+          {
+            "word": "versorgen.",
+            "start": 191.283,
+            "end": 192.423,
+            "score": 0.977
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "start": 192.463,
+        "end": 195.064,
+        "text": "Oder Sie besuchen unser Bordrestaurant.",
+        "words": [
+          {
+            "word": "Oder",
+            "start": 192.463,
+            "end": 192.723,
+            "score": 0.964
+          },
+          {
+            "word": "Sie",
+            "start": 192.743,
+            "end": 192.883,
+            "score": 0.946
+          },
+          {
+            "word": "besuchen",
+            "start": 192.923,
+            "end": 193.284,
+            "score": 0.904
+          },
+          {
+            "word": "unser",
+            "start": 193.324,
+            "end": 193.564,
+            "score": 0.624
+          },
+          {
+            "word": "Bordrestaurant.",
+            "start": 193.584,
+            "end": 195.064,
+            "score": 0.73
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "start": 195.104,
+        "end": 201.087,
+        "text": "Dort können Sie deftige warme Mahlzeiten aus der Bordküche und bekömmliche Weine vom Mittelrhein genießen.",
+        "words": [
+          {
+            "word": "Dort",
+            "start": 195.104,
+            "end": 195.304,
+            "score": 0.981
+          },
+          {
+            "word": "können",
+            "start": 195.324,
+            "end": 195.625,
+            "score": 0.874
+          },
+          {
+            "word": "Sie",
+            "start": 195.645,
+            "end": 195.845,
+            "score": 0.952
+          },
+          {
+            "word": "deftige",
+            "start": 195.885,
+            "end": 196.385,
+            "score": 0.912
+          },
+          {
+            "word": "warme",
+            "start": 196.425,
+            "end": 196.745,
+            "score": 0.955
+          },
+          {
+            "word": "Mahlzeiten",
+            "start": 196.785,
+            "end": 197.445,
+            "score": 0.861
+          },
+          {
+            "word": "aus",
+            "start": 197.465,
+            "end": 197.625,
+            "score": 0.793
+          },
+          {
+            "word": "der",
+            "start": 197.645,
+            "end": 197.786,
+            "score": 0.906
+          },
+          {
+            "word": "Bordküche",
+            "start": 197.826,
+            "end": 198.846,
+            "score": 0.895
+          },
+          {
+            "word": "und",
+            "start": 198.886,
+            "end": 199.026,
+            "score": 0.935
+          },
+          {
+            "word": "bekömmliche",
+            "start": 199.066,
+            "end": 199.646,
+            "score": 0.91
+          },
+          {
+            "word": "Weine",
+            "start": 199.686,
+            "end": 200.027,
+            "score": 0.96
+          },
+          {
+            "word": "vom",
+            "start": 200.047,
+            "end": 200.227,
+            "score": 0.974
+          },
+          {
+            "word": "Mittelrhein",
+            "start": 200.267,
+            "end": 200.647,
+            "score": 0.786
+          },
+          {
+            "word": "genießen.",
+            "start": 200.727,
+            "end": 201.087,
+            "score": 0.234
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "start": 202.288,
+        "end": 207.849,
+        "text": "Leider ist das Rauchen sowohl in den Innenräumen als auch auf den Freidecks verboten.",
+        "words": [
+          {
+            "word": "Leider",
+            "start": 202.288,
+            "end": 202.628,
+            "score": 0.827
+          },
+          {
+            "word": "ist",
+            "start": 202.668,
+            "end": 202.828,
+            "score": 0.774
+          },
+          {
+            "word": "das",
+            "start": 202.848,
+            "end": 203.088,
+            "score": 0.74
+          },
+          {
+            "word": "Rauchen",
+            "start": 203.148,
+            "end": 203.568,
+            "score": 0.93
+          },
+          {
+            "word": "sowohl",
+            "start": 203.588,
+            "end": 203.968,
+            "score": 0.93
+          },
+          {
+            "word": "in",
+            "start": 204.008,
+            "end": 204.088,
+            "score": 0.837
+          },
+          {
+            "word": "den",
+            "start": 204.108,
+            "end": 204.248,
+            "score": 0.957
+          },
+          {
+            "word": "Innenräumen",
+            "start": 204.308,
+            "end": 205.329,
+            "score": 0.945
+          },
+          {
+            "word": "als",
+            "start": 205.369,
+            "end": 205.609,
+            "score": 0.985
+          },
+          {
+            "word": "auch",
+            "start": 205.649,
+            "end": 205.809,
+            "score": 0.916
+          },
+          {
+            "word": "auf",
+            "start": 205.849,
+            "end": 205.989,
+            "score": 0.868
+          },
+          {
+            "word": "den",
+            "start": 206.029,
+            "end": 206.209,
+            "score": 0.975
+          },
+          {
+            "word": "Freidecks",
+            "start": 206.269,
+            "end": 206.809,
+            "score": 0.798
+          },
+          {
+            "word": "verboten.",
+            "start": 206.849,
+            "end": 207.849,
+            "score": 0.976
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "start": 207.869,
+        "end": 213.13,
+        "text": "Nur in der Raucherkabine rechts hinter dem Restaurant ist es gestattet.",
+        "words": [
+          {
+            "word": "Nur",
+            "start": 207.869,
+            "end": 208.169,
+            "score": 0.994
+          },
+          {
+            "word": "in",
+            "start": 208.209,
+            "end": 208.309,
+            "score": 0.94
+          },
+          {
+            "word": "der",
+            "start": 208.349,
+            "end": 208.509,
+            "score": 0.869
+          },
+          {
+            "word": "Raucherkabine",
+            "start": 208.589,
+            "end": 209.589,
+            "score": 0.832
+          },
+          {
+            "word": "rechts",
+            "start": 209.649,
+            "end": 210.089,
+            "score": 0.964
+          },
+          {
+            "word": "hinter",
+            "start": 210.109,
+            "end": 210.35,
+            "score": 0.947
+          },
+          {
+            "word": "dem",
+            "start": 210.37,
+            "end": 210.47,
+            "score": 0.994
+          },
+          {
+            "word": "Restaurant",
+            "start": 210.53,
+            "end": 211.41,
+            "score": 0.768
+          },
+          {
+            "word": "ist",
+            "start": 211.45,
+            "end": 211.59,
+            "score": 0.857
+          },
+          {
+            "word": "es",
+            "start": 211.63,
+            "end": 211.79,
+            "score": 0.99
+          },
+          {
+            "word": "gestattet.",
+            "start": 211.83,
+            "end": 213.13,
+            "score": 0.932
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "start": 213.15,
+        "end": 217.671,
+        "text": "Die Toiletten befinden sich im Innenraum links von der Bar.",
+        "words": [
+          {
+            "word": "Die",
+            "start": 213.15,
+            "end": 213.39,
+            "score": 0.81
+          },
+          {
+            "word": "Toiletten",
+            "start": 213.43,
+            "end": 214.03,
+            "score": 0.864
+          },
+          {
+            "word": "befinden",
+            "start": 214.05,
+            "end": 214.47,
+            "score": 0.849
+          },
+          {
+            "word": "sich",
+            "start": 214.51,
+            "end": 214.65,
+            "score": 0.884
+          },
+          {
+            "word": "im",
+            "start": 214.67,
+            "end": 214.83,
+            "score": 0.752
+          },
+          {
+            "word": "Innenraum",
+            "start": 214.87,
+            "end": 215.59,
+            "score": 0.909
+          },
+          {
+            "word": "links",
+            "start": 215.63,
+            "end": 216.011,
+            "score": 0.947
+          },
+          {
+            "word": "von",
+            "start": 216.051,
+            "end": 216.191,
+            "score": 0.851
+          },
+          {
+            "word": "der",
+            "start": 216.211,
+            "end": 216.291,
+            "score": 0.486
+          },
+          {
+            "word": "Bar.",
+            "start": 216.331,
+            "end": 217.671,
+            "score": 0.854
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "start": 217.711,
+        "end": 224.452,
+        "text": "Schauen Sie jetzt bitte nach links und lassen Sie sich von dem einzigartigen Panorama faszinieren.",
+        "words": [
+          {
+            "word": "Schauen",
+            "start": 217.711,
+            "end": 218.051,
+            "score": 0.663
+          },
+          {
+            "word": "Sie",
+            "start": 218.071,
+            "end": 218.191,
+            "score": 0.842
+          },
+          {
+            "word": "jetzt",
+            "start": 218.211,
+            "end": 218.411,
+            "score": 0.917
+          },
+          {
+            "word": "bitte",
+            "start": 218.451,
+            "end": 218.651,
+            "score": 0.949
+          },
+          {
+            "word": "nach",
+            "start": 218.671,
+            "end": 218.811,
+            "score": 0.954
+          },
+          {
+            "word": "links",
+            "start": 218.851,
+            "end": 219.471,
+            "score": 0.944
+          },
+          {
+            "word": "und",
+            "start": 219.511,
+            "end": 219.691,
+            "score": 0.943
+          },
+          {
+            "word": "lassen",
+            "start": 219.731,
+            "end": 220.031,
+            "score": 0.855
+          },
+          {
+            "word": "Sie",
+            "start": 220.051,
+            "end": 220.171,
+            "score": 0.888
+          },
+          {
+            "word": "sich",
+            "start": 220.211,
+            "end": 220.491,
+            "score": 0.897
+          },
+          {
+            "word": "von",
+            "start": 220.511,
+            "end": 220.631,
+            "score": 0.919
+          },
+          {
+            "word": "dem",
+            "start": 220.651,
+            "end": 220.871,
+            "score": 0.799
+          },
+          {
+            "word": "einzigartigen",
+            "start": 220.911,
+            "end": 221.792,
+            "score": 0.946
+          },
+          {
+            "word": "Panorama",
+            "start": 221.832,
+            "end": 222.632,
+            "score": 0.927
+          },
+          {
+            "word": "faszinieren.",
+            "start": 222.672,
+            "end": 224.452,
+            "score": 0.929
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "start": 224.472,
+        "end": 229.333,
+        "text": "Sie sehen vor sich den berühmten Loreley-Felsen, der zum UNESCO-Welterbe zählt.",
+        "words": [
+          {
+            "word": "Sie",
+            "start": 224.472,
+            "end": 224.572,
+            "score": 0.982
+          },
+          {
+            "word": "sehen",
+            "start": 224.612,
+            "end": 224.832,
+            "score": 0.882
+          },
+          {
+            "word": "vor",
+            "start": 224.872,
+            "end": 225.012,
+            "score": 0.758
+          },
+          {
+            "word": "sich",
+            "start": 225.032,
+            "end": 225.292,
+            "score": 0.852
+          },
+          {
+            "word": "den",
+            "start": 225.312,
+            "end": 225.472,
+            "score": 0.823
+          },
+          {
+            "word": "berühmten",
+            "start": 225.512,
+            "end": 226.152,
+            "score": 0.85
+          },
+          {
+            "word": "Loreley-Felsen,",
+            "start": 226.192,
+            "end": 227.353,
+            "score": 0.81
+          },
+          {
+            "word": "der",
+            "start": 227.373,
+            "end": 227.593,
+            "score": 0.806
+          },
+          {
+            "word": "zum",
+            "start": 227.613,
+            "end": 227.793,
+            "score": 0.972
+          },
+          {
+            "word": "UNESCO-Welterbe",
+            "start": 227.853,
+            "end": 229.033,
+            "score": 0.939
+          },
+          {
+            "word": "zählt.",
+            "start": 229.093,
+            "end": 229.333,
+            "score": 0.806
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "start": 230.383,
+        "end": 240.188,
+        "text": "Nach der Legende ist Loreley der Name einer Nixe auf dem Felsen, die sich ihre langen, goldenen Haare kämmte und dabei mit ihrem Gesang die Schiffe anzog.",
+        "words": [
+          {
+            "word": "Nach",
+            "start": 230.383,
+            "end": 230.483,
+            "score": 0.727
+          },
+          {
+            "word": "der",
+            "start": 230.503,
+            "end": 230.603,
+            "score": 0.846
+          },
+          {
+            "word": "Legende",
+            "start": 230.643,
+            "end": 231.063,
+            "score": 0.787
+          },
+          {
+            "word": "ist",
+            "start": 231.103,
+            "end": 231.244,
+            "score": 0.622
+          },
+          {
+            "word": "Loreley",
+            "start": 231.284,
+            "end": 231.864,
+            "score": 0.679
+          },
+          {
+            "word": "der",
+            "start": 231.904,
+            "end": 232.064,
+            "score": 0.907
+          },
+          {
+            "word": "Name",
+            "start": 232.104,
+            "end": 232.404,
+            "score": 0.939
+          },
+          {
+            "word": "einer",
+            "start": 232.424,
+            "end": 232.624,
+            "score": 0.755
+          },
+          {
+            "word": "Nixe",
+            "start": 232.664,
+            "end": 233.025,
+            "score": 0.855
+          },
+          {
+            "word": "auf",
+            "start": 233.045,
+            "end": 233.145,
+            "score": 0.908
+          },
+          {
+            "word": "dem",
+            "start": 233.185,
+            "end": 233.325,
+            "score": 0.864
+          },
+          {
+            "word": "Felsen,",
+            "start": 233.385,
+            "end": 234.265,
+            "score": 0.678
+          },
+          {
+            "word": "die",
+            "start": 234.285,
+            "end": 234.425,
+            "score": 0.876
+          },
+          {
+            "word": "sich",
+            "start": 234.465,
+            "end": 234.645,
+            "score": 0.86
+          },
+          {
+            "word": "ihre",
+            "start": 234.665,
+            "end": 234.845,
+            "score": 0.775
+          },
+          {
+            "word": "langen,",
+            "start": 234.886,
+            "end": 235.286,
+            "score": 0.827
+          },
+          {
+            "word": "goldenen",
+            "start": 235.306,
+            "end": 235.786,
+            "score": 0.9
+          },
+          {
+            "word": "Haare",
+            "start": 235.826,
+            "end": 236.166,
+            "score": 0.817
+          },
+          {
+            "word": "kämmte",
+            "start": 236.206,
+            "end": 237.167,
+            "score": 0.684
+          },
+          {
+            "word": "und",
+            "start": 237.207,
+            "end": 237.407,
+            "score": 0.617
+          },
+          {
+            "word": "dabei",
+            "start": 237.427,
+            "end": 237.707,
+            "score": 0.76
+          },
+          {
+            "word": "mit",
+            "start": 237.727,
+            "end": 237.887,
+            "score": 0.721
+          },
+          {
+            "word": "ihrem",
+            "start": 237.907,
+            "end": 238.127,
+            "score": 0.731
+          },
+          {
+            "word": "Gesang",
+            "start": 238.167,
+            "end": 238.527,
+            "score": 0.811
+          },
+          {
+            "word": "die",
+            "start": 238.547,
+            "end": 238.708,
+            "score": 0.682
+          },
+          {
+            "word": "Schiffe",
+            "start": 238.748,
+            "end": 239.088,
+            "score": 0.567
+          },
+          {
+            "word": "anzog.",
+            "start": 239.108,
+            "end": 240.188,
+            "score": 0.507
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "start": 240.208,
+        "end": 243.61,
+        "text": "Die achteten trotz der gefährlichen Strömung nicht mehr auf den Kurs.",
+        "words": [
+          {
+            "word": "Die",
+            "start": 240.208,
+            "end": 240.429,
+            "score": 0.673
+          },
+          {
+            "word": "achteten",
+            "start": 240.529,
+            "end": 241.069,
+            "score": 0.733
+          },
+          {
+            "word": "trotz",
+            "start": 241.109,
+            "end": 241.369,
+            "score": 0.869
+          },
+          {
+            "word": "der",
+            "start": 241.409,
+            "end": 241.569,
+            "score": 0.949
+          },
+          {
+            "word": "gefährlichen",
+            "start": 241.609,
+            "end": 242.149,
+            "score": 0.86
+          },
+          {
+            "word": "Strömung",
+            "start": 242.209,
+            "end": 242.67,
+            "score": 0.879
+          },
+          {
+            "word": "nicht",
+            "start": 242.71,
+            "end": 242.89,
+            "score": 0.874
+          },
+          {
+            "word": "mehr",
+            "start": 242.91,
+            "end": 243.03,
+            "score": 0.824
+          },
+          {
+            "word": "auf",
+            "start": 243.07,
+            "end": 243.17,
+            "score": 0.953
+          },
+          {
+            "word": "den",
+            "start": 243.21,
+            "end": 243.33,
+            "score": 0.843
+          },
+          {
+            "word": "Kurs.",
+            "start": 243.37,
+            "end": 243.61,
+            "score": 0.686
+          }
+        ]
+      }
+    ]
+  }
+}

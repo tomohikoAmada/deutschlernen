@@ -49,8 +49,14 @@ def main():
     )
     parser.add_argument(
         "--out",
-        default="data/transcripts_whisperx.json",
-        help="Local output JSON path (default: data/transcripts_whisperx.json).",
+        default="media/transcripts/transcripts_whisperx.json",
+        help="Local output JSON path (default: media/transcripts/transcripts_whisperx.json).",
+    )
+    parser.add_argument(
+        "--files",
+        nargs="+",
+        default=None,
+        help="Specific MP3 file(s) to upload and transcribe (default: all media/audio/*.mp3).",
     )
     args = parser.parse_args()
 
@@ -61,10 +67,18 @@ def main():
         )
         sys.exit(2)
 
-    mp3_files = sorted(glob.glob("*.mp3"))
+    mp3_files = (
+        sorted(args.files)
+        if args.files
+        else sorted(glob.glob(os.path.join("media", "audio", "**", "*.mp3"), recursive=True))
+    )
     if not mp3_files:
-        print("Error: no *.mp3 files found in current directory.", file=sys.stderr)
+        print("Error: no *.mp3 files found to transcribe.", file=sys.stderr)
         sys.exit(1)
+    for mp3 in mp3_files:
+        if not os.path.isfile(mp3):
+            print(f"Error: file not found: {mp3}", file=sys.stderr)
+            sys.exit(1)
 
     base_colab = ["colab", "--auth", args.auth]
     if args.public_api:
@@ -101,16 +115,7 @@ def main():
             else:
                 raise
 
-        # Ensure /content/audio exists and upload all MP3s
-        run_cmd(
-            base_colab
-            + [
-                "exec",
-                "-s",
-                session_name,
-                "--",
-            ]
-        ) if False else None
+        # Ensure /content/audio exists and upload selected MP3s
         subprocess.run(
             base_colab + ["exec", "-s", session_name],
             input="import os; os.makedirs('/content/audio', exist_ok=True)\n",
@@ -119,9 +124,10 @@ def main():
         )
 
         for mp3 in mp3_files:
+            remote_name = os.path.basename(mp3)
             run_cmd(
                 base_colab
-                + ["upload", "-s", session_name, mp3, f"/content/audio/{mp3}"]
+                + ["upload", "-s", session_name, mp3, f"/content/audio/{remote_name}"]
             )
 
         worker_path = os.path.join(

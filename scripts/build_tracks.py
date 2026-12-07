@@ -550,9 +550,13 @@ TRACKS_SPEC = [
     },
 ]
 
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+AUDIO_DIR = os.path.join(ROOT, "media", "audio")
+TRANSCRIPTS_DIR = os.path.join(ROOT, "media", "transcripts")
+
 out_tracks = []
 for t in TRACKS_SPEC:
-    audio = load_audio_16k(t["file"])
+    audio = load_audio_16k(os.path.join(AUDIO_DIR, "clips", t["file"]))
     dur = round(len(audio) / 16000.0, 3)
     env = rms_envelope(audio)
 
@@ -595,7 +599,7 @@ for t in TRACKS_SPEC:
 
     out_tracks.append({
         "id": t["id"],
-        "file": t["file"],
+        "file": f"clips/{t['file']}",
         "badge": t["badge"],
         "title": t["title"],
         "subtitle": t["subtitle"],
@@ -615,10 +619,11 @@ for t in TRACKS_SPEC:
         "sentences": sentences_out,
     })
 
-os.makedirs("data", exist_ok=True)
-with open("data/tracks.json", "w", encoding="utf-8") as fp:
+os.makedirs(TRANSCRIPTS_DIR, exist_ok=True)
+out_path = os.path.join(TRANSCRIPTS_DIR, "tracks.json")
+with open(out_path, "w", encoding="utf-8") as fp:
     json.dump(out_tracks, fp, ensure_ascii=False, indent=2)
 
-print(f"Wrote data/tracks.json with {len(out_tracks)} tracks.")
+print(f"Wrote {out_path} with {len(out_tracks)} tracks.")
 for tr in out_tracks:
     print(f"  {tr['file']} ({tr['duration']}s): {len(tr['sentences'])} sentences, intro={tr['intro']['start']}..{tr['intro']['end']}, repeat={tr['repeat']['start']}..{tr['repeat']['end']}")

@@ -1,0 +1,7764 @@
+[
+  {
+    "id": "beispiel",
+    "file": "clips/15-1_Beispiel.mp3",
+    "badge": "Beispiel",
+    "title": "Automatische Telefonauskunft — Firma Günthert",
+    "subtitle": "示例 · 自动电话语音通知",
+    "duration": 67.2,
+    "intro": {
+      "de": "Sie hören eine automatische Telefonauskunft.",
+      "zh": "您将听到一则自动电话语音通知。",
+      "start": 0.0,
+      "end": 2.86
+    },
+    "repeat": {
+      "de": "Sie hören jetzt den Text noch einmal.",
+      "zh": "现在您将再听一遍这段录音。",
+      "start": 33.77,
+      "end": 36.32
+    },
+    "sentences": [
+      {
+        "index": 1,
+        "de": "Herzlich willkommen bei der Firma Günthert.",
+        "zh": "诚挚欢迎致电 Günthert 公司。",
+        "p1": {
+          "start": 8.24,
+          "end": 10.77,
+          "words": [
+            {
+              "word": "Herzlich",
+              "start": 8.34,
+              "end": 8.82
+            },
+            {
+              "word": "willkommen",
+              "start": 8.82,
+              "end": 9.34
+            },
+            {
+              "word": "bei",
+              "start": 9.34,
+              "end": 9.46
+            },
+            {
+              "word": "der",
+              "start": 9.46,
+              "end": 9.58
+            },
+            {
+              "word": "Firma",
+              "start": 9.58,
+              "end": 9.98
+            },
+            {
+              "word": "Günthert.",
+              "start": 9.98,
+              "end": 10.54
+            }
+          ]
+        },
+        "p2": {
+          "start": 41.96,
+          "end": 44.37,
+          "words": [
+            {
+              "word": "Herzlich",
+              "start": 41.95,
+              "end": 42.43
+            },
+            {
+              "word": "willkommen",
+              "start": 42.43,
+              "end": 42.96
+            },
+            {
+              "word": "bei",
+              "start": 42.96,
+              "end": 43.06
+            },
+            {
+              "word": "der",
+              "start": 43.06,
+              "end": 43.18
+            },
+            {
+              "word": "Firma",
+              "start": 43.18,
+              "end": 43.58
+            },
+            {
+              "word": "Günthert.",
+              "start": 43.58,
+              "end": 44.14
+            }
+          ]
+        }
+      },
+      {
+        "index": 2,
+        "de": "Leider rufen Sie außerhalb unserer Geschäftszeiten an.",
+        "zh": "很抱歉，您是在我们的营业时间之外来电。",
+        "p1": {
+          "start": 10.94,
+          "end": 13.6,
+          "words": [
+            {
+              "word": "Leider",
+              "start": 11.04,
+              "end": 11.36
+            },
+            {
+              "word": "rufen",
+              "start": 11.36,
+              "end": 11.52
+            },
+            {
+              "word": "Sie",
+              "start": 11.52,
+              "end": 11.73
+            },
+            {
+              "word": "außerhalb",
+              "start": 11.73,
+              "end": 12.18
+            },
+            {
+              "word": "unserer",
+              "start": 12.18,
+              "end": 12.52
+            },
+            {
+              "word": "Geschäftszeiten",
+              "start": 12.52,
+              "end": 13.22
+            },
+            {
+              "word": "an.",
+              "start": 13.22,
+              "end": 13.56
+            }
+          ]
+        },
+        "p2": {
+          "start": 44.55,
+          "end": 47.21,
+          "words": [
+            {
+              "word": "Leider",
+              "start": 44.65,
+              "end": 44.97
+            },
+            {
+              "word": "rufen",
+              "start": 44.97,
+              "end": 45.12
+            },
+            {
+              "word": "Sie",
+              "start": 45.12,
+              "end": 45.43
+            },
+            {
+              "word": "außerhalb",
+              "start": 45.43,
+              "end": 45.79
+            },
+            {
+              "word": "unserer",
+              "start": 45.79,
+              "end": 46.14
+            },
+            {
+              "word": "Geschäftszeiten",
+              "start": 46.14,
+              "end": 46.82
+            },
+            {
+              "word": "an.",
+              "start": 46.82,
+              "end": 47.18
+            }
+          ]
+        }
+      },
+      {
+        "index": 3,
+        "de": "Diese sind montags bis donnerstags von 9 bis 20 Uhr, freitags von 9 bis 19 Uhr.",
+        "zh": "我们的营业时间为周一至周四 9:00 至 20:00，周五 9:00 至 19:00。",
+        "p1": {
+          "start": 14.01,
+          "end": 19.8,
+          "words": [
+            {
+              "word": "Diese",
+              "start": 14.11,
+              "end": 14.43
+            },
+            {
+              "word": "sind",
+              "start": 14.43,
+              "end": 14.62
+            },
+            {
+              "word": "montags",
+              "start": 14.62,
+              "end": 15.22
+            },
+            {
+              "word": "bis",
+              "start": 15.22,
+              "end": 15.4
+            },
+            {
+              "word": "donnerstags",
+              "start": 15.4,
+              "end": 16.07
+            },
+            {
+              "word": "von",
+              "start": 16.07,
+              "end": 16.27
+            },
+            {
+              "word": "9",
+              "start": 16.27,
+              "end": 16.49
+            },
+            {
+              "word": "bis",
+              "start": 16.49,
+              "end": 16.84
+            },
+            {
+              "word": "20",
+              "start": 16.84,
+              "end": 17.07
+            },
+            {
+              "word": "Uhr,",
+              "start": 17.07,
+              "end": 17.72
+            },
+            {
+              "word": "freitags",
+              "start": 17.72,
+              "end": 18.46
+            },
+            {
+              "word": "von",
+              "start": 18.46,
+              "end": 18.64
+            },
+            {
+              "word": "9",
+              "start": 18.64,
+              "end": 18.96
+            },
+            {
+              "word": "bis",
+              "start": 18.96,
+              "end": 19.26
+            },
+            {
+              "word": "19",
+              "start": 19.26,
+              "end": 19.51
+            },
+            {
+              "word": "Uhr.",
+              "start": 19.51,
+              "end": 19.77
+            }
+          ]
+        },
+        "p2": {
+          "start": 47.62,
+          "end": 53.41,
+          "words": [
+            {
+              "word": "Diese",
+              "start": 47.72,
+              "end": 47.96
+            },
+            {
+              "word": "sind",
+              "start": 47.96,
+              "end": 48.22
+            },
+            {
+              "word": "montags",
+              "start": 48.22,
+              "end": 48.82
+            },
+            {
+              "word": "bis",
+              "start": 48.82,
+              "end": 49.0
+            },
+            {
+              "word": "donnerstags",
+              "start": 49.0,
+              "end": 49.68
+            },
+            {
+              "word": "von",
+              "start": 49.68,
+              "end": 49.84
+            },
+            {
+              "word": "9",
+              "start": 49.84,
+              "end": 50.1
+            },
+            {
+              "word": "bis",
+              "start": 50.1,
+              "end": 50.26
+            },
+            {
+              "word": "20",
+              "start": 50.26,
+              "end": 50.68
+            },
+            {
+              "word": "Uhr,",
+              "start": 50.68,
+              "end": 51.34
+            },
+            {
+              "word": "freitags",
+              "start": 51.34,
+              "end": 52.07
+            },
+            {
+              "word": "von",
+              "start": 52.07,
+              "end": 52.26
+            },
+            {
+              "word": "9",
+              "start": 52.26,
+              "end": 52.57
+            },
+            {
+              "word": "bis",
+              "start": 52.57,
+              "end": 52.88
+            },
+            {
+              "word": "19",
+              "start": 52.88,
+              "end": 53.12
+            },
+            {
+              "word": "Uhr.",
+              "start": 53.12,
+              "end": 53.38
+            }
+          ]
+        }
+      },
+      {
+        "index": 4,
+        "de": "Sie haben jedoch die Möglichkeit, nach dem Signalton Ihren Namen und Ihre Telefonnummer zu hinterlassen.",
+        "zh": "不过，您可以在提示音后留下您的姓名和电话号码。",
+        "p1": {
+          "start": 20.28,
+          "end": 25.43,
+          "words": [
+            {
+              "word": "Sie",
+              "start": 20.37,
+              "end": 20.44
+            },
+            {
+              "word": "haben",
+              "start": 20.44,
+              "end": 20.79
+            },
+            {
+              "word": "jedoch",
+              "start": 20.79,
+              "end": 21.06
+            },
+            {
+              "word": "die",
+              "start": 21.06,
+              "end": 21.17
+            },
+            {
+              "word": "Möglichkeit,",
+              "start": 21.17,
+              "end": 21.84
+            },
+            {
+              "word": "nach",
+              "start": 21.84,
+              "end": 22.04
+            },
+            {
+              "word": "dem",
+              "start": 22.04,
+              "end": 22.2
+            },
+            {
+              "word": "Signalton",
+              "start": 22.2,
+              "end": 22.85
+            },
+            {
+              "word": "Ihren",
+              "start": 22.85,
+              "end": 23.09
+            },
+            {
+              "word": "Namen",
+              "start": 23.09,
+              "end": 23.57
+            },
+            {
+              "word": "und",
+              "start": 23.57,
+              "end": 23.72
+            },
+            {
+              "word": "Ihre",
+              "start": 23.72,
+              "end": 23.96
+            },
+            {
+              "word": "Telefonnummer",
+              "start": 23.96,
+              "end": 24.63
+            },
+            {
+              "word": "zu",
+              "start": 24.63,
+              "end": 24.83
+            },
+            {
+              "word": "hinterlassen.",
+              "start": 24.83,
+              "end": 25.4
+            }
+          ]
+        },
+        "p2": {
+          "start": 53.89,
+          "end": 59.04,
+          "words": [
+            {
+              "word": "Sie",
+              "start": 53.99,
+              "end": 54.06
+            },
+            {
+              "word": "haben",
+              "start": 54.06,
+              "end": 54.4
+            },
+            {
+              "word": "jedoch",
+              "start": 54.4,
+              "end": 54.68
+            },
+            {
+              "word": "die",
+              "start": 54.68,
+              "end": 54.78
+            },
+            {
+              "word": "Möglichkeit,",
+              "start": 54.78,
+              "end": 55.45
+            },
+            {
+              "word": "nach",
+              "start": 55.45,
+              "end": 55.65
+            },
+            {
+              "word": "dem",
+              "start": 55.65,
+              "end": 55.82
+            },
+            {
+              "word": "Signalton",
+              "start": 55.82,
+              "end": 56.46
+            },
+            {
+              "word": "Ihren",
+              "start": 56.46,
+              "end": 56.69
+            },
+            {
+              "word": "Namen",
+              "start": 56.69,
+              "end": 57.18
+            },
+            {
+              "word": "und",
+              "start": 57.18,
+              "end": 57.33
+            },
+            {
+              "word": "Ihre",
+              "start": 57.33,
+              "end": 57.57
+            },
+            {
+              "word": "Telefonnummer",
+              "start": 57.57,
+              "end": 58.24
+            },
+            {
+              "word": "zu",
+              "start": 58.24,
+              "end": 58.44
+            },
+            {
+              "word": "hinterlassen.",
+              "start": 58.44,
+              "end": 59.02
+            }
+          ]
+        }
+      },
+      {
+        "index": 5,
+        "de": "Wir werden uns schnellstmöglich bei Ihnen melden.",
+        "zh": "我们会尽快与您联系。",
+        "p1": {
+          "start": 25.66,
+          "end": 28.43,
+          "words": [
+            {
+              "word": "Wir",
+              "start": 25.76,
+              "end": 25.94
+            },
+            {
+              "word": "werden",
+              "start": 25.94,
+              "end": 26.24
+            },
+            {
+              "word": "uns",
+              "start": 26.24,
+              "end": 26.47
+            },
+            {
+              "word": "schnellstmöglich",
+              "start": 26.47,
+              "end": 27.3
+            },
+            {
+              "word": "bei",
+              "start": 27.3,
+              "end": 27.42
+            },
+            {
+              "word": "Ihnen",
+              "start": 27.42,
+              "end": 27.61
+            },
+            {
+              "word": "melden.",
+              "start": 27.61,
+              "end": 28.07
+            }
+          ]
+        },
+        "p2": {
+          "start": 59.27,
+          "end": 62.05,
+          "words": [
+            {
+              "word": "Wir",
+              "start": 59.37,
+              "end": 59.56
+            },
+            {
+              "word": "werden",
+              "start": 59.56,
+              "end": 59.86
+            },
+            {
+              "word": "uns",
+              "start": 59.86,
+              "end": 60.08
+            },
+            {
+              "word": "schnellstmöglich",
+              "start": 60.08,
+              "end": 60.92
+            },
+            {
+              "word": "bei",
+              "start": 60.92,
+              "end": 61.04
+            },
+            {
+              "word": "Ihnen",
+              "start": 61.04,
+              "end": 61.22
+            },
+            {
+              "word": "melden.",
+              "start": 61.22,
+              "end": 61.68
+            }
+          ]
+        }
+      },
+      {
+        "index": 6,
+        "de": "Besuchen Sie uns auch im Internet unter www.guenthert.de.",
+        "zh": "也欢迎访问我们的网站 www.guenthert.de。",
+        "p1": {
+          "start": 28.62,
+          "end": 33.27,
+          "words": [
+            {
+              "word": "Besuchen",
+              "start": 28.72,
+              "end": 29.16
+            },
+            {
+              "word": "Sie",
+              "start": 29.16,
+              "end": 29.34
+            },
+            {
+              "word": "uns",
+              "start": 29.34,
+              "end": 29.44
+            },
+            {
+              "word": "auch",
+              "start": 29.44,
+              "end": 29.58
+            },
+            {
+              "word": "im",
+              "start": 29.58,
+              "end": 29.81
+            },
+            {
+              "word": "Internet",
+              "start": 29.81,
+              "end": 30.33
+            },
+            {
+              "word": "unter",
+              "start": 30.33,
+              "end": 30.84
+            },
+            {
+              "word": "www.guenthert.de.",
+              "start": 30.84,
+              "end": 31.47
+            }
+          ]
+        },
+        "p2": {
+          "start": 62.23,
+          "end": 66.46,
+          "words": [
+            {
+              "word": "Besuchen",
+              "start": 62.33,
+              "end": 62.78
+            },
+            {
+              "word": "Sie",
+              "start": 62.78,
+              "end": 62.96
+            },
+            {
+              "word": "uns",
+              "start": 62.96,
+              "end": 63.01
+            },
+            {
+              "word": "auch",
+              "start": 63.0,
+              "end": 63.19
+            },
+            {
+              "word": "im",
+              "start": 63.19,
+              "end": 63.52
+            },
+            {
+              "word": "Internet",
+              "start": 63.52,
+              "end": 63.94
+            },
+            {
+              "word": "unter",
+              "start": 63.94,
+              "end": 64.44
+            },
+            {
+              "word": "www.guenthert.de.",
+              "start": 64.44,
+              "end": 65.08
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "text1",
+    "file": "clips/15-1_Text1.mp3",
+    "badge": "Text 1",
+    "title": "Durchsage im Radio — Kinderreisepass in Österreich",
+    "subtitle": "短文 1 · 广播通知：奥地利儿童护照新规",
+    "duration": 121.8,
+    "intro": {
+      "de": "Sie hören eine Durchsage im Radio.",
+      "zh": "您将听到一则广播通知。",
+      "start": 0.0,
+      "end": 2.53
+    },
+    "repeat": {
+      "de": "Sie hören jetzt den Text noch einmal.",
+      "zh": "现在您将再听一遍这段录音。",
+      "start": 61.3,
+      "end": 63.73
+    },
+    "sentences": [
+      {
+        "index": 1,
+        "de": "Zum Abschluss unseres wöchentlichen Reisekuriers möchten wir Ihnen noch einen wichtigen Hinweis geben.",
+        "zh": "在本期每周旅游快讯的最后，我们想再为您提供一条重要提示。",
+        "p1": {
+          "start": 4.01,
+          "end": 9.19,
+          "words": [
+            {
+              "word": "Zum",
+              "start": 4.11,
+              "end": 4.38
+            },
+            {
+              "word": "Abschluss",
+              "start": 4.38,
+              "end": 4.8
+            },
+            {
+              "word": "unseres",
+              "start": 4.8,
+              "end": 5.32
+            },
+            {
+              "word": "wöchentlichen",
+              "start": 5.32,
+              "end": 5.94
+            },
+            {
+              "word": "Reisekuriers",
+              "start": 5.94,
+              "end": 6.85
+            },
+            {
+              "word": "möchten",
+              "start": 6.85,
+              "end": 7.15
+            },
+            {
+              "word": "wir",
+              "start": 7.15,
+              "end": 7.23
+            },
+            {
+              "word": "Ihnen",
+              "start": 7.23,
+              "end": 7.5
+            },
+            {
+              "word": "noch",
+              "start": 7.5,
+              "end": 7.74
+            },
+            {
+              "word": "einen",
+              "start": 7.74,
+              "end": 7.94
+            },
+            {
+              "word": "wichtigen",
+              "start": 7.94,
+              "end": 8.31
+            },
+            {
+              "word": "Hinweis",
+              "start": 8.31,
+              "end": 8.72
+            },
+            {
+              "word": "geben.",
+              "start": 8.72,
+              "end": 9.18
+            }
+          ]
+        },
+        "p2": {
+          "start": 64.77,
+          "end": 69.96,
+          "words": [
+            {
+              "word": "Zum",
+              "start": 64.88,
+              "end": 65.25
+            },
+            {
+              "word": "Abschluss",
+              "start": 65.25,
+              "end": 65.58
+            },
+            {
+              "word": "unseres",
+              "start": 65.58,
+              "end": 66.08
+            },
+            {
+              "word": "wöchentlichen",
+              "start": 66.08,
+              "end": 66.7
+            },
+            {
+              "word": "Reisekuriers",
+              "start": 66.7,
+              "end": 67.62
+            },
+            {
+              "word": "möchten",
+              "start": 67.62,
+              "end": 67.9
+            },
+            {
+              "word": "wir",
+              "start": 67.9,
+              "end": 68.06
+            },
+            {
+              "word": "Ihnen",
+              "start": 68.06,
+              "end": 68.26
+            },
+            {
+              "word": "noch",
+              "start": 68.26,
+              "end": 68.42
+            },
+            {
+              "word": "einen",
+              "start": 68.42,
+              "end": 68.7
+            },
+            {
+              "word": "wichtigen",
+              "start": 68.7,
+              "end": 69.12
+            },
+            {
+              "word": "Hinweis",
+              "start": 69.12,
+              "end": 69.48
+            },
+            {
+              "word": "geben.",
+              "start": 69.48,
+              "end": 69.94
+            }
+          ]
+        }
+      },
+      {
+        "index": 2,
+        "de": "Wie vom Innenministerium beschlossen, benötigen ab 15. Juni Buben und Mädchen in Österreich schon ab der Geburt bei Auslandsreisen einen eigenen Reisepass.",
+        "zh": "根据内政部的决定，自 6 月 15 日起，奥地利的男孩和女孩从出生起在出国旅行时就需要拥有自己的护照。",
+        "p1": {
+          "start": 9.65,
+          "end": 20.05,
+          "words": [
+            {
+              "word": "Wie",
+              "start": 9.74,
+              "end": 9.94
+            },
+            {
+              "word": "vom",
+              "start": 9.94,
+              "end": 10.16
+            },
+            {
+              "word": "Innenministerium",
+              "start": 10.16,
+              "end": 11.07
+            },
+            {
+              "word": "beschlossen,",
+              "start": 11.07,
+              "end": 11.86
+            },
+            {
+              "word": "benötigen",
+              "start": 11.86,
+              "end": 12.46
+            },
+            {
+              "word": "ab",
+              "start": 12.46,
+              "end": 12.62
+            },
+            {
+              "word": "15.",
+              "start": 12.62,
+              "end": 13.4
+            },
+            {
+              "word": "Juni",
+              "start": 13.4,
+              "end": 13.92
+            },
+            {
+              "word": "Buben",
+              "start": 13.92,
+              "end": 14.38
+            },
+            {
+              "word": "und",
+              "start": 14.38,
+              "end": 14.8
+            },
+            {
+              "word": "Mädchen",
+              "start": 14.8,
+              "end": 15.22
+            },
+            {
+              "word": "in",
+              "start": 15.22,
+              "end": 15.42
+            },
+            {
+              "word": "Österreich",
+              "start": 15.42,
+              "end": 16.08
+            },
+            {
+              "word": "schon",
+              "start": 16.08,
+              "end": 16.49
+            },
+            {
+              "word": "ab",
+              "start": 16.49,
+              "end": 16.76
+            },
+            {
+              "word": "der",
+              "start": 16.76,
+              "end": 16.92
+            },
+            {
+              "word": "Geburt",
+              "start": 16.92,
+              "end": 17.42
+            },
+            {
+              "word": "bei",
+              "start": 17.42,
+              "end": 17.62
+            },
+            {
+              "word": "Auslandsreisen",
+              "start": 17.62,
+              "end": 18.6
+            },
+            {
+              "word": "einen",
+              "start": 18.6,
+              "end": 18.85
+            },
+            {
+              "word": "eigenen",
+              "start": 18.85,
+              "end": 19.31
+            },
+            {
+              "word": "Reisepass.",
+              "start": 19.31,
+              "end": 20.03
+            }
+          ]
+        },
+        "p2": {
+          "start": 70.41,
+          "end": 80.74,
+          "words": [
+            {
+              "word": "Wie",
+              "start": 70.51,
+              "end": 70.7
+            },
+            {
+              "word": "vom",
+              "start": 70.7,
+              "end": 70.92
+            },
+            {
+              "word": "Innenministerium",
+              "start": 70.92,
+              "end": 71.84
+            },
+            {
+              "word": "beschlossen,",
+              "start": 71.84,
+              "end": 72.62
+            },
+            {
+              "word": "benötigen",
+              "start": 72.62,
+              "end": 73.2
+            },
+            {
+              "word": "ab",
+              "start": 73.2,
+              "end": 73.4
+            },
+            {
+              "word": "15.",
+              "start": 73.4,
+              "end": 74.2
+            },
+            {
+              "word": "Juni",
+              "start": 74.2,
+              "end": 74.68
+            },
+            {
+              "word": "Buben",
+              "start": 74.68,
+              "end": 75.14
+            },
+            {
+              "word": "und",
+              "start": 75.14,
+              "end": 75.54
+            },
+            {
+              "word": "Mädchen",
+              "start": 75.54,
+              "end": 75.98
+            },
+            {
+              "word": "in",
+              "start": 75.98,
+              "end": 76.1
+            },
+            {
+              "word": "Österreich",
+              "start": 76.1,
+              "end": 76.85
+            },
+            {
+              "word": "schon",
+              "start": 76.85,
+              "end": 77.25
+            },
+            {
+              "word": "ab",
+              "start": 77.25,
+              "end": 77.52
+            },
+            {
+              "word": "der",
+              "start": 77.52,
+              "end": 77.67
+            },
+            {
+              "word": "Geburt",
+              "start": 77.67,
+              "end": 78.2
+            },
+            {
+              "word": "bei",
+              "start": 78.2,
+              "end": 78.36
+            },
+            {
+              "word": "Auslandsreisen",
+              "start": 78.36,
+              "end": 79.36
+            },
+            {
+              "word": "einen",
+              "start": 79.36,
+              "end": 79.76
+            },
+            {
+              "word": "eigenen",
+              "start": 79.76,
+              "end": 80.09
+            },
+            {
+              "word": "Reisepass.",
+              "start": 80.09,
+              "end": 80.79
+            }
+          ]
+        }
+      },
+      {
+        "index": 3,
+        "de": "Es handelt sich dabei um eine Maßnahme gegen den weltweiten Kinderschmuggel.",
+        "zh": "这是一项打击全球拐卖儿童行为的举措。",
+        "p1": {
+          "start": 20.31,
+          "end": 24.51,
+          "words": [
+            {
+              "word": "Es",
+              "start": 20.4,
+              "end": 20.59
+            },
+            {
+              "word": "handelt",
+              "start": 20.59,
+              "end": 20.91
+            },
+            {
+              "word": "sich",
+              "start": 20.91,
+              "end": 21.09
+            },
+            {
+              "word": "dabei",
+              "start": 21.09,
+              "end": 21.6
+            },
+            {
+              "word": "um",
+              "start": 21.6,
+              "end": 21.86
+            },
+            {
+              "word": "eine",
+              "start": 21.86,
+              "end": 22.08
+            },
+            {
+              "word": "Maßnahme",
+              "start": 22.08,
+              "end": 22.67
+            },
+            {
+              "word": "gegen",
+              "start": 22.67,
+              "end": 22.92
+            },
+            {
+              "word": "den",
+              "start": 22.92,
+              "end": 23.08
+            },
+            {
+              "word": "weltweiten",
+              "start": 23.08,
+              "end": 23.76
+            },
+            {
+              "word": "Kinderschmuggel.",
+              "start": 23.76,
+              "end": 24.41
+            }
+          ]
+        },
+        "p2": {
+          "start": 80.74,
+          "end": 85.31,
+          "words": [
+            {
+              "word": "Es",
+              "start": 81.17,
+              "end": 81.36
+            },
+            {
+              "word": "handelt",
+              "start": 81.36,
+              "end": 81.68
+            },
+            {
+              "word": "sich",
+              "start": 81.68,
+              "end": 81.88
+            },
+            {
+              "word": "dabei",
+              "start": 81.88,
+              "end": 82.36
+            },
+            {
+              "word": "um",
+              "start": 82.36,
+              "end": 82.64
+            },
+            {
+              "word": "eine",
+              "start": 82.64,
+              "end": 82.93
+            },
+            {
+              "word": "Maßnahme",
+              "start": 82.93,
+              "end": 83.45
+            },
+            {
+              "word": "gegen",
+              "start": 83.45,
+              "end": 83.68
+            },
+            {
+              "word": "den",
+              "start": 83.68,
+              "end": 83.86
+            },
+            {
+              "word": "weltweiten",
+              "start": 83.86,
+              "end": 84.54
+            },
+            {
+              "word": "Kinderschmuggel.",
+              "start": 84.54,
+              "end": 85.18
+            }
+          ]
+        }
+      },
+      {
+        "index": 4,
+        "de": "Der Ansturm auf die Passämter hat bereits eingesetzt, doch werden noch rund 1,2 Millionen Kinder einen eigenen Pass benötigen, wenn sie heuer im Sommerurlaub ins Ausland reisen wollen.",
+        "zh": "护照办理处已经迎来了办证高峰，如果孩子们今年暑假想要出国旅游，仍将有约 120 万名儿童需要办理个人护照。",
+        "p1": {
+          "start": 24.73,
+          "end": 35.72,
+          "words": [
+            {
+              "word": "Der",
+              "start": 24.82,
+              "end": 24.98
+            },
+            {
+              "word": "Ansturm",
+              "start": 24.98,
+              "end": 25.46
+            },
+            {
+              "word": "auf",
+              "start": 25.46,
+              "end": 25.62
+            },
+            {
+              "word": "die",
+              "start": 25.62,
+              "end": 25.76
+            },
+            {
+              "word": "Passämter",
+              "start": 25.76,
+              "end": 26.47
+            },
+            {
+              "word": "hat",
+              "start": 26.47,
+              "end": 26.64
+            },
+            {
+              "word": "bereits",
+              "start": 26.64,
+              "end": 26.98
+            },
+            {
+              "word": "eingesetzt,",
+              "start": 26.98,
+              "end": 27.82
+            },
+            {
+              "word": "doch",
+              "start": 27.82,
+              "end": 28.06
+            },
+            {
+              "word": "werden",
+              "start": 28.06,
+              "end": 28.52
+            },
+            {
+              "word": "noch",
+              "start": 28.52,
+              "end": 28.66
+            },
+            {
+              "word": "rund",
+              "start": 28.66,
+              "end": 29.04
+            },
+            {
+              "word": "1,2",
+              "start": 29.04,
+              "end": 29.97
+            },
+            {
+              "word": "Millionen",
+              "start": 29.97,
+              "end": 30.48
+            },
+            {
+              "word": "Kinder",
+              "start": 30.48,
+              "end": 31.08
+            },
+            {
+              "word": "einen",
+              "start": 31.08,
+              "end": 31.47
+            },
+            {
+              "word": "eigenen",
+              "start": 31.47,
+              "end": 31.88
+            },
+            {
+              "word": "Pass",
+              "start": 31.88,
+              "end": 32.14
+            },
+            {
+              "word": "benötigen,",
+              "start": 32.14,
+              "end": 32.75
+            },
+            {
+              "word": "wenn",
+              "start": 32.75,
+              "end": 32.88
+            },
+            {
+              "word": "sie",
+              "start": 32.88,
+              "end": 33.04
+            },
+            {
+              "word": "heuer",
+              "start": 33.04,
+              "end": 33.38
+            },
+            {
+              "word": "im",
+              "start": 33.38,
+              "end": 33.52
+            },
+            {
+              "word": "Sommerurlaub",
+              "start": 33.52,
+              "end": 34.25
+            },
+            {
+              "word": "ins",
+              "start": 34.25,
+              "end": 34.52
+            },
+            {
+              "word": "Ausland",
+              "start": 34.52,
+              "end": 34.92
+            },
+            {
+              "word": "reisen",
+              "start": 34.92,
+              "end": 35.3
+            },
+            {
+              "word": "wollen.",
+              "start": 35.3,
+              "end": 35.68
+            }
+          ]
+        },
+        "p2": {
+          "start": 85.49,
+          "end": 96.48,
+          "words": [
+            {
+              "word": "Der",
+              "start": 85.59,
+              "end": 85.74
+            },
+            {
+              "word": "Ansturm",
+              "start": 85.74,
+              "end": 86.23
+            },
+            {
+              "word": "auf",
+              "start": 86.23,
+              "end": 86.38
+            },
+            {
+              "word": "die",
+              "start": 86.38,
+              "end": 86.52
+            },
+            {
+              "word": "Passämter",
+              "start": 86.52,
+              "end": 87.24
+            },
+            {
+              "word": "hat",
+              "start": 87.24,
+              "end": 87.4
+            },
+            {
+              "word": "bereits",
+              "start": 87.4,
+              "end": 87.74
+            },
+            {
+              "word": "eingesetzt,",
+              "start": 87.74,
+              "end": 88.59
+            },
+            {
+              "word": "doch",
+              "start": 88.59,
+              "end": 88.82
+            },
+            {
+              "word": "werden",
+              "start": 88.82,
+              "end": 89.3
+            },
+            {
+              "word": "noch",
+              "start": 89.3,
+              "end": 89.43
+            },
+            {
+              "word": "rund",
+              "start": 89.43,
+              "end": 89.81
+            },
+            {
+              "word": "1,2",
+              "start": 89.81,
+              "end": 90.74
+            },
+            {
+              "word": "Millionen",
+              "start": 90.74,
+              "end": 91.24
+            },
+            {
+              "word": "Kinder",
+              "start": 91.24,
+              "end": 91.84
+            },
+            {
+              "word": "einen",
+              "start": 91.84,
+              "end": 92.36
+            },
+            {
+              "word": "eigenen",
+              "start": 92.36,
+              "end": 92.66
+            },
+            {
+              "word": "Pass",
+              "start": 92.66,
+              "end": 92.92
+            },
+            {
+              "word": "benötigen,",
+              "start": 92.92,
+              "end": 93.52
+            },
+            {
+              "word": "wenn",
+              "start": 93.52,
+              "end": 93.64
+            },
+            {
+              "word": "sie",
+              "start": 93.64,
+              "end": 93.8
+            },
+            {
+              "word": "heuer",
+              "start": 93.8,
+              "end": 94.15
+            },
+            {
+              "word": "im",
+              "start": 94.15,
+              "end": 94.28
+            },
+            {
+              "word": "Sommerurlaub",
+              "start": 94.28,
+              "end": 95.02
+            },
+            {
+              "word": "ins",
+              "start": 95.02,
+              "end": 95.29
+            },
+            {
+              "word": "Ausland",
+              "start": 95.29,
+              "end": 95.69
+            },
+            {
+              "word": "reisen",
+              "start": 95.69,
+              "end": 96.08
+            },
+            {
+              "word": "wollen.",
+              "start": 96.08,
+              "end": 96.46
+            }
+          ]
+        }
+      },
+      {
+        "index": 5,
+        "de": "Wer keinen Pass hat, wird am Flughafen zurückgewiesen und darf nicht an Bord der Maschine.",
+        "zh": "没有护照的人将在机场被拒绝登机，无法搭乘航班。",
+        "p1": {
+          "start": 36.13,
+          "end": 41.42,
+          "words": [
+            {
+              "word": "Wer",
+              "start": 36.23,
+              "end": 36.45
+            },
+            {
+              "word": "keinen",
+              "start": 36.45,
+              "end": 36.82
+            },
+            {
+              "word": "Pass",
+              "start": 36.82,
+              "end": 37.0
+            },
+            {
+              "word": "hat,",
+              "start": 37.0,
+              "end": 37.48
+            },
+            {
+              "word": "wird",
+              "start": 37.48,
+              "end": 37.7
+            },
+            {
+              "word": "am",
+              "start": 37.7,
+              "end": 37.9
+            },
+            {
+              "word": "Flughafen",
+              "start": 37.9,
+              "end": 38.44
+            },
+            {
+              "word": "zurückgewiesen",
+              "start": 38.44,
+              "end": 39.36
+            },
+            {
+              "word": "und",
+              "start": 39.36,
+              "end": 39.64
+            },
+            {
+              "word": "darf",
+              "start": 39.64,
+              "end": 39.98
+            },
+            {
+              "word": "nicht",
+              "start": 39.98,
+              "end": 40.12
+            },
+            {
+              "word": "an",
+              "start": 40.12,
+              "end": 40.36
+            },
+            {
+              "word": "Bord",
+              "start": 40.36,
+              "end": 40.62
+            },
+            {
+              "word": "der",
+              "start": 40.62,
+              "end": 40.86
+            },
+            {
+              "word": "Maschine.",
+              "start": 40.86,
+              "end": 41.39
+            }
+          ]
+        },
+        "p2": {
+          "start": 96.9,
+          "end": 102.18,
+          "words": [
+            {
+              "word": "Wer",
+              "start": 97.0,
+              "end": 97.22
+            },
+            {
+              "word": "keinen",
+              "start": 97.22,
+              "end": 97.59
+            },
+            {
+              "word": "Pass",
+              "start": 97.59,
+              "end": 97.86
+            },
+            {
+              "word": "hat,",
+              "start": 97.86,
+              "end": 98.23
+            },
+            {
+              "word": "wird",
+              "start": 98.23,
+              "end": 98.46
+            },
+            {
+              "word": "am",
+              "start": 98.46,
+              "end": 98.7
+            },
+            {
+              "word": "Flughafen",
+              "start": 98.7,
+              "end": 99.21
+            },
+            {
+              "word": "zurückgewiesen",
+              "start": 99.21,
+              "end": 100.13
+            },
+            {
+              "word": "und",
+              "start": 100.13,
+              "end": 100.4
+            },
+            {
+              "word": "darf",
+              "start": 100.4,
+              "end": 100.76
+            },
+            {
+              "word": "nicht",
+              "start": 100.76,
+              "end": 100.89
+            },
+            {
+              "word": "an",
+              "start": 100.89,
+              "end": 101.12
+            },
+            {
+              "word": "Bord",
+              "start": 101.12,
+              "end": 101.4
+            },
+            {
+              "word": "der",
+              "start": 101.4,
+              "end": 101.64
+            },
+            {
+              "word": "Maschine.",
+              "start": 101.64,
+              "end": 102.16
+            }
+          ]
+        }
+      },
+      {
+        "index": 6,
+        "de": "Für Babys bis zwei Jahre ist das Dokument gratis.",
+        "zh": "两岁以下的婴儿可免费办理该证件。",
+        "p1": {
+          "start": 41.87,
+          "end": 44.99,
+          "words": [
+            {
+              "word": "Für",
+              "start": 41.97,
+              "end": 42.12
+            },
+            {
+              "word": "Babys",
+              "start": 42.12,
+              "end": 42.56
+            },
+            {
+              "word": "bis",
+              "start": 42.56,
+              "end": 42.8
+            },
+            {
+              "word": "zwei",
+              "start": 42.8,
+              "end": 43.14
+            },
+            {
+              "word": "Jahre",
+              "start": 43.14,
+              "end": 43.55
+            },
+            {
+              "word": "ist",
+              "start": 43.55,
+              "end": 43.74
+            },
+            {
+              "word": "das",
+              "start": 43.74,
+              "end": 43.91
+            },
+            {
+              "word": "Dokument",
+              "start": 43.91,
+              "end": 44.3
+            },
+            {
+              "word": "gratis.",
+              "start": 44.3,
+              "end": 44.94
+            }
+          ]
+        },
+        "p2": {
+          "start": 102.63,
+          "end": 105.75,
+          "words": [
+            {
+              "word": "Für",
+              "start": 102.73,
+              "end": 102.9
+            },
+            {
+              "word": "Babys",
+              "start": 102.9,
+              "end": 103.32
+            },
+            {
+              "word": "bis",
+              "start": 103.32,
+              "end": 103.56
+            },
+            {
+              "word": "zwei",
+              "start": 103.56,
+              "end": 103.9
+            },
+            {
+              "word": "Jahre",
+              "start": 103.9,
+              "end": 104.32
+            },
+            {
+              "word": "ist",
+              "start": 104.32,
+              "end": 104.51
+            },
+            {
+              "word": "das",
+              "start": 104.51,
+              "end": 104.68
+            },
+            {
+              "word": "Dokument",
+              "start": 104.68,
+              "end": 105.06
+            },
+            {
+              "word": "gratis.",
+              "start": 105.06,
+              "end": 105.72
+            }
+          ]
+        }
+      },
+      {
+        "index": 7,
+        "de": "Von zwei bis zwölf Jahre sind 30 Euro fällig.",
+        "zh": "两岁至十二岁需缴纳 30 欧元。",
+        "p1": {
+          "start": 45.0,
+          "end": 48.75,
+          "words": [
+            {
+              "word": "Von",
+              "start": 45.06,
+              "end": 45.34
+            },
+            {
+              "word": "zwei",
+              "start": 45.34,
+              "end": 45.64
+            },
+            {
+              "word": "bis",
+              "start": 45.64,
+              "end": 46.06
+            },
+            {
+              "word": "zwölf",
+              "start": 46.06,
+              "end": 46.26
+            },
+            {
+              "word": "Jahre",
+              "start": 46.26,
+              "end": 46.86
+            },
+            {
+              "word": "sind",
+              "start": 46.86,
+              "end": 47.21
+            },
+            {
+              "word": "30",
+              "start": 47.21,
+              "end": 47.72
+            },
+            {
+              "word": "Euro",
+              "start": 47.72,
+              "end": 48.0
+            },
+            {
+              "word": "fällig.",
+              "start": 48.0,
+              "end": 48.38
+            }
+          ]
+        },
+        "p2": {
+          "start": 105.78,
+          "end": 109.26,
+          "words": [
+            {
+              "word": "Von",
+              "start": 105.83,
+              "end": 106.02
+            },
+            {
+              "word": "zwei",
+              "start": 106.02,
+              "end": 106.42
+            },
+            {
+              "word": "bis",
+              "start": 106.42,
+              "end": 106.82
+            },
+            {
+              "word": "zwölf",
+              "start": 106.82,
+              "end": 107.02
+            },
+            {
+              "word": "Jahre",
+              "start": 107.02,
+              "end": 107.62
+            },
+            {
+              "word": "sind",
+              "start": 107.62,
+              "end": 107.97
+            },
+            {
+              "word": "30",
+              "start": 107.97,
+              "end": 108.43
+            },
+            {
+              "word": "Euro",
+              "start": 108.43,
+              "end": 108.77
+            },
+            {
+              "word": "fällig.",
+              "start": 108.77,
+              "end": 109.14
+            }
+          ]
+        }
+      },
+      {
+        "index": 8,
+        "de": "Für ältere Kinder sind 75,90 Euro zu zahlen.",
+        "zh": "年龄更大的儿童需支付 75.90 欧元。",
+        "p1": {
+          "start": 48.98,
+          "end": 53.31,
+          "words": [
+            {
+              "word": "Für",
+              "start": 49.08,
+              "end": 49.33
+            },
+            {
+              "word": "ältere",
+              "start": 49.33,
+              "end": 49.82
+            },
+            {
+              "word": "Kinder",
+              "start": 49.82,
+              "end": 50.39
+            },
+            {
+              "word": "sind",
+              "start": 50.39,
+              "end": 50.69
+            },
+            {
+              "word": "75,90",
+              "start": 50.69,
+              "end": 51.63
+            },
+            {
+              "word": "Euro",
+              "start": 51.63,
+              "end": 52.24
+            },
+            {
+              "word": "zu",
+              "start": 52.24,
+              "end": 52.39
+            },
+            {
+              "word": "zahlen.",
+              "start": 52.39,
+              "end": 52.88
+            }
+          ]
+        },
+        "p2": {
+          "start": 109.26,
+          "end": 113.69,
+          "words": [
+            {
+              "word": "Für",
+              "start": 109.85,
+              "end": 110.1
+            },
+            {
+              "word": "ältere",
+              "start": 110.1,
+              "end": 110.59
+            },
+            {
+              "word": "Kinder",
+              "start": 110.59,
+              "end": 111.15
+            },
+            {
+              "word": "sind",
+              "start": 111.15,
+              "end": 111.46
+            },
+            {
+              "word": "75,90",
+              "start": 111.46,
+              "end": 112.4
+            },
+            {
+              "word": "Euro",
+              "start": 112.4,
+              "end": 113.0
+            },
+            {
+              "word": "zu",
+              "start": 113.0,
+              "end": 113.15
+            },
+            {
+              "word": "zahlen.",
+              "start": 113.15,
+              "end": 113.64
+            }
+          ]
+        }
+      },
+      {
+        "index": 9,
+        "de": "Sollten Sie also eine Reise ins Ausland planen, kümmern Sie sich rechtzeitig um Beantragung des Reisepasses für Ihren Nachwuchs.",
+        "zh": "因此，如果您计划出国旅行，请及时为您的孩子申请办理护照。",
+        "p1": {
+          "start": 53.43,
+          "end": 60.45,
+          "words": [
+            {
+              "word": "Sollten",
+              "start": 53.61,
+              "end": 54.04
+            },
+            {
+              "word": "Sie",
+              "start": 54.04,
+              "end": 54.09
+            },
+            {
+              "word": "also",
+              "start": 54.08,
+              "end": 54.43
+            },
+            {
+              "word": "eine",
+              "start": 54.43,
+              "end": 54.57
+            },
+            {
+              "word": "Reise",
+              "start": 54.57,
+              "end": 54.78
+            },
+            {
+              "word": "ins",
+              "start": 54.78,
+              "end": 55.01
+            },
+            {
+              "word": "Ausland",
+              "start": 55.01,
+              "end": 55.47
+            },
+            {
+              "word": "planen,",
+              "start": 55.47,
+              "end": 56.07
+            },
+            {
+              "word": "kümmern",
+              "start": 56.07,
+              "end": 56.43
+            },
+            {
+              "word": "Sie",
+              "start": 56.43,
+              "end": 56.48
+            },
+            {
+              "word": "sich",
+              "start": 56.47,
+              "end": 56.73
+            },
+            {
+              "word": "rechtzeitig",
+              "start": 56.73,
+              "end": 57.38
+            },
+            {
+              "word": "um",
+              "start": 57.38,
+              "end": 57.55
+            },
+            {
+              "word": "Beantragung",
+              "start": 57.55,
+              "end": 58.28
+            },
+            {
+              "word": "des",
+              "start": 58.28,
+              "end": 58.46
+            },
+            {
+              "word": "Reisepasses",
+              "start": 58.46,
+              "end": 59.34
+            },
+            {
+              "word": "für",
+              "start": 59.34,
+              "end": 59.44
+            },
+            {
+              "word": "Ihren",
+              "start": 59.44,
+              "end": 59.74
+            },
+            {
+              "word": "Nachwuchs.",
+              "start": 59.74,
+              "end": 60.32
+            }
+          ]
+        },
+        "p2": {
+          "start": 114.28,
+          "end": 121.11,
+          "words": [
+            {
+              "word": "Sollten",
+              "start": 114.38,
+              "end": 114.71
+            },
+            {
+              "word": "Sie",
+              "start": 114.71,
+              "end": 114.85
+            },
+            {
+              "word": "also",
+              "start": 114.85,
+              "end": 115.2
+            },
+            {
+              "word": "eine",
+              "start": 115.2,
+              "end": 115.34
+            },
+            {
+              "word": "Reise",
+              "start": 115.34,
+              "end": 115.59
+            },
+            {
+              "word": "ins",
+              "start": 115.59,
+              "end": 115.78
+            },
+            {
+              "word": "Ausland",
+              "start": 115.78,
+              "end": 116.24
+            },
+            {
+              "word": "planen,",
+              "start": 116.24,
+              "end": 116.84
+            },
+            {
+              "word": "kümmern",
+              "start": 116.84,
+              "end": 117.2
+            },
+            {
+              "word": "Sie",
+              "start": 117.2,
+              "end": 117.25
+            },
+            {
+              "word": "sich",
+              "start": 117.24,
+              "end": 117.5
+            },
+            {
+              "word": "rechtzeitig",
+              "start": 117.5,
+              "end": 118.15
+            },
+            {
+              "word": "um",
+              "start": 118.15,
+              "end": 118.42
+            },
+            {
+              "word": "Beantragung",
+              "start": 118.42,
+              "end": 119.04
+            },
+            {
+              "word": "des",
+              "start": 119.04,
+              "end": 119.23
+            },
+            {
+              "word": "Reisepasses",
+              "start": 119.23,
+              "end": 120.1
+            },
+            {
+              "word": "für",
+              "start": 120.1,
+              "end": 120.2
+            },
+            {
+              "word": "Ihren",
+              "start": 120.2,
+              "end": 120.51
+            },
+            {
+              "word": "Nachwuchs.",
+              "start": 120.51,
+              "end": 121.04
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "text2",
+    "file": "clips/15-1_Text2.mp3",
+    "badge": "Text 2",
+    "title": "Automatische Telefonauskunft — Handelsblatt Hotline",
+    "subtitle": "短文 2 · 自动电话语音：《商报》热线与在线语言课程",
+    "duration": 131.4,
+    "intro": {
+      "de": "Sie hören eine automatische Telefonauskunft.",
+      "zh": "您将听到一则自动电话语音通知。",
+      "start": 0.02,
+      "end": 3.05
+    },
+    "repeat": {
+      "de": "Sie hören jetzt den Text noch einmal.",
+      "zh": "现在您将再听一遍这段录音。",
+      "start": 66.17,
+      "end": 68.64
+    },
+    "sentences": [
+      {
+        "index": 1,
+        "de": "Sie sind mit der Hotline des Handelsblatts verbunden.",
+        "zh": "您已接通《商报》（Handelsblatt）服务热线。",
+        "p1": {
+          "start": 8.25,
+          "end": 11.09,
+          "words": [
+            {
+              "word": "Sie",
+              "start": 8.35,
+              "end": 8.6
+            },
+            {
+              "word": "sind",
+              "start": 8.6,
+              "end": 8.84
+            },
+            {
+              "word": "mit",
+              "start": 8.84,
+              "end": 8.96
+            },
+            {
+              "word": "der",
+              "start": 8.96,
+              "end": 9.14
+            },
+            {
+              "word": "Hotline",
+              "start": 9.14,
+              "end": 9.56
+            },
+            {
+              "word": "des",
+              "start": 9.56,
+              "end": 9.67
+            },
+            {
+              "word": "Handelsblatts",
+              "start": 9.67,
+              "end": 10.48
+            },
+            {
+              "word": "verbunden.",
+              "start": 10.48,
+              "end": 11.06
+            }
+          ]
+        },
+        "p2": {
+          "start": 73.89,
+          "end": 76.73,
+          "words": [
+            {
+              "word": "Sie",
+              "start": 73.99,
+              "end": 74.24
+            },
+            {
+              "word": "sind",
+              "start": 74.24,
+              "end": 74.48
+            },
+            {
+              "word": "mit",
+              "start": 74.48,
+              "end": 74.6
+            },
+            {
+              "word": "der",
+              "start": 74.6,
+              "end": 74.79
+            },
+            {
+              "word": "Hotline",
+              "start": 74.79,
+              "end": 75.2
+            },
+            {
+              "word": "des",
+              "start": 75.2,
+              "end": 75.31
+            },
+            {
+              "word": "Handelsblatts",
+              "start": 75.31,
+              "end": 76.12
+            },
+            {
+              "word": "verbunden.",
+              "start": 76.12,
+              "end": 76.7
+            }
+          ]
+        }
+      },
+      {
+        "index": 2,
+        "de": "Wenn Sie eine Anzeige aufgeben wollen, wählen Sie die 1, Anzeigenschluss jeden Freitag, 15 Uhr.",
+        "zh": "如果您想刊登广告，请按 1，广告截稿时间为每周五 15 点。",
+        "p1": {
+          "start": 11.58,
+          "end": 17.78,
+          "words": [
+            {
+              "word": "Wenn",
+              "start": 11.67,
+              "end": 11.88
+            },
+            {
+              "word": "Sie",
+              "start": 11.88,
+              "end": 12.09
+            },
+            {
+              "word": "eine",
+              "start": 12.09,
+              "end": 12.28
+            },
+            {
+              "word": "Anzeige",
+              "start": 12.28,
+              "end": 12.74
+            },
+            {
+              "word": "aufgeben",
+              "start": 12.74,
+              "end": 13.28
+            },
+            {
+              "word": "wollen,",
+              "start": 13.28,
+              "end": 13.86
+            },
+            {
+              "word": "wählen",
+              "start": 13.86,
+              "end": 14.22
+            },
+            {
+              "word": "Sie",
+              "start": 14.22,
+              "end": 14.38
+            },
+            {
+              "word": "die",
+              "start": 14.38,
+              "end": 14.69
+            },
+            {
+              "word": "1,",
+              "start": 14.69,
+              "end": 15.19
+            },
+            {
+              "word": "Anzeigenschluss",
+              "start": 15.19,
+              "end": 16.1
+            },
+            {
+              "word": "jeden",
+              "start": 16.1,
+              "end": 16.44
+            },
+            {
+              "word": "Freitag,",
+              "start": 16.44,
+              "end": 16.92
+            },
+            {
+              "word": "15",
+              "start": 16.92,
+              "end": 17.5
+            },
+            {
+              "word": "Uhr.",
+              "start": 17.5,
+              "end": 17.74
+            }
+          ]
+        },
+        "p2": {
+          "start": 77.22,
+          "end": 83.42,
+          "words": [
+            {
+              "word": "Wenn",
+              "start": 77.31,
+              "end": 77.52
+            },
+            {
+              "word": "Sie",
+              "start": 77.52,
+              "end": 77.74
+            },
+            {
+              "word": "eine",
+              "start": 77.74,
+              "end": 77.92
+            },
+            {
+              "word": "Anzeige",
+              "start": 77.92,
+              "end": 78.37
+            },
+            {
+              "word": "aufgeben",
+              "start": 78.37,
+              "end": 78.93
+            },
+            {
+              "word": "wollen,",
+              "start": 78.93,
+              "end": 79.44
+            },
+            {
+              "word": "wählen",
+              "start": 79.44,
+              "end": 79.87
+            },
+            {
+              "word": "Sie",
+              "start": 79.87,
+              "end": 80.02
+            },
+            {
+              "word": "die",
+              "start": 80.02,
+              "end": 80.21
+            },
+            {
+              "word": "1,",
+              "start": 80.21,
+              "end": 80.78
+            },
+            {
+              "word": "Anzeigenschluss",
+              "start": 80.78,
+              "end": 81.74
+            },
+            {
+              "word": "jeden",
+              "start": 81.74,
+              "end": 82.01
+            },
+            {
+              "word": "Freitag,",
+              "start": 82.01,
+              "end": 82.56
+            },
+            {
+              "word": "15",
+              "start": 82.56,
+              "end": 83.15
+            },
+            {
+              "word": "Uhr.",
+              "start": 83.15,
+              "end": 83.38
+            }
+          ]
+        }
+      },
+      {
+        "index": 3,
+        "de": "Wenn Sie sich über das Angebot unseres Online-Sprachkurses informieren wollen, wählen Sie die 2, das Angebot gilt nur bis zum Letzten des Monats.",
+        "zh": "如果您想了解我们的在线语言课程优惠，请按 2，该优惠仅截至本月底。",
+        "p1": {
+          "start": 18.62,
+          "end": 27.98,
+          "words": [
+            {
+              "word": "Wenn",
+              "start": 18.66,
+              "end": 18.94
+            },
+            {
+              "word": "Sie",
+              "start": 18.94,
+              "end": 19.07
+            },
+            {
+              "word": "sich",
+              "start": 19.07,
+              "end": 19.32
+            },
+            {
+              "word": "über",
+              "start": 19.32,
+              "end": 19.42
+            },
+            {
+              "word": "das",
+              "start": 19.42,
+              "end": 19.62
+            },
+            {
+              "word": "Angebot",
+              "start": 19.62,
+              "end": 20.16
+            },
+            {
+              "word": "unseres",
+              "start": 20.16,
+              "end": 20.62
+            },
+            {
+              "word": "Online-Sprachkurses",
+              "start": 20.62,
+              "end": 21.9
+            },
+            {
+              "word": "informieren",
+              "start": 21.9,
+              "end": 22.6
+            },
+            {
+              "word": "wollen,",
+              "start": 22.6,
+              "end": 23.18
+            },
+            {
+              "word": "wählen",
+              "start": 23.18,
+              "end": 23.56
+            },
+            {
+              "word": "Sie",
+              "start": 23.56,
+              "end": 23.72
+            },
+            {
+              "word": "die",
+              "start": 23.72,
+              "end": 24.01
+            },
+            {
+              "word": "2,",
+              "start": 24.01,
+              "end": 24.62
+            },
+            {
+              "word": "das",
+              "start": 24.62,
+              "end": 25.03
+            },
+            {
+              "word": "Angebot",
+              "start": 25.03,
+              "end": 25.53
+            },
+            {
+              "word": "gilt",
+              "start": 25.53,
+              "end": 25.75
+            },
+            {
+              "word": "nur",
+              "start": 25.75,
+              "end": 26.02
+            },
+            {
+              "word": "bis",
+              "start": 26.02,
+              "end": 26.21
+            },
+            {
+              "word": "zum",
+              "start": 26.21,
+              "end": 26.4
+            },
+            {
+              "word": "Letzten",
+              "start": 26.4,
+              "end": 26.81
+            },
+            {
+              "word": "des",
+              "start": 26.81,
+              "end": 26.99
+            },
+            {
+              "word": "Monats.",
+              "start": 26.99,
+              "end": 27.35
+            }
+          ]
+        },
+        "p2": {
+          "start": 84.26,
+          "end": 93.63,
+          "words": [
+            {
+              "word": "Wenn",
+              "start": 84.3,
+              "end": 84.59
+            },
+            {
+              "word": "Sie",
+              "start": 84.59,
+              "end": 84.72
+            },
+            {
+              "word": "sich",
+              "start": 84.72,
+              "end": 84.96
+            },
+            {
+              "word": "über",
+              "start": 84.96,
+              "end": 85.06
+            },
+            {
+              "word": "das",
+              "start": 85.06,
+              "end": 85.2
+            },
+            {
+              "word": "Angebot",
+              "start": 85.2,
+              "end": 85.8
+            },
+            {
+              "word": "unseres",
+              "start": 85.8,
+              "end": 86.26
+            },
+            {
+              "word": "Online-Sprachkurses",
+              "start": 86.26,
+              "end": 87.55
+            },
+            {
+              "word": "informieren",
+              "start": 87.55,
+              "end": 88.24
+            },
+            {
+              "word": "wollen,",
+              "start": 88.24,
+              "end": 88.82
+            },
+            {
+              "word": "wählen",
+              "start": 88.82,
+              "end": 89.2
+            },
+            {
+              "word": "Sie",
+              "start": 89.2,
+              "end": 89.37
+            },
+            {
+              "word": "die",
+              "start": 89.37,
+              "end": 89.66
+            },
+            {
+              "word": "2,",
+              "start": 89.66,
+              "end": 90.26
+            },
+            {
+              "word": "das",
+              "start": 90.26,
+              "end": 90.68
+            },
+            {
+              "word": "Angebot",
+              "start": 90.68,
+              "end": 91.18
+            },
+            {
+              "word": "gilt",
+              "start": 91.18,
+              "end": 91.39
+            },
+            {
+              "word": "nur",
+              "start": 91.39,
+              "end": 91.66
+            },
+            {
+              "word": "bis",
+              "start": 91.66,
+              "end": 91.84
+            },
+            {
+              "word": "zum",
+              "start": 91.84,
+              "end": 92.04
+            },
+            {
+              "word": "Letzten",
+              "start": 92.04,
+              "end": 92.37
+            },
+            {
+              "word": "des",
+              "start": 92.37,
+              "end": 92.64
+            },
+            {
+              "word": "Monats.",
+              "start": 92.64,
+              "end": 92.99
+            }
+          ]
+        }
+      },
+      {
+        "index": 4,
+        "de": "Wollen Sie mit dem Sekretariat verbunden werden, wählen Sie die 3 oder warten Sie bitte.",
+        "zh": "如果您想转接至秘书处，请按 3 或请稍候。",
+        "p1": {
+          "start": 28.24,
+          "end": 33.8,
+          "words": [
+            {
+              "word": "Wollen",
+              "start": 28.34,
+              "end": 28.67
+            },
+            {
+              "word": "Sie",
+              "start": 28.67,
+              "end": 28.79
+            },
+            {
+              "word": "mit",
+              "start": 28.79,
+              "end": 28.9
+            },
+            {
+              "word": "dem",
+              "start": 28.9,
+              "end": 29.1
+            },
+            {
+              "word": "Sekretariat",
+              "start": 29.1,
+              "end": 29.8
+            },
+            {
+              "word": "verbunden",
+              "start": 29.8,
+              "end": 30.29
+            },
+            {
+              "word": "werden,",
+              "start": 30.29,
+              "end": 30.92
+            },
+            {
+              "word": "wählen",
+              "start": 30.92,
+              "end": 31.34
+            },
+            {
+              "word": "Sie",
+              "start": 31.34,
+              "end": 31.48
+            },
+            {
+              "word": "die",
+              "start": 31.48,
+              "end": 31.64
+            },
+            {
+              "word": "3",
+              "start": 31.64,
+              "end": 32.38
+            },
+            {
+              "word": "oder",
+              "start": 32.38,
+              "end": 32.82
+            },
+            {
+              "word": "warten",
+              "start": 32.82,
+              "end": 33.24
+            },
+            {
+              "word": "Sie",
+              "start": 33.24,
+              "end": 33.42
+            },
+            {
+              "word": "bitte.",
+              "start": 33.42,
+              "end": 33.74
+            }
+          ]
+        },
+        "p2": {
+          "start": 93.77,
+          "end": 99.44,
+          "words": [
+            {
+              "word": "Wollen",
+              "start": 93.98,
+              "end": 94.32
+            },
+            {
+              "word": "Sie",
+              "start": 94.32,
+              "end": 94.45
+            },
+            {
+              "word": "mit",
+              "start": 94.45,
+              "end": 94.54
+            },
+            {
+              "word": "dem",
+              "start": 94.54,
+              "end": 94.74
+            },
+            {
+              "word": "Sekretariat",
+              "start": 94.74,
+              "end": 95.44
+            },
+            {
+              "word": "verbunden",
+              "start": 95.44,
+              "end": 96.02
+            },
+            {
+              "word": "werden,",
+              "start": 96.02,
+              "end": 96.57
+            },
+            {
+              "word": "wählen",
+              "start": 96.57,
+              "end": 96.98
+            },
+            {
+              "word": "Sie",
+              "start": 96.98,
+              "end": 97.12
+            },
+            {
+              "word": "die",
+              "start": 97.12,
+              "end": 97.28
+            },
+            {
+              "word": "3",
+              "start": 97.28,
+              "end": 98.04
+            },
+            {
+              "word": "oder",
+              "start": 98.04,
+              "end": 98.46
+            },
+            {
+              "word": "warten",
+              "start": 98.46,
+              "end": 98.88
+            },
+            {
+              "word": "Sie",
+              "start": 98.88,
+              "end": 99.06
+            },
+            {
+              "word": "bitte.",
+              "start": 99.06,
+              "end": 99.38
+            }
+          ]
+        }
+      },
+      {
+        "index": 5,
+        "de": "Sichern Sie sich jetzt Ihre Karriere am Arbeitsplatz.",
+        "zh": "现在就为您的职场发展做好保障。",
+        "p1": {
+          "start": 35.3,
+          "end": 38.47,
+          "words": [
+            {
+              "word": "Sichern",
+              "start": 35.4,
+              "end": 35.88
+            },
+            {
+              "word": "Sie",
+              "start": 35.88,
+              "end": 36.02
+            },
+            {
+              "word": "sich",
+              "start": 36.02,
+              "end": 36.2
+            },
+            {
+              "word": "jetzt",
+              "start": 36.2,
+              "end": 36.47
+            },
+            {
+              "word": "Ihre",
+              "start": 36.47,
+              "end": 36.78
+            },
+            {
+              "word": "Karriere",
+              "start": 36.78,
+              "end": 37.46
+            },
+            {
+              "word": "am",
+              "start": 37.46,
+              "end": 37.56
+            },
+            {
+              "word": "Arbeitsplatz.",
+              "start": 37.56,
+              "end": 38.42
+            }
+          ]
+        },
+        "p2": {
+          "start": 100.94,
+          "end": 104.1,
+          "words": [
+            {
+              "word": "Sichern",
+              "start": 101.04,
+              "end": 101.52
+            },
+            {
+              "word": "Sie",
+              "start": 101.52,
+              "end": 101.66
+            },
+            {
+              "word": "sich",
+              "start": 101.66,
+              "end": 101.84
+            },
+            {
+              "word": "jetzt",
+              "start": 101.84,
+              "end": 102.11
+            },
+            {
+              "word": "Ihre",
+              "start": 102.11,
+              "end": 102.42
+            },
+            {
+              "word": "Karriere",
+              "start": 102.42,
+              "end": 103.1
+            },
+            {
+              "word": "am",
+              "start": 103.1,
+              "end": 103.21
+            },
+            {
+              "word": "Arbeitsplatz.",
+              "start": 103.21,
+              "end": 104.05
+            }
+          ]
+        }
+      },
+      {
+        "index": 6,
+        "de": "Wir bieten Ihnen den Online-Sprachkurs „WebPass Business English“, die flexible Alternative zum Privatunterricht, für 3 Monate und zum Preis von nur 99 Euro.",
+        "zh": "我们为您提供在线语言课程“WebPass Business English”，作为一对一私教的灵活替代方案，为期 3 个月，价格仅需 99 欧元。",
+        "p1": {
+          "start": 38.8,
+          "end": 50.78,
+          "words": [
+            {
+              "word": "Wir",
+              "start": 38.9,
+              "end": 39.07
+            },
+            {
+              "word": "bieten",
+              "start": 39.07,
+              "end": 39.46
+            },
+            {
+              "word": "Ihnen",
+              "start": 39.46,
+              "end": 39.78
+            },
+            {
+              "word": "den",
+              "start": 39.78,
+              "end": 39.96
+            },
+            {
+              "word": "Online-Sprachkurs",
+              "start": 39.96,
+              "end": 41.32
+            },
+            {
+              "word": "„WebPass",
+              "start": 41.32,
+              "end": 42.02
+            },
+            {
+              "word": "Business",
+              "start": 42.02,
+              "end": 42.54
+            },
+            {
+              "word": "English“,",
+              "start": 42.54,
+              "end": 43.26
+            },
+            {
+              "word": "die",
+              "start": 43.26,
+              "end": 43.52
+            },
+            {
+              "word": "flexible",
+              "start": 43.52,
+              "end": 44.24
+            },
+            {
+              "word": "Alternative",
+              "start": 44.24,
+              "end": 45.06
+            },
+            {
+              "word": "zum",
+              "start": 45.06,
+              "end": 45.27
+            },
+            {
+              "word": "Privatunterricht,",
+              "start": 45.27,
+              "end": 46.42
+            },
+            {
+              "word": "für",
+              "start": 46.42,
+              "end": 46.68
+            },
+            {
+              "word": "3",
+              "start": 46.68,
+              "end": 46.98
+            },
+            {
+              "word": "Monate",
+              "start": 46.98,
+              "end": 47.74
+            },
+            {
+              "word": "und",
+              "start": 47.74,
+              "end": 48.0
+            },
+            {
+              "word": "zum",
+              "start": 48.0,
+              "end": 48.21
+            },
+            {
+              "word": "Preis",
+              "start": 48.21,
+              "end": 48.62
+            },
+            {
+              "word": "von",
+              "start": 48.62,
+              "end": 48.76
+            },
+            {
+              "word": "nur",
+              "start": 48.76,
+              "end": 49.23
+            },
+            {
+              "word": "99",
+              "start": 49.23,
+              "end": 49.39
+            },
+            {
+              "word": "Euro.",
+              "start": 49.39,
+              "end": 49.69
+            }
+          ]
+        },
+        "p2": {
+          "start": 104.44,
+          "end": 116.42,
+          "words": [
+            {
+              "word": "Wir",
+              "start": 104.54,
+              "end": 104.72
+            },
+            {
+              "word": "bieten",
+              "start": 104.72,
+              "end": 105.1
+            },
+            {
+              "word": "Ihnen",
+              "start": 105.1,
+              "end": 105.42
+            },
+            {
+              "word": "den",
+              "start": 105.42,
+              "end": 105.6
+            },
+            {
+              "word": "Online-Sprachkurs",
+              "start": 105.6,
+              "end": 106.93
+            },
+            {
+              "word": "„WebPass",
+              "start": 106.93,
+              "end": 107.66
+            },
+            {
+              "word": "Business",
+              "start": 107.66,
+              "end": 108.18
+            },
+            {
+              "word": "English“,",
+              "start": 108.18,
+              "end": 108.9
+            },
+            {
+              "word": "die",
+              "start": 108.9,
+              "end": 109.16
+            },
+            {
+              "word": "flexible",
+              "start": 109.16,
+              "end": 109.88
+            },
+            {
+              "word": "Alternative",
+              "start": 109.88,
+              "end": 110.7
+            },
+            {
+              "word": "zum",
+              "start": 110.7,
+              "end": 110.9
+            },
+            {
+              "word": "Privatunterricht,",
+              "start": 110.9,
+              "end": 112.05
+            },
+            {
+              "word": "für",
+              "start": 112.05,
+              "end": 112.32
+            },
+            {
+              "word": "3",
+              "start": 112.32,
+              "end": 112.62
+            },
+            {
+              "word": "Monate",
+              "start": 112.62,
+              "end": 113.35
+            },
+            {
+              "word": "und",
+              "start": 113.35,
+              "end": 113.64
+            },
+            {
+              "word": "zum",
+              "start": 113.64,
+              "end": 113.84
+            },
+            {
+              "word": "Preis",
+              "start": 113.84,
+              "end": 114.26
+            },
+            {
+              "word": "von",
+              "start": 114.26,
+              "end": 114.4
+            },
+            {
+              "word": "nur",
+              "start": 114.4,
+              "end": 114.88
+            },
+            {
+              "word": "99",
+              "start": 114.88,
+              "end": 116.0
+            },
+            {
+              "word": "Euro.",
+              "start": 116.0,
+              "end": 116.4
+            }
+          ]
+        }
+      },
+      {
+        "index": 7,
+        "de": "Bestellung unter www.handelsblatt-shop.com oder telefonisch unter 800-302-056.",
+        "zh": "订购请访问 www.handelsblatt-shop.com，或致电 800-302-056。",
+        "p1": {
+          "start": 51.38,
+          "end": 60.84,
+          "words": [
+            {
+              "word": "Bestellung",
+              "start": 51.48,
+              "end": 52.07
+            },
+            {
+              "word": "unter",
+              "start": 52.07,
+              "end": 52.56
+            },
+            {
+              "word": "www.handelsblatt-shop.com",
+              "start": 52.56,
+              "end": 55.46
+            },
+            {
+              "word": "oder",
+              "start": 55.46,
+              "end": 55.88
+            },
+            {
+              "word": "telefonisch",
+              "start": 55.88,
+              "end": 56.54
+            },
+            {
+              "word": "unter",
+              "start": 56.54,
+              "end": 57.11
+            },
+            {
+              "word": "800-302-056.",
+              "start": 57.11,
+              "end": 57.76
+            }
+          ]
+        },
+        "p2": {
+          "start": 116.5,
+          "end": 126.53,
+          "words": [
+            {
+              "word": "Bestellung",
+              "start": 117.12,
+              "end": 117.72
+            },
+            {
+              "word": "unter",
+              "start": 117.72,
+              "end": 118.2
+            },
+            {
+              "word": "www.handelsblatt-shop.com",
+              "start": 118.2,
+              "end": 121.08
+            },
+            {
+              "word": "oder",
+              "start": 121.08,
+              "end": 121.52
+            },
+            {
+              "word": "telefonisch",
+              "start": 121.52,
+              "end": 122.18
+            },
+            {
+              "word": "unter",
+              "start": 122.18,
+              "end": 122.68
+            },
+            {
+              "word": "800-302-056.",
+              "start": 122.68,
+              "end": 123.4
+            }
+          ]
+        }
+      },
+      {
+        "index": 8,
+        "de": "Ich wiederhole: www.handelsblatt-shop.com.",
+        "zh": "我重复一遍：www.handelsblatt-shop.com。",
+        "p1": {
+          "start": 60.9,
+          "end": 66.09,
+          "words": [
+            {
+              "word": "Ich",
+              "start": 61.19,
+              "end": 61.34
+            },
+            {
+              "word": "wiederhole:",
+              "start": 61.34,
+              "end": 62.48
+            },
+            {
+              "word": "www.handelsblatt-shop.com.",
+              "start": 62.48,
+              "end": 63.17
+            }
+          ]
+        },
+        "p2": {
+          "start": 126.74,
+          "end": 130.64,
+          "words": [
+            {
+              "word": "Ich",
+              "start": 126.79,
+              "end": 130.52
+            },
+            {
+              "word": "wiederhole:",
+              "start": 130.52,
+              "end": 130.6
+            },
+            {
+              "word": "www.handelsblatt-shop.com.",
+              "start": 130.6,
+              "end": 130.69
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "text3",
+    "file": "clips/15-1_Text3.mp3",
+    "badge": "Text 3",
+    "title": "Wetterbericht im Radio — Berlin & Wochenende",
+    "subtitle": "短文 3 · 广播天气预报：柏林及周末天气",
+    "duration": 118.8,
+    "intro": {
+      "de": "Sie hören den Wetterbericht im Radio.",
+      "zh": "您将听到一则广播天气预报。",
+      "start": 0.0,
+      "end": 2.57
+    },
+    "repeat": {
+      "de": "Sie hören jetzt den Text noch einmal.",
+      "zh": "现在您将再听一遍这段录音。",
+      "start": 59.9,
+      "end": 62.36
+    },
+    "sentences": [
+      {
+        "index": 1,
+        "de": "Guten Abend, meine Damen und Herren.",
+        "zh": "女士们、先生们，晚上好。",
+        "p1": {
+          "start": 3.96,
+          "end": 5.81,
+          "words": [
+            {
+              "word": "Guten",
+              "start": 4.06,
+              "end": 4.34
+            },
+            {
+              "word": "Abend,",
+              "start": 4.34,
+              "end": 4.9
+            },
+            {
+              "word": "meine",
+              "start": 4.9,
+              "end": 5.06
+            },
+            {
+              "word": "Damen",
+              "start": 5.06,
+              "end": 5.3
+            },
+            {
+              "word": "und",
+              "start": 5.3,
+              "end": 5.4
+            },
+            {
+              "word": "Herren.",
+              "start": 5.4,
+              "end": 5.77
+            }
+          ]
+        },
+        "p2": {
+          "start": 63.63,
+          "end": 65.77,
+          "words": [
+            {
+              "word": "Guten",
+              "start": 63.73,
+              "end": 64.01
+            },
+            {
+              "word": "Abend,",
+              "start": 64.01,
+              "end": 64.46
+            },
+            {
+              "word": "meine",
+              "start": 64.46,
+              "end": 64.73
+            },
+            {
+              "word": "Damen",
+              "start": 64.73,
+              "end": 65.04
+            },
+            {
+              "word": "und",
+              "start": 65.04,
+              "end": 65.09
+            },
+            {
+              "word": "Herren.",
+              "start": 65.08,
+              "end": 65.44
+            }
+          ]
+        }
+      },
+      {
+        "index": 2,
+        "de": "Hören Sie jetzt das Wetter in Berlin für morgen, Donnerstag, 20. Juni, sowie die Wetterprognose für das kommende Wochenende.",
+        "zh": "下面请收听明天（6 月 20 日星期四）的柏林天气，以及即将到来的周末天气预报。",
+        "p1": {
+          "start": 6.31,
+          "end": 13.43,
+          "words": [
+            {
+              "word": "Hören",
+              "start": 6.42,
+              "end": 6.74
+            },
+            {
+              "word": "Sie",
+              "start": 6.74,
+              "end": 6.79
+            },
+            {
+              "word": "jetzt",
+              "start": 6.78,
+              "end": 7.06
+            },
+            {
+              "word": "das",
+              "start": 7.06,
+              "end": 7.24
+            },
+            {
+              "word": "Wetter",
+              "start": 7.24,
+              "end": 7.52
+            },
+            {
+              "word": "in",
+              "start": 7.52,
+              "end": 7.6
+            },
+            {
+              "word": "Berlin",
+              "start": 7.6,
+              "end": 8.0
+            },
+            {
+              "word": "für",
+              "start": 8.0,
+              "end": 8.18
+            },
+            {
+              "word": "morgen,",
+              "start": 8.18,
+              "end": 8.72
+            },
+            {
+              "word": "Donnerstag,",
+              "start": 8.72,
+              "end": 9.41
+            },
+            {
+              "word": "20.",
+              "start": 9.41,
+              "end": 10.04
+            },
+            {
+              "word": "Juni,",
+              "start": 10.04,
+              "end": 10.73
+            },
+            {
+              "word": "sowie",
+              "start": 10.73,
+              "end": 11.08
+            },
+            {
+              "word": "die",
+              "start": 11.08,
+              "end": 11.24
+            },
+            {
+              "word": "Wetterprognose",
+              "start": 11.24,
+              "end": 12.16
+            },
+            {
+              "word": "für",
+              "start": 12.16,
+              "end": 12.25
+            },
+            {
+              "word": "das",
+              "start": 12.25,
+              "end": 12.46
+            },
+            {
+              "word": "kommende",
+              "start": 12.46,
+              "end": 12.7
+            },
+            {
+              "word": "Wochenende.",
+              "start": 12.7,
+              "end": 13.38
+            }
+          ]
+        },
+        "p2": {
+          "start": 65.98,
+          "end": 73.1,
+          "words": [
+            {
+              "word": "Hören",
+              "start": 66.09,
+              "end": 66.4
+            },
+            {
+              "word": "Sie",
+              "start": 66.4,
+              "end": 66.45
+            },
+            {
+              "word": "jetzt",
+              "start": 66.44,
+              "end": 66.73
+            },
+            {
+              "word": "das",
+              "start": 66.73,
+              "end": 66.92
+            },
+            {
+              "word": "Wetter",
+              "start": 66.92,
+              "end": 67.18
+            },
+            {
+              "word": "in",
+              "start": 67.18,
+              "end": 67.26
+            },
+            {
+              "word": "Berlin",
+              "start": 67.26,
+              "end": 67.66
+            },
+            {
+              "word": "für",
+              "start": 67.66,
+              "end": 67.85
+            },
+            {
+              "word": "morgen,",
+              "start": 67.85,
+              "end": 68.38
+            },
+            {
+              "word": "Donnerstag,",
+              "start": 68.38,
+              "end": 69.08
+            },
+            {
+              "word": "20.",
+              "start": 69.08,
+              "end": 69.72
+            },
+            {
+              "word": "Juni,",
+              "start": 69.72,
+              "end": 70.4
+            },
+            {
+              "word": "sowie",
+              "start": 70.4,
+              "end": 70.74
+            },
+            {
+              "word": "die",
+              "start": 70.74,
+              "end": 70.9
+            },
+            {
+              "word": "Wetterprognose",
+              "start": 70.9,
+              "end": 71.82
+            },
+            {
+              "word": "für",
+              "start": 71.82,
+              "end": 71.93
+            },
+            {
+              "word": "das",
+              "start": 71.93,
+              "end": 72.14
+            },
+            {
+              "word": "kommende",
+              "start": 72.14,
+              "end": 72.38
+            },
+            {
+              "word": "Wochenende.",
+              "start": 72.38,
+              "end": 73.05
+            }
+          ]
+        }
+      },
+      {
+        "index": 3,
+        "de": "Morgen gibt es einen Wechsel von Sonnenschein und Wolken, aber ohne Regenfälle.",
+        "zh": "明天将是晴天与多云交替的天气，但没有降雨。",
+        "p1": {
+          "start": 14.05,
+          "end": 18.5,
+          "words": [
+            {
+              "word": "Morgen",
+              "start": 14.14,
+              "end": 14.6
+            },
+            {
+              "word": "gibt",
+              "start": 14.6,
+              "end": 14.75
+            },
+            {
+              "word": "es",
+              "start": 14.75,
+              "end": 14.86
+            },
+            {
+              "word": "einen",
+              "start": 14.86,
+              "end": 15.14
+            },
+            {
+              "word": "Wechsel",
+              "start": 15.14,
+              "end": 15.52
+            },
+            {
+              "word": "von",
+              "start": 15.52,
+              "end": 15.78
+            },
+            {
+              "word": "Sonnenschein",
+              "start": 15.78,
+              "end": 16.44
+            },
+            {
+              "word": "und",
+              "start": 16.44,
+              "end": 16.5
+            },
+            {
+              "word": "Wolken,",
+              "start": 16.5,
+              "end": 17.24
+            },
+            {
+              "word": "aber",
+              "start": 17.24,
+              "end": 17.64
+            },
+            {
+              "word": "ohne",
+              "start": 17.64,
+              "end": 17.88
+            },
+            {
+              "word": "Regenfälle.",
+              "start": 17.88,
+              "end": 18.35
+            }
+          ]
+        },
+        "p2": {
+          "start": 73.72,
+          "end": 78.16,
+          "words": [
+            {
+              "word": "Morgen",
+              "start": 73.81,
+              "end": 74.26
+            },
+            {
+              "word": "gibt",
+              "start": 74.26,
+              "end": 74.42
+            },
+            {
+              "word": "es",
+              "start": 74.42,
+              "end": 74.53
+            },
+            {
+              "word": "einen",
+              "start": 74.53,
+              "end": 74.81
+            },
+            {
+              "word": "Wechsel",
+              "start": 74.81,
+              "end": 75.2
+            },
+            {
+              "word": "von",
+              "start": 75.2,
+              "end": 75.45
+            },
+            {
+              "word": "Sonnenschein",
+              "start": 75.45,
+              "end": 76.12
+            },
+            {
+              "word": "und",
+              "start": 76.12,
+              "end": 76.17
+            },
+            {
+              "word": "Wolken,",
+              "start": 76.17,
+              "end": 76.7
+            },
+            {
+              "word": "aber",
+              "start": 76.7,
+              "end": 77.32
+            },
+            {
+              "word": "ohne",
+              "start": 77.32,
+              "end": 77.55
+            },
+            {
+              "word": "Regenfälle.",
+              "start": 77.55,
+              "end": 78.12
+            }
+          ]
+        }
+      },
+      {
+        "index": 4,
+        "de": "Im Tagesverlauf erreichen die Temperaturen Werte von 8 bis 18 Grad.",
+        "zh": "白天全天气温在 8 到 18 摄氏度之间。",
+        "p1": {
+          "start": 18.97,
+          "end": 23.48,
+          "words": [
+            {
+              "word": "Im",
+              "start": 19.07,
+              "end": 19.26
+            },
+            {
+              "word": "Tagesverlauf",
+              "start": 19.26,
+              "end": 20.07
+            },
+            {
+              "word": "erreichen",
+              "start": 20.07,
+              "end": 20.53
+            },
+            {
+              "word": "die",
+              "start": 20.53,
+              "end": 20.62
+            },
+            {
+              "word": "Temperaturen",
+              "start": 20.62,
+              "end": 21.38
+            },
+            {
+              "word": "Werte",
+              "start": 21.38,
+              "end": 21.73
+            },
+            {
+              "word": "von",
+              "start": 21.73,
+              "end": 22.12
+            },
+            {
+              "word": "8",
+              "start": 22.12,
+              "end": 22.26
+            },
+            {
+              "word": "bis",
+              "start": 22.26,
+              "end": 22.54
+            },
+            {
+              "word": "18",
+              "start": 22.54,
+              "end": 23.05
+            },
+            {
+              "word": "Grad.",
+              "start": 23.05,
+              "end": 23.44
+            }
+          ]
+        },
+        "p2": {
+          "start": 78.64,
+          "end": 83.15,
+          "words": [
+            {
+              "word": "Im",
+              "start": 78.74,
+              "end": 78.9
+            },
+            {
+              "word": "Tagesverlauf",
+              "start": 78.9,
+              "end": 79.74
+            },
+            {
+              "word": "erreichen",
+              "start": 79.74,
+              "end": 80.2
+            },
+            {
+              "word": "die",
+              "start": 80.2,
+              "end": 80.3
+            },
+            {
+              "word": "Temperaturen",
+              "start": 80.3,
+              "end": 81.06
+            },
+            {
+              "word": "Werte",
+              "start": 81.06,
+              "end": 81.44
+            },
+            {
+              "word": "von",
+              "start": 81.44,
+              "end": 81.8
+            },
+            {
+              "word": "8",
+              "start": 81.8,
+              "end": 81.93
+            },
+            {
+              "word": "bis",
+              "start": 81.93,
+              "end": 82.38
+            },
+            {
+              "word": "18",
+              "start": 82.38,
+              "end": 82.73
+            },
+            {
+              "word": "Grad.",
+              "start": 82.73,
+              "end": 83.12
+            }
+          ]
+        }
+      },
+      {
+        "index": 5,
+        "de": "Der westnordwestliche Wind weht schwach bis mäßig.",
+        "zh": "西北偏西风风力微弱至中等。",
+        "p1": {
+          "start": 24.08,
+          "end": 27.42,
+          "words": [
+            {
+              "word": "Der",
+              "start": 24.18,
+              "end": 24.5
+            },
+            {
+              "word": "westnordwestliche",
+              "start": 24.5,
+              "end": 25.57
+            },
+            {
+              "word": "Wind",
+              "start": 25.57,
+              "end": 26.04
+            },
+            {
+              "word": "weht",
+              "start": 26.04,
+              "end": 26.46
+            },
+            {
+              "word": "schwach",
+              "start": 26.46,
+              "end": 26.76
+            },
+            {
+              "word": "bis",
+              "start": 26.76,
+              "end": 26.94
+            },
+            {
+              "word": "mäßig.",
+              "start": 26.94,
+              "end": 27.39
+            }
+          ]
+        },
+        "p2": {
+          "start": 83.59,
+          "end": 87.33,
+          "words": [
+            {
+              "word": "Der",
+              "start": 83.85,
+              "end": 84.17
+            },
+            {
+              "word": "westnordwestliche",
+              "start": 84.17,
+              "end": 85.24
+            },
+            {
+              "word": "Wind",
+              "start": 85.24,
+              "end": 85.71
+            },
+            {
+              "word": "weht",
+              "start": 85.71,
+              "end": 86.04
+            },
+            {
+              "word": "schwach",
+              "start": 86.04,
+              "end": 86.44
+            },
+            {
+              "word": "bis",
+              "start": 86.44,
+              "end": 86.62
+            },
+            {
+              "word": "mäßig.",
+              "start": 86.62,
+              "end": 87.06
+            }
+          ]
+        }
+      },
+      {
+        "index": 6,
+        "de": "Am Freitag scheint häufig die Sonne, und es bleibt überall trocken.",
+        "zh": "星期五阳光充足，各地均保持干燥无雨。",
+        "p1": {
+          "start": 27.42,
+          "end": 31.76,
+          "words": [
+            {
+              "word": "Am",
+              "start": 27.95,
+              "end": 28.08
+            },
+            {
+              "word": "Freitag",
+              "start": 28.08,
+              "end": 28.5
+            },
+            {
+              "word": "scheint",
+              "start": 28.5,
+              "end": 28.81
+            },
+            {
+              "word": "häufig",
+              "start": 28.81,
+              "end": 29.21
+            },
+            {
+              "word": "die",
+              "start": 29.21,
+              "end": 29.36
+            },
+            {
+              "word": "Sonne,",
+              "start": 29.36,
+              "end": 29.86
+            },
+            {
+              "word": "und",
+              "start": 29.86,
+              "end": 30.14
+            },
+            {
+              "word": "es",
+              "start": 30.14,
+              "end": 30.36
+            },
+            {
+              "word": "bleibt",
+              "start": 30.36,
+              "end": 30.72
+            },
+            {
+              "word": "überall",
+              "start": 30.72,
+              "end": 31.1
+            },
+            {
+              "word": "trocken.",
+              "start": 31.1,
+              "end": 31.47
+            }
+          ]
+        },
+        "p2": {
+          "start": 87.52,
+          "end": 91.45,
+          "words": [
+            {
+              "word": "Am",
+              "start": 87.62,
+              "end": 87.75
+            },
+            {
+              "word": "Freitag",
+              "start": 87.75,
+              "end": 88.17
+            },
+            {
+              "word": "scheint",
+              "start": 88.17,
+              "end": 88.48
+            },
+            {
+              "word": "häufig",
+              "start": 88.48,
+              "end": 88.88
+            },
+            {
+              "word": "die",
+              "start": 88.88,
+              "end": 89.04
+            },
+            {
+              "word": "Sonne,",
+              "start": 89.04,
+              "end": 89.51
+            },
+            {
+              "word": "und",
+              "start": 89.51,
+              "end": 89.81
+            },
+            {
+              "word": "es",
+              "start": 89.81,
+              "end": 90.04
+            },
+            {
+              "word": "bleibt",
+              "start": 90.04,
+              "end": 90.38
+            },
+            {
+              "word": "überall",
+              "start": 90.38,
+              "end": 90.76
+            },
+            {
+              "word": "trocken.",
+              "start": 90.76,
+              "end": 91.14
+            }
+          ]
+        }
+      },
+      {
+        "index": 7,
+        "de": "Bis zum Nachmittag steigen die Temperaturen auf Werte bis 24 Grad.",
+        "zh": "截至下午，气温将升至最高 24 摄氏度。",
+        "p1": {
+          "start": 31.97,
+          "end": 36.2,
+          "words": [
+            {
+              "word": "Bis",
+              "start": 32.07,
+              "end": 32.21
+            },
+            {
+              "word": "zum",
+              "start": 32.21,
+              "end": 32.34
+            },
+            {
+              "word": "Nachmittag",
+              "start": 32.34,
+              "end": 33.06
+            },
+            {
+              "word": "steigen",
+              "start": 33.06,
+              "end": 33.36
+            },
+            {
+              "word": "die",
+              "start": 33.36,
+              "end": 33.44
+            },
+            {
+              "word": "Temperaturen",
+              "start": 33.44,
+              "end": 34.28
+            },
+            {
+              "word": "auf",
+              "start": 34.28,
+              "end": 34.47
+            },
+            {
+              "word": "Werte",
+              "start": 34.47,
+              "end": 34.82
+            },
+            {
+              "word": "bis",
+              "start": 34.82,
+              "end": 35.06
+            },
+            {
+              "word": "24",
+              "start": 35.06,
+              "end": 35.8
+            },
+            {
+              "word": "Grad.",
+              "start": 35.8,
+              "end": 36.16
+            }
+          ]
+        },
+        "p2": {
+          "start": 91.64,
+          "end": 95.87,
+          "words": [
+            {
+              "word": "Bis",
+              "start": 91.74,
+              "end": 91.88
+            },
+            {
+              "word": "zum",
+              "start": 91.88,
+              "end": 92.1
+            },
+            {
+              "word": "Nachmittag",
+              "start": 92.1,
+              "end": 92.72
+            },
+            {
+              "word": "steigen",
+              "start": 92.72,
+              "end": 93.04
+            },
+            {
+              "word": "die",
+              "start": 93.04,
+              "end": 93.12
+            },
+            {
+              "word": "Temperaturen",
+              "start": 93.12,
+              "end": 93.95
+            },
+            {
+              "word": "auf",
+              "start": 93.95,
+              "end": 94.14
+            },
+            {
+              "word": "Werte",
+              "start": 94.14,
+              "end": 94.48
+            },
+            {
+              "word": "bis",
+              "start": 94.48,
+              "end": 94.72
+            },
+            {
+              "word": "24",
+              "start": 94.72,
+              "end": 95.48
+            },
+            {
+              "word": "Grad.",
+              "start": 95.48,
+              "end": 95.84
+            }
+          ]
+        }
+      },
+      {
+        "index": 8,
+        "de": "Mäßiger Wind kommt aus südsüdöstlicher Richtung.",
+        "zh": "中等风力来自东南偏南方向。",
+        "p1": {
+          "start": 36.71,
+          "end": 39.78,
+          "words": [
+            {
+              "word": "Mäßiger",
+              "start": 36.81,
+              "end": 37.3
+            },
+            {
+              "word": "Wind",
+              "start": 37.3,
+              "end": 37.6
+            },
+            {
+              "word": "kommt",
+              "start": 37.6,
+              "end": 37.93
+            },
+            {
+              "word": "aus",
+              "start": 37.93,
+              "end": 38.18
+            },
+            {
+              "word": "südsüdöstlicher",
+              "start": 38.18,
+              "end": 39.36
+            },
+            {
+              "word": "Richtung.",
+              "start": 39.36,
+              "end": 39.74
+            }
+          ]
+        },
+        "p2": {
+          "start": 96.37,
+          "end": 99.45,
+          "words": [
+            {
+              "word": "Mäßiger",
+              "start": 96.48,
+              "end": 96.96
+            },
+            {
+              "word": "Wind",
+              "start": 96.96,
+              "end": 97.26
+            },
+            {
+              "word": "kommt",
+              "start": 97.26,
+              "end": 97.6
+            },
+            {
+              "word": "aus",
+              "start": 97.6,
+              "end": 97.84
+            },
+            {
+              "word": "südsüdöstlicher",
+              "start": 97.84,
+              "end": 99.02
+            },
+            {
+              "word": "Richtung.",
+              "start": 99.02,
+              "end": 99.4
+            }
+          ]
+        }
+      },
+      {
+        "index": 9,
+        "de": "Am Samstag bestimmen Gewitter und Regen das Himmelsbild.",
+        "zh": "星期六将以雷雨和降雨天气为主。",
+        "p1": {
+          "start": 40.53,
+          "end": 43.76,
+          "words": [
+            {
+              "word": "Am",
+              "start": 40.63,
+              "end": 40.82
+            },
+            {
+              "word": "Samstag",
+              "start": 40.82,
+              "end": 41.42
+            },
+            {
+              "word": "bestimmen",
+              "start": 41.42,
+              "end": 41.8
+            },
+            {
+              "word": "Gewitter",
+              "start": 41.8,
+              "end": 42.29
+            },
+            {
+              "word": "und",
+              "start": 42.29,
+              "end": 42.46
+            },
+            {
+              "word": "Regen",
+              "start": 42.46,
+              "end": 42.9
+            },
+            {
+              "word": "das",
+              "start": 42.9,
+              "end": 43.12
+            },
+            {
+              "word": "Himmelsbild.",
+              "start": 43.12,
+              "end": 43.72
+            }
+          ]
+        },
+        "p2": {
+          "start": 100.2,
+          "end": 103.43,
+          "words": [
+            {
+              "word": "Am",
+              "start": 100.3,
+              "end": 100.48
+            },
+            {
+              "word": "Samstag",
+              "start": 100.48,
+              "end": 101.08
+            },
+            {
+              "word": "bestimmen",
+              "start": 101.08,
+              "end": 101.46
+            },
+            {
+              "word": "Gewitter",
+              "start": 101.46,
+              "end": 101.96
+            },
+            {
+              "word": "und",
+              "start": 101.96,
+              "end": 102.13
+            },
+            {
+              "word": "Regen",
+              "start": 102.13,
+              "end": 102.58
+            },
+            {
+              "word": "das",
+              "start": 102.58,
+              "end": 102.8
+            },
+            {
+              "word": "Himmelsbild.",
+              "start": 102.8,
+              "end": 103.4
+            }
+          ]
+        }
+      },
+      {
+        "index": 10,
+        "de": "Hin und wieder kann aber auch die Sonne zum Vorschein kommen.",
+        "zh": "不过太阳偶尔也会露面。",
+        "p1": {
+          "start": 44.22,
+          "end": 46.79,
+          "words": [
+            {
+              "word": "Hin",
+              "start": 44.33,
+              "end": 44.44
+            },
+            {
+              "word": "und",
+              "start": 44.44,
+              "end": 44.54
+            },
+            {
+              "word": "wieder",
+              "start": 44.54,
+              "end": 44.82
+            },
+            {
+              "word": "kann",
+              "start": 44.82,
+              "end": 45.08
+            },
+            {
+              "word": "aber",
+              "start": 45.08,
+              "end": 45.18
+            },
+            {
+              "word": "auch",
+              "start": 45.18,
+              "end": 45.4
+            },
+            {
+              "word": "die",
+              "start": 45.4,
+              "end": 45.45
+            },
+            {
+              "word": "Sonne",
+              "start": 45.44,
+              "end": 45.81
+            },
+            {
+              "word": "zum",
+              "start": 45.81,
+              "end": 46.02
+            },
+            {
+              "word": "Vorschein",
+              "start": 46.02,
+              "end": 46.46
+            },
+            {
+              "word": "kommen.",
+              "start": 46.46,
+              "end": 46.75
+            }
+          ]
+        },
+        "p2": {
+          "start": 103.89,
+          "end": 106.46,
+          "words": [
+            {
+              "word": "Hin",
+              "start": 104.01,
+              "end": 104.09
+            },
+            {
+              "word": "und",
+              "start": 104.09,
+              "end": 104.21
+            },
+            {
+              "word": "wieder",
+              "start": 104.21,
+              "end": 104.5
+            },
+            {
+              "word": "kann",
+              "start": 104.5,
+              "end": 104.76
+            },
+            {
+              "word": "aber",
+              "start": 104.76,
+              "end": 104.85
+            },
+            {
+              "word": "auch",
+              "start": 104.85,
+              "end": 105.07
+            },
+            {
+              "word": "die",
+              "start": 105.07,
+              "end": 105.12
+            },
+            {
+              "word": "Sonne",
+              "start": 105.12,
+              "end": 105.48
+            },
+            {
+              "word": "zum",
+              "start": 105.48,
+              "end": 105.69
+            },
+            {
+              "word": "Vorschein",
+              "start": 105.69,
+              "end": 106.12
+            },
+            {
+              "word": "kommen.",
+              "start": 106.12,
+              "end": 106.42
+            }
+          ]
+        }
+      },
+      {
+        "index": 11,
+        "de": "Die Temperaturen erreichen bis zum Nachmittag Höchstwerte um 29 Grad.",
+        "zh": "到下午气温将达到 29 摄氏度左右的最高值。",
+        "p1": {
+          "start": 47.45,
+          "end": 51.83,
+          "words": [
+            {
+              "word": "Die",
+              "start": 47.55,
+              "end": 47.66
+            },
+            {
+              "word": "Temperaturen",
+              "start": 47.66,
+              "end": 48.52
+            },
+            {
+              "word": "erreichen",
+              "start": 48.52,
+              "end": 48.98
+            },
+            {
+              "word": "bis",
+              "start": 48.98,
+              "end": 49.11
+            },
+            {
+              "word": "zum",
+              "start": 49.11,
+              "end": 49.28
+            },
+            {
+              "word": "Nachmittag",
+              "start": 49.28,
+              "end": 49.78
+            },
+            {
+              "word": "Höchstwerte",
+              "start": 49.78,
+              "end": 50.49
+            },
+            {
+              "word": "um",
+              "start": 50.49,
+              "end": 50.72
+            },
+            {
+              "word": "29",
+              "start": 50.72,
+              "end": 51.43
+            },
+            {
+              "word": "Grad.",
+              "start": 51.43,
+              "end": 51.8
+            }
+          ]
+        },
+        "p2": {
+          "start": 107.12,
+          "end": 111.46,
+          "words": [
+            {
+              "word": "Die",
+              "start": 107.22,
+              "end": 107.33
+            },
+            {
+              "word": "Temperaturen",
+              "start": 107.33,
+              "end": 108.19
+            },
+            {
+              "word": "erreichen",
+              "start": 108.19,
+              "end": 108.66
+            },
+            {
+              "word": "bis",
+              "start": 108.66,
+              "end": 108.79
+            },
+            {
+              "word": "zum",
+              "start": 108.79,
+              "end": 108.86
+            },
+            {
+              "word": "Nachmittag",
+              "start": 108.86,
+              "end": 109.45
+            },
+            {
+              "word": "Höchstwerte",
+              "start": 109.45,
+              "end": 110.18
+            },
+            {
+              "word": "um",
+              "start": 110.18,
+              "end": 110.38
+            },
+            {
+              "word": "29",
+              "start": 110.38,
+              "end": 111.1
+            },
+            {
+              "word": "Grad.",
+              "start": 111.1,
+              "end": 111.48
+            }
+          ]
+        }
+      },
+      {
+        "index": 12,
+        "de": "In der Nacht sinken sie auf Werte um 13 Grad.",
+        "zh": "夜间气温将降至 13 摄氏度左右。",
+        "p1": {
+          "start": 52.13,
+          "end": 55.19,
+          "words": [
+            {
+              "word": "In",
+              "start": 52.28,
+              "end": 52.38
+            },
+            {
+              "word": "der",
+              "start": 52.38,
+              "end": 52.47
+            },
+            {
+              "word": "Nacht",
+              "start": 52.47,
+              "end": 52.86
+            },
+            {
+              "word": "sinken",
+              "start": 52.86,
+              "end": 53.28
+            },
+            {
+              "word": "sie",
+              "start": 53.28,
+              "end": 53.46
+            },
+            {
+              "word": "auf",
+              "start": 53.46,
+              "end": 53.65
+            },
+            {
+              "word": "Werte",
+              "start": 53.65,
+              "end": 54.07
+            },
+            {
+              "word": "um",
+              "start": 54.07,
+              "end": 54.3
+            },
+            {
+              "word": "13",
+              "start": 54.3,
+              "end": 54.82
+            },
+            {
+              "word": "Grad.",
+              "start": 54.82,
+              "end": 55.15
+            }
+          ]
+        },
+        "p2": {
+          "start": 111.46,
+          "end": 114.86,
+          "words": [
+            {
+              "word": "In",
+              "start": 111.95,
+              "end": 112.04
+            },
+            {
+              "word": "der",
+              "start": 112.04,
+              "end": 112.14
+            },
+            {
+              "word": "Nacht",
+              "start": 112.14,
+              "end": 112.62
+            },
+            {
+              "word": "sinken",
+              "start": 112.62,
+              "end": 112.95
+            },
+            {
+              "word": "sie",
+              "start": 112.95,
+              "end": 113.14
+            },
+            {
+              "word": "auf",
+              "start": 113.14,
+              "end": 113.32
+            },
+            {
+              "word": "Werte",
+              "start": 113.32,
+              "end": 113.74
+            },
+            {
+              "word": "um",
+              "start": 113.74,
+              "end": 113.97
+            },
+            {
+              "word": "13",
+              "start": 113.97,
+              "end": 114.47
+            },
+            {
+              "word": "Grad.",
+              "start": 114.47,
+              "end": 114.82
+            }
+          ]
+        }
+      },
+      {
+        "index": 13,
+        "de": "Am Sonntag bleibt es überall trocken.",
+        "zh": "星期日各地将持续干燥无雨。",
+        "p1": {
+          "start": 55.84,
+          "end": 58.68,
+          "words": [
+            {
+              "word": "Am",
+              "start": 56.14,
+              "end": 56.32
+            },
+            {
+              "word": "Sonntag",
+              "start": 56.32,
+              "end": 57.1
+            },
+            {
+              "word": "bleibt",
+              "start": 57.1,
+              "end": 57.34
+            },
+            {
+              "word": "es",
+              "start": 57.34,
+              "end": 57.64
+            },
+            {
+              "word": "überall",
+              "start": 57.64,
+              "end": 58.06
+            },
+            {
+              "word": "trocken.",
+              "start": 58.06,
+              "end": 58.42
+            }
+          ]
+        },
+        "p2": {
+          "start": 115.71,
+          "end": 118.13,
+          "words": [
+            {
+              "word": "Am",
+              "start": 115.81,
+              "end": 116.02
+            },
+            {
+              "word": "Sonntag",
+              "start": 116.02,
+              "end": 116.76
+            },
+            {
+              "word": "bleibt",
+              "start": 116.76,
+              "end": 117.02
+            },
+            {
+              "word": "es",
+              "start": 117.02,
+              "end": 117.39
+            },
+            {
+              "word": "überall",
+              "start": 117.39,
+              "end": 117.73
+            },
+            {
+              "word": "trocken.",
+              "start": 117.73,
+              "end": 118.1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "text4",
+    "file": "clips/15-1_Text4.mp3",
+    "badge": "Text 4",
+    "title": "Veranstaltungstipps — Queen's Lecture an der TU Berlin",
+    "subtitle": "短文 4 · 广播活动推荐：柏林工业大学机器人讲座",
+    "duration": 70.9,
+    "intro": {
+      "de": "Sie hören Veranstaltungstipps im Radio.",
+      "zh": "您将听到广播中的活动推荐。",
+      "start": 0.02,
+      "end": 2.86
+    },
+    "repeat": {
+      "de": "Sie hören jetzt den Text noch einmal.",
+      "zh": "现在您将再听一遍这段录音。",
+      "start": 35.99,
+      "end": 38.26
+    },
+    "sentences": [
+      {
+        "index": 1,
+        "de": "Nun möchten wir den technisch Interessierten unter Ihnen eine Veranstaltung empfehlen.",
+        "zh": "接下来，我们想向对技术感兴趣的听众推荐一场活动。",
+        "p1": {
+          "start": 4.15,
+          "end": 8.51,
+          "words": [
+            {
+              "word": "Nun",
+              "start": 4.25,
+              "end": 4.54
+            },
+            {
+              "word": "möchten",
+              "start": 4.54,
+              "end": 4.73
+            },
+            {
+              "word": "wir",
+              "start": 4.73,
+              "end": 4.88
+            },
+            {
+              "word": "den",
+              "start": 4.88,
+              "end": 5.03
+            },
+            {
+              "word": "technisch",
+              "start": 5.03,
+              "end": 5.46
+            },
+            {
+              "word": "Interessierten",
+              "start": 5.46,
+              "end": 6.28
+            },
+            {
+              "word": "unter",
+              "start": 6.28,
+              "end": 6.51
+            },
+            {
+              "word": "Ihnen",
+              "start": 6.51,
+              "end": 6.86
+            },
+            {
+              "word": "eine",
+              "start": 6.86,
+              "end": 7.08
+            },
+            {
+              "word": "Veranstaltung",
+              "start": 7.08,
+              "end": 7.75
+            },
+            {
+              "word": "empfehlen.",
+              "start": 7.75,
+              "end": 8.34
+            }
+          ]
+        },
+        "p2": {
+          "start": 39.37,
+          "end": 43.59,
+          "words": [
+            {
+              "word": "Nun",
+              "start": 39.47,
+              "end": 39.75
+            },
+            {
+              "word": "möchten",
+              "start": 39.75,
+              "end": 39.95
+            },
+            {
+              "word": "wir",
+              "start": 39.95,
+              "end": 40.11
+            },
+            {
+              "word": "den",
+              "start": 40.11,
+              "end": 40.24
+            },
+            {
+              "word": "technisch",
+              "start": 40.24,
+              "end": 40.71
+            },
+            {
+              "word": "Interessierten",
+              "start": 40.71,
+              "end": 41.52
+            },
+            {
+              "word": "unter",
+              "start": 41.52,
+              "end": 41.74
+            },
+            {
+              "word": "Ihnen",
+              "start": 41.74,
+              "end": 42.08
+            },
+            {
+              "word": "eine",
+              "start": 42.08,
+              "end": 42.26
+            },
+            {
+              "word": "Veranstaltung",
+              "start": 42.26,
+              "end": 42.96
+            },
+            {
+              "word": "empfehlen.",
+              "start": 42.96,
+              "end": 43.56
+            }
+          ]
+        }
+      },
+      {
+        "index": 2,
+        "de": "Noch sind die meisten Roboter in der Industrie zu finden.",
+        "zh": "目前大多数机器人仍主要出现在工业领域。",
+        "p1": {
+          "start": 8.72,
+          "end": 11.45,
+          "words": [
+            {
+              "word": "Noch",
+              "start": 8.82,
+              "end": 9.01
+            },
+            {
+              "word": "sind",
+              "start": 9.01,
+              "end": 9.25
+            },
+            {
+              "word": "die",
+              "start": 9.25,
+              "end": 9.32
+            },
+            {
+              "word": "meisten",
+              "start": 9.32,
+              "end": 9.69
+            },
+            {
+              "word": "Roboter",
+              "start": 9.69,
+              "end": 10.11
+            },
+            {
+              "word": "in",
+              "start": 10.11,
+              "end": 10.2
+            },
+            {
+              "word": "der",
+              "start": 10.2,
+              "end": 10.32
+            },
+            {
+              "word": "Industrie",
+              "start": 10.32,
+              "end": 10.74
+            },
+            {
+              "word": "zu",
+              "start": 10.74,
+              "end": 10.94
+            },
+            {
+              "word": "finden.",
+              "start": 10.94,
+              "end": 11.42
+            }
+          ]
+        },
+        "p2": {
+          "start": 43.95,
+          "end": 46.67,
+          "words": [
+            {
+              "word": "Noch",
+              "start": 44.04,
+              "end": 44.23
+            },
+            {
+              "word": "sind",
+              "start": 44.23,
+              "end": 44.47
+            },
+            {
+              "word": "die",
+              "start": 44.47,
+              "end": 44.54
+            },
+            {
+              "word": "meisten",
+              "start": 44.54,
+              "end": 44.92
+            },
+            {
+              "word": "Roboter",
+              "start": 44.92,
+              "end": 45.24
+            },
+            {
+              "word": "in",
+              "start": 45.24,
+              "end": 45.42
+            },
+            {
+              "word": "der",
+              "start": 45.42,
+              "end": 45.54
+            },
+            {
+              "word": "Industrie",
+              "start": 45.54,
+              "end": 45.96
+            },
+            {
+              "word": "zu",
+              "start": 45.96,
+              "end": 46.16
+            },
+            {
+              "word": "finden.",
+              "start": 46.16,
+              "end": 46.64
+            }
+          ]
+        }
+      },
+      {
+        "index": 3,
+        "de": "Doch sie breiten sich zügig aus.",
+        "zh": "但它们正在迅速普及。",
+        "p1": {
+          "start": 11.58,
+          "end": 13.35,
+          "words": [
+            {
+              "word": "Doch",
+              "start": 11.68,
+              "end": 11.82
+            },
+            {
+              "word": "sie",
+              "start": 11.82,
+              "end": 11.94
+            },
+            {
+              "word": "breiten",
+              "start": 11.94,
+              "end": 12.25
+            },
+            {
+              "word": "sich",
+              "start": 12.25,
+              "end": 12.47
+            },
+            {
+              "word": "zügig",
+              "start": 12.47,
+              "end": 12.9
+            },
+            {
+              "word": "aus.",
+              "start": 12.9,
+              "end": 13.32
+            }
+          ]
+        },
+        "p2": {
+          "start": 46.81,
+          "end": 48.58,
+          "words": [
+            {
+              "word": "Doch",
+              "start": 46.9,
+              "end": 46.99
+            },
+            {
+              "word": "sie",
+              "start": 46.99,
+              "end": 47.16
+            },
+            {
+              "word": "breiten",
+              "start": 47.16,
+              "end": 47.39
+            },
+            {
+              "word": "sich",
+              "start": 47.39,
+              "end": 47.66
+            },
+            {
+              "word": "zügig",
+              "start": 47.66,
+              "end": 48.12
+            },
+            {
+              "word": "aus.",
+              "start": 48.12,
+              "end": 48.54
+            }
+          ]
+        }
+      },
+      {
+        "index": 4,
+        "de": "Man findet sie im Krankenhaus, zu Hause, in der Küche und im Kinderzimmer, sagt Michael Brady.",
+        "zh": "迈克尔·布雷迪（Michael Brady）表示，如今在医院、家里、厨房和儿童房里都能见到它们的身影。",
+        "p1": {
+          "start": 13.56,
+          "end": 19.24,
+          "words": [
+            {
+              "word": "Man",
+              "start": 13.66,
+              "end": 13.84
+            },
+            {
+              "word": "findet",
+              "start": 13.84,
+              "end": 14.1
+            },
+            {
+              "word": "sie",
+              "start": 14.1,
+              "end": 14.25
+            },
+            {
+              "word": "im",
+              "start": 14.25,
+              "end": 14.35
+            },
+            {
+              "word": "Krankenhaus,",
+              "start": 14.35,
+              "end": 15.28
+            },
+            {
+              "word": "zu",
+              "start": 15.28,
+              "end": 15.51
+            },
+            {
+              "word": "Hause,",
+              "start": 15.51,
+              "end": 15.78
+            },
+            {
+              "word": "in",
+              "start": 15.78,
+              "end": 16.01
+            },
+            {
+              "word": "der",
+              "start": 16.01,
+              "end": 16.13
+            },
+            {
+              "word": "Küche",
+              "start": 16.13,
+              "end": 16.78
+            },
+            {
+              "word": "und",
+              "start": 16.78,
+              "end": 17.03
+            },
+            {
+              "word": "im",
+              "start": 17.03,
+              "end": 17.19
+            },
+            {
+              "word": "Kinderzimmer,",
+              "start": 17.19,
+              "end": 18.04
+            },
+            {
+              "word": "sagt",
+              "start": 18.04,
+              "end": 18.36
+            },
+            {
+              "word": "Michael",
+              "start": 18.36,
+              "end": 18.76
+            },
+            {
+              "word": "Brady.",
+              "start": 18.76,
+              "end": 19.21
+            }
+          ]
+        },
+        "p2": {
+          "start": 48.78,
+          "end": 54.46,
+          "words": [
+            {
+              "word": "Man",
+              "start": 48.88,
+              "end": 49.06
+            },
+            {
+              "word": "findet",
+              "start": 49.06,
+              "end": 49.32
+            },
+            {
+              "word": "sie",
+              "start": 49.32,
+              "end": 49.45
+            },
+            {
+              "word": "im",
+              "start": 49.45,
+              "end": 49.57
+            },
+            {
+              "word": "Krankenhaus,",
+              "start": 49.57,
+              "end": 50.5
+            },
+            {
+              "word": "zu",
+              "start": 50.5,
+              "end": 50.74
+            },
+            {
+              "word": "Hause,",
+              "start": 50.74,
+              "end": 51.0
+            },
+            {
+              "word": "in",
+              "start": 51.0,
+              "end": 51.22
+            },
+            {
+              "word": "der",
+              "start": 51.22,
+              "end": 51.36
+            },
+            {
+              "word": "Küche",
+              "start": 51.36,
+              "end": 52.08
+            },
+            {
+              "word": "und",
+              "start": 52.08,
+              "end": 52.26
+            },
+            {
+              "word": "im",
+              "start": 52.26,
+              "end": 52.41
+            },
+            {
+              "word": "Kinderzimmer,",
+              "start": 52.41,
+              "end": 53.26
+            },
+            {
+              "word": "sagt",
+              "start": 53.26,
+              "end": 53.58
+            },
+            {
+              "word": "Michael",
+              "start": 53.58,
+              "end": 53.98
+            },
+            {
+              "word": "Brady.",
+              "start": 53.98,
+              "end": 54.43
+            }
+          ]
+        }
+      },
+      {
+        "index": 5,
+        "de": "Wo die Entwicklung hingeht, wie sich die Robotik entwickelt, darüber spricht der britische Onkologe und Informatiker am 14. Dezember um 17 Uhr bei der Queen's Lecture im Audimax der TU Berlin.",
+        "zh": "关于机器人技术将走向何方以及如何发展，这位英国肿瘤学家兼计算机科学家将于 12 月 14 日 17 点在柏林工业大学大礼堂的“女王讲座”（Queen's Lecture）中发表演讲。",
+        "p1": {
+          "start": 20.06,
+          "end": 32.26,
+          "words": [
+            {
+              "word": "Wo",
+              "start": 20.15,
+              "end": 20.43
+            },
+            {
+              "word": "die",
+              "start": 20.43,
+              "end": 20.6
+            },
+            {
+              "word": "Entwicklung",
+              "start": 20.6,
+              "end": 21.02
+            },
+            {
+              "word": "hingeht,",
+              "start": 21.02,
+              "end": 21.74
+            },
+            {
+              "word": "wie",
+              "start": 21.74,
+              "end": 21.98
+            },
+            {
+              "word": "sich",
+              "start": 21.98,
+              "end": 22.15
+            },
+            {
+              "word": "die",
+              "start": 22.15,
+              "end": 22.32
+            },
+            {
+              "word": "Robotik",
+              "start": 22.32,
+              "end": 22.87
+            },
+            {
+              "word": "entwickelt,",
+              "start": 22.87,
+              "end": 23.52
+            },
+            {
+              "word": "darüber",
+              "start": 23.52,
+              "end": 23.99
+            },
+            {
+              "word": "spricht",
+              "start": 23.99,
+              "end": 24.26
+            },
+            {
+              "word": "der",
+              "start": 24.26,
+              "end": 24.42
+            },
+            {
+              "word": "britische",
+              "start": 24.42,
+              "end": 24.87
+            },
+            {
+              "word": "Onkologe",
+              "start": 24.87,
+              "end": 25.52
+            },
+            {
+              "word": "und",
+              "start": 25.52,
+              "end": 25.63
+            },
+            {
+              "word": "Informatiker",
+              "start": 25.63,
+              "end": 26.56
+            },
+            {
+              "word": "am",
+              "start": 26.56,
+              "end": 26.84
+            },
+            {
+              "word": "14.",
+              "start": 26.84,
+              "end": 27.42
+            },
+            {
+              "word": "Dezember",
+              "start": 27.42,
+              "end": 27.97
+            },
+            {
+              "word": "um",
+              "start": 27.97,
+              "end": 28.14
+            },
+            {
+              "word": "17",
+              "start": 28.14,
+              "end": 28.66
+            },
+            {
+              "word": "Uhr",
+              "start": 28.66,
+              "end": 29.06
+            },
+            {
+              "word": "bei",
+              "start": 29.06,
+              "end": 29.2
+            },
+            {
+              "word": "der",
+              "start": 29.2,
+              "end": 29.4
+            },
+            {
+              "word": "Queen's",
+              "start": 29.4,
+              "end": 29.68
+            },
+            {
+              "word": "Lecture",
+              "start": 29.68,
+              "end": 30.28
+            },
+            {
+              "word": "im",
+              "start": 30.28,
+              "end": 30.42
+            },
+            {
+              "word": "Audimax",
+              "start": 30.42,
+              "end": 31.05
+            },
+            {
+              "word": "der",
+              "start": 31.05,
+              "end": 31.24
+            },
+            {
+              "word": "TU",
+              "start": 31.24,
+              "end": 31.67
+            },
+            {
+              "word": "Berlin.",
+              "start": 31.67,
+              "end": 32.21
+            }
+          ]
+        },
+        "p2": {
+          "start": 54.5,
+          "end": 67.48,
+          "words": [
+            {
+              "word": "Wo",
+              "start": 55.38,
+              "end": 55.7
+            },
+            {
+              "word": "die",
+              "start": 55.7,
+              "end": 55.82
+            },
+            {
+              "word": "Entwicklung",
+              "start": 55.82,
+              "end": 56.24
+            },
+            {
+              "word": "hingeht,",
+              "start": 56.24,
+              "end": 56.96
+            },
+            {
+              "word": "wie",
+              "start": 56.96,
+              "end": 57.2
+            },
+            {
+              "word": "sich",
+              "start": 57.2,
+              "end": 57.38
+            },
+            {
+              "word": "die",
+              "start": 57.38,
+              "end": 57.54
+            },
+            {
+              "word": "Robotik",
+              "start": 57.54,
+              "end": 58.1
+            },
+            {
+              "word": "entwickelt,",
+              "start": 58.1,
+              "end": 58.74
+            },
+            {
+              "word": "darüber",
+              "start": 58.74,
+              "end": 59.22
+            },
+            {
+              "word": "spricht",
+              "start": 59.22,
+              "end": 59.48
+            },
+            {
+              "word": "der",
+              "start": 59.48,
+              "end": 59.64
+            },
+            {
+              "word": "britische",
+              "start": 59.64,
+              "end": 60.1
+            },
+            {
+              "word": "Onkologe",
+              "start": 60.1,
+              "end": 60.76
+            },
+            {
+              "word": "und",
+              "start": 60.76,
+              "end": 60.85
+            },
+            {
+              "word": "Informatiker",
+              "start": 60.85,
+              "end": 61.78
+            },
+            {
+              "word": "am",
+              "start": 61.78,
+              "end": 62.05
+            },
+            {
+              "word": "14.",
+              "start": 62.05,
+              "end": 62.64
+            },
+            {
+              "word": "Dezember",
+              "start": 62.64,
+              "end": 63.2
+            },
+            {
+              "word": "um",
+              "start": 63.2,
+              "end": 63.36
+            },
+            {
+              "word": "17",
+              "start": 63.36,
+              "end": 63.88
+            },
+            {
+              "word": "Uhr",
+              "start": 63.88,
+              "end": 64.28
+            },
+            {
+              "word": "bei",
+              "start": 64.28,
+              "end": 64.42
+            },
+            {
+              "word": "der",
+              "start": 64.42,
+              "end": 64.64
+            },
+            {
+              "word": "Queen's",
+              "start": 64.64,
+              "end": 65.0
+            },
+            {
+              "word": "Lecture",
+              "start": 65.0,
+              "end": 65.48
+            },
+            {
+              "word": "im",
+              "start": 65.48,
+              "end": 65.68
+            },
+            {
+              "word": "Audimax",
+              "start": 65.68,
+              "end": 66.28
+            },
+            {
+              "word": "der",
+              "start": 66.28,
+              "end": 66.46
+            },
+            {
+              "word": "TU",
+              "start": 66.46,
+              "end": 66.9
+            },
+            {
+              "word": "Berlin.",
+              "start": 66.9,
+              "end": 67.44
+            }
+          ]
+        }
+      },
+      {
+        "index": 6,
+        "de": "In englischer Sprache.",
+        "zh": "讲座使用英语进行。",
+        "p1": {
+          "start": 32.73,
+          "end": 33.97,
+          "words": [
+            {
+              "word": "In",
+              "start": 32.82,
+              "end": 32.97
+            },
+            {
+              "word": "englischer",
+              "start": 32.97,
+              "end": 33.5
+            },
+            {
+              "word": "Sprache.",
+              "start": 33.5,
+              "end": 33.9
+            }
+          ]
+        },
+        "p2": {
+          "start": 67.95,
+          "end": 69.27,
+          "words": [
+            {
+              "word": "In",
+              "start": 68.05,
+              "end": 68.2
+            },
+            {
+              "word": "englischer",
+              "start": 68.2,
+              "end": 68.72
+            },
+            {
+              "word": "Sprache.",
+              "start": 68.72,
+              "end": 69.12
+            }
+          ]
+        }
+      },
+      {
+        "index": 7,
+        "de": "Eintritt frei.",
+        "zh": "免费入场。",
+        "p1": {
+          "start": 34.16,
+          "end": 34.96,
+          "words": [
+            {
+              "word": "Eintritt",
+              "start": 34.26,
+              "end": 34.6
+            },
+            {
+              "word": "frei.",
+              "start": 34.6,
+              "end": 34.92
+            }
+          ]
+        },
+        "p2": {
+          "start": 69.39,
+          "end": 70.19,
+          "words": [
+            {
+              "word": "Eintritt",
+              "start": 69.48,
+              "end": 69.8
+            },
+            {
+              "word": "frei.",
+              "start": 69.8,
+              "end": 70.14
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "text5",
+    "file": "clips/15-1_Text5.mp3",
+    "badge": "Text 5",
+    "title": "Nachricht auf dem Anrufbeantworter — Treffen im Zoo",
+    "subtitle": "短文 5 · 电话留言：周日柏林动物园路线指引",
+    "duration": 143.0,
+    "intro": {
+      "de": "Sie hören eine Nachricht auf dem Anrufbeantworter.",
+      "zh": "您将听到一则电话答录机留言。",
+      "start": 0.02,
+      "end": 3.09
+    },
+    "repeat": {
+      "de": "Sie hören jetzt den Text noch einmal.",
+      "zh": "现在您将再听一遍这段录音。",
+      "start": 72.15,
+      "end": 74.44
+    },
+    "sentences": [
+      {
+        "index": 1,
+        "de": "Hallo Dennis, Claudia am Apparat.",
+        "zh": "你好丹尼斯，我是克劳迪娅。",
+        "p1": {
+          "start": 7.21,
+          "end": 9.09,
+          "words": [
+            {
+              "word": "Hallo",
+              "start": 7.31,
+              "end": 7.58
+            },
+            {
+              "word": "Dennis,",
+              "start": 7.58,
+              "end": 8.01
+            },
+            {
+              "word": "Claudia",
+              "start": 8.01,
+              "end": 8.34
+            },
+            {
+              "word": "am",
+              "start": 8.34,
+              "end": 8.49
+            },
+            {
+              "word": "Apparat.",
+              "start": 8.49,
+              "end": 9.04
+            }
+          ]
+        },
+        "p2": {
+          "start": 78.85,
+          "end": 80.73,
+          "words": [
+            {
+              "word": "Hallo",
+              "start": 78.95,
+              "end": 79.23
+            },
+            {
+              "word": "Dennis,",
+              "start": 79.23,
+              "end": 79.66
+            },
+            {
+              "word": "Claudia",
+              "start": 79.66,
+              "end": 80.01
+            },
+            {
+              "word": "am",
+              "start": 80.01,
+              "end": 80.13
+            },
+            {
+              "word": "Apparat.",
+              "start": 80.13,
+              "end": 80.68
+            }
+          ]
+        }
+      },
+      {
+        "index": 2,
+        "de": "Ich hoffe, es geht dir gut.",
+        "zh": "希望你一切都好。",
+        "p1": {
+          "start": 9.35,
+          "end": 10.57,
+          "words": [
+            {
+              "word": "Ich",
+              "start": 9.45,
+              "end": 9.51
+            },
+            {
+              "word": "hoffe,",
+              "start": 9.51,
+              "end": 9.83
+            },
+            {
+              "word": "es",
+              "start": 9.83,
+              "end": 9.9
+            },
+            {
+              "word": "geht",
+              "start": 9.9,
+              "end": 10.04
+            },
+            {
+              "word": "dir",
+              "start": 10.04,
+              "end": 10.19
+            },
+            {
+              "word": "gut.",
+              "start": 10.19,
+              "end": 10.54
+            }
+          ]
+        },
+        "p2": {
+          "start": 80.98,
+          "end": 82.2,
+          "words": [
+            {
+              "word": "Ich",
+              "start": 81.08,
+              "end": 81.14
+            },
+            {
+              "word": "hoffe,",
+              "start": 81.14,
+              "end": 81.46
+            },
+            {
+              "word": "es",
+              "start": 81.46,
+              "end": 81.54
+            },
+            {
+              "word": "geht",
+              "start": 81.54,
+              "end": 81.68
+            },
+            {
+              "word": "dir",
+              "start": 81.68,
+              "end": 81.82
+            },
+            {
+              "word": "gut.",
+              "start": 81.82,
+              "end": 82.16
+            }
+          ]
+        }
+      },
+      {
+        "index": 3,
+        "de": "Bei mir ist alles in Ordnung.",
+        "zh": "我这边一切都很好。",
+        "p1": {
+          "start": 10.81,
+          "end": 12.06,
+          "words": [
+            {
+              "word": "Bei",
+              "start": 10.9,
+              "end": 11.0
+            },
+            {
+              "word": "mir",
+              "start": 11.0,
+              "end": 11.18
+            },
+            {
+              "word": "ist",
+              "start": 11.18,
+              "end": 11.23
+            },
+            {
+              "word": "alles",
+              "start": 11.23,
+              "end": 11.47
+            },
+            {
+              "word": "in",
+              "start": 11.47,
+              "end": 11.58
+            },
+            {
+              "word": "Ordnung.",
+              "start": 11.58,
+              "end": 12.0
+            }
+          ]
+        },
+        "p2": {
+          "start": 82.44,
+          "end": 83.7,
+          "words": [
+            {
+              "word": "Bei",
+              "start": 82.54,
+              "end": 82.65
+            },
+            {
+              "word": "mir",
+              "start": 82.65,
+              "end": 82.82
+            },
+            {
+              "word": "ist",
+              "start": 82.82,
+              "end": 82.87
+            },
+            {
+              "word": "alles",
+              "start": 82.87,
+              "end": 83.11
+            },
+            {
+              "word": "in",
+              "start": 83.11,
+              "end": 83.22
+            },
+            {
+              "word": "Ordnung.",
+              "start": 83.22,
+              "end": 83.64
+            }
+          ]
+        }
+      },
+      {
+        "index": 4,
+        "de": "Ich rufe dich wegen unserer Verabredung am Sonntag an.",
+        "zh": "我打电话给你是为了周日我们约好的事。",
+        "p1": {
+          "start": 12.66,
+          "end": 14.96,
+          "words": [
+            {
+              "word": "Ich",
+              "start": 12.7,
+              "end": 12.81
+            },
+            {
+              "word": "rufe",
+              "start": 12.81,
+              "end": 13.04
+            },
+            {
+              "word": "dich",
+              "start": 13.04,
+              "end": 13.14
+            },
+            {
+              "word": "wegen",
+              "start": 13.14,
+              "end": 13.46
+            },
+            {
+              "word": "unserer",
+              "start": 13.46,
+              "end": 13.64
+            },
+            {
+              "word": "Verabredung",
+              "start": 13.64,
+              "end": 14.14
+            },
+            {
+              "word": "am",
+              "start": 14.14,
+              "end": 14.32
+            },
+            {
+              "word": "Sonntag",
+              "start": 14.32,
+              "end": 14.64
+            },
+            {
+              "word": "an.",
+              "start": 14.64,
+              "end": 14.92
+            }
+          ]
+        },
+        "p2": {
+          "start": 84.29,
+          "end": 86.59,
+          "words": [
+            {
+              "word": "Ich",
+              "start": 84.33,
+              "end": 84.47
+            },
+            {
+              "word": "rufe",
+              "start": 84.47,
+              "end": 84.68
+            },
+            {
+              "word": "dich",
+              "start": 84.68,
+              "end": 84.82
+            },
+            {
+              "word": "wegen",
+              "start": 84.82,
+              "end": 84.95
+            },
+            {
+              "word": "unserer",
+              "start": 84.95,
+              "end": 85.28
+            },
+            {
+              "word": "Verabredung",
+              "start": 85.28,
+              "end": 85.79
+            },
+            {
+              "word": "am",
+              "start": 85.79,
+              "end": 85.96
+            },
+            {
+              "word": "Sonntag",
+              "start": 85.96,
+              "end": 86.29
+            },
+            {
+              "word": "an.",
+              "start": 86.29,
+              "end": 86.55
+            }
+          ]
+        }
+      },
+      {
+        "index": 5,
+        "de": "Wir wollten doch zusammen in den Zoo gehen.",
+        "zh": "我们不是约好一起去动物园嘛。",
+        "p1": {
+          "start": 15.18,
+          "end": 16.9,
+          "words": [
+            {
+              "word": "Wir",
+              "start": 15.27,
+              "end": 15.35
+            },
+            {
+              "word": "wollten",
+              "start": 15.35,
+              "end": 15.56
+            },
+            {
+              "word": "doch",
+              "start": 15.56,
+              "end": 15.77
+            },
+            {
+              "word": "zusammen",
+              "start": 15.77,
+              "end": 16.12
+            },
+            {
+              "word": "in",
+              "start": 16.12,
+              "end": 16.25
+            },
+            {
+              "word": "den",
+              "start": 16.25,
+              "end": 16.36
+            },
+            {
+              "word": "Zoo",
+              "start": 16.36,
+              "end": 16.6
+            },
+            {
+              "word": "gehen.",
+              "start": 16.6,
+              "end": 16.82
+            }
+          ]
+        },
+        "p2": {
+          "start": 86.59,
+          "end": 88.53,
+          "words": [
+            {
+              "word": "Wir",
+              "start": 86.91,
+              "end": 87.0
+            },
+            {
+              "word": "wollten",
+              "start": 87.0,
+              "end": 87.2
+            },
+            {
+              "word": "doch",
+              "start": 87.2,
+              "end": 87.41
+            },
+            {
+              "word": "zusammen",
+              "start": 87.41,
+              "end": 87.76
+            },
+            {
+              "word": "in",
+              "start": 87.76,
+              "end": 87.9
+            },
+            {
+              "word": "den",
+              "start": 87.9,
+              "end": 88.0
+            },
+            {
+              "word": "Zoo",
+              "start": 88.0,
+              "end": 88.23
+            },
+            {
+              "word": "gehen.",
+              "start": 88.23,
+              "end": 88.46
+            }
+          ]
+        }
+      },
+      {
+        "index": 6,
+        "de": "Weil du dich ja in der Stadt noch nicht so gut auskennst, beschreibe ich dir kurz, wie du da am besten hinkommst.",
+        "zh": "因为你对这座城市还不太熟悉，我简单给你说一下怎么去最方便。",
+        "p1": {
+          "start": 17.59,
+          "end": 22.96,
+          "words": [
+            {
+              "word": "Weil",
+              "start": 17.69,
+              "end": 17.83
+            },
+            {
+              "word": "du",
+              "start": 17.83,
+              "end": 17.97
+            },
+            {
+              "word": "dich",
+              "start": 17.97,
+              "end": 18.09
+            },
+            {
+              "word": "ja",
+              "start": 18.09,
+              "end": 18.28
+            },
+            {
+              "word": "in",
+              "start": 18.28,
+              "end": 18.36
+            },
+            {
+              "word": "der",
+              "start": 18.36,
+              "end": 18.55
+            },
+            {
+              "word": "Stadt",
+              "start": 18.55,
+              "end": 18.8
+            },
+            {
+              "word": "noch",
+              "start": 18.8,
+              "end": 19.0
+            },
+            {
+              "word": "nicht",
+              "start": 19.0,
+              "end": 19.14
+            },
+            {
+              "word": "so",
+              "start": 19.14,
+              "end": 19.29
+            },
+            {
+              "word": "gut",
+              "start": 19.29,
+              "end": 19.41
+            },
+            {
+              "word": "auskennst,",
+              "start": 19.41,
+              "end": 20.42
+            },
+            {
+              "word": "beschreibe",
+              "start": 20.42,
+              "end": 20.83
+            },
+            {
+              "word": "ich",
+              "start": 20.83,
+              "end": 20.96
+            },
+            {
+              "word": "dir",
+              "start": 20.96,
+              "end": 21.11
+            },
+            {
+              "word": "kurz,",
+              "start": 21.11,
+              "end": 21.56
+            },
+            {
+              "word": "wie",
+              "start": 21.56,
+              "end": 21.65
+            },
+            {
+              "word": "du",
+              "start": 21.65,
+              "end": 21.76
+            },
+            {
+              "word": "da",
+              "start": 21.76,
+              "end": 21.92
+            },
+            {
+              "word": "am",
+              "start": 21.92,
+              "end": 22.0
+            },
+            {
+              "word": "besten",
+              "start": 22.0,
+              "end": 22.34
+            },
+            {
+              "word": "hinkommst.",
+              "start": 22.34,
+              "end": 22.68
+            }
+          ]
+        },
+        "p2": {
+          "start": 89.23,
+          "end": 94.67,
+          "words": [
+            {
+              "word": "Weil",
+              "start": 89.33,
+              "end": 89.48
+            },
+            {
+              "word": "du",
+              "start": 89.48,
+              "end": 89.62
+            },
+            {
+              "word": "dich",
+              "start": 89.62,
+              "end": 89.73
+            },
+            {
+              "word": "ja",
+              "start": 89.73,
+              "end": 89.94
+            },
+            {
+              "word": "in",
+              "start": 89.94,
+              "end": 90.0
+            },
+            {
+              "word": "der",
+              "start": 90.0,
+              "end": 90.2
+            },
+            {
+              "word": "Stadt",
+              "start": 90.2,
+              "end": 90.43
+            },
+            {
+              "word": "noch",
+              "start": 90.43,
+              "end": 90.65
+            },
+            {
+              "word": "nicht",
+              "start": 90.65,
+              "end": 90.78
+            },
+            {
+              "word": "so",
+              "start": 90.78,
+              "end": 90.85
+            },
+            {
+              "word": "gut",
+              "start": 90.85,
+              "end": 91.04
+            },
+            {
+              "word": "auskennst,",
+              "start": 91.04,
+              "end": 92.04
+            },
+            {
+              "word": "beschreibe",
+              "start": 92.04,
+              "end": 92.46
+            },
+            {
+              "word": "ich",
+              "start": 92.46,
+              "end": 92.6
+            },
+            {
+              "word": "dir",
+              "start": 92.6,
+              "end": 92.75
+            },
+            {
+              "word": "kurz,",
+              "start": 92.75,
+              "end": 93.2
+            },
+            {
+              "word": "wie",
+              "start": 93.2,
+              "end": 93.29
+            },
+            {
+              "word": "du",
+              "start": 93.29,
+              "end": 93.4
+            },
+            {
+              "word": "da",
+              "start": 93.4,
+              "end": 93.56
+            },
+            {
+              "word": "am",
+              "start": 93.56,
+              "end": 93.65
+            },
+            {
+              "word": "besten",
+              "start": 93.65,
+              "end": 93.98
+            },
+            {
+              "word": "hinkommst.",
+              "start": 93.98,
+              "end": 94.33
+            }
+          ]
+        }
+      },
+      {
+        "index": 7,
+        "de": "Also, du steigst am U-Bahnhof Afrikanische Straße in die U6 und fährst in Richtung Alt-Mariendorf bis zur Friedrichstraße.",
+        "zh": "首先，你在地铁 Afrikanische Straße 站乘坐 U6 线，往 Alt-Mariendorf 方向坐到 Friedrichstraße 站。",
+        "p1": {
+          "start": 23.02,
+          "end": 34.01,
+          "words": [
+            {
+              "word": "Also,",
+              "start": 23.87,
+              "end": 24.92
+            },
+            {
+              "word": "du",
+              "start": 24.92,
+              "end": 25.24
+            },
+            {
+              "word": "steigst",
+              "start": 25.24,
+              "end": 25.71
+            },
+            {
+              "word": "am",
+              "start": 25.71,
+              "end": 25.98
+            },
+            {
+              "word": "U-Bahnhof",
+              "start": 25.98,
+              "end": 26.86
+            },
+            {
+              "word": "Afrikanische",
+              "start": 26.86,
+              "end": 27.74
+            },
+            {
+              "word": "Straße",
+              "start": 27.74,
+              "end": 28.38
+            },
+            {
+              "word": "in",
+              "start": 28.38,
+              "end": 28.56
+            },
+            {
+              "word": "die",
+              "start": 28.56,
+              "end": 28.72
+            },
+            {
+              "word": "U6",
+              "start": 28.72,
+              "end": 29.58
+            },
+            {
+              "word": "und",
+              "start": 29.58,
+              "end": 29.85
+            },
+            {
+              "word": "fährst",
+              "start": 29.85,
+              "end": 30.13
+            },
+            {
+              "word": "in",
+              "start": 30.13,
+              "end": 30.32
+            },
+            {
+              "word": "Richtung",
+              "start": 30.32,
+              "end": 30.86
+            },
+            {
+              "word": "Alt-Mariendorf",
+              "start": 30.86,
+              "end": 32.28
+            },
+            {
+              "word": "bis",
+              "start": 32.28,
+              "end": 32.62
+            },
+            {
+              "word": "zur",
+              "start": 32.62,
+              "end": 32.94
+            },
+            {
+              "word": "Friedrichstraße.",
+              "start": 32.94,
+              "end": 33.92
+            }
+          ]
+        },
+        "p2": {
+          "start": 95.41,
+          "end": 105.64,
+          "words": [
+            {
+              "word": "Also,",
+              "start": 95.51,
+              "end": 96.56
+            },
+            {
+              "word": "du",
+              "start": 96.56,
+              "end": 96.9
+            },
+            {
+              "word": "steigst",
+              "start": 96.9,
+              "end": 97.36
+            },
+            {
+              "word": "am",
+              "start": 97.36,
+              "end": 97.62
+            },
+            {
+              "word": "U-Bahnhof",
+              "start": 97.62,
+              "end": 98.5
+            },
+            {
+              "word": "Afrikanische",
+              "start": 98.5,
+              "end": 99.4
+            },
+            {
+              "word": "Straße",
+              "start": 99.4,
+              "end": 100.02
+            },
+            {
+              "word": "in",
+              "start": 100.02,
+              "end": 100.2
+            },
+            {
+              "word": "die",
+              "start": 100.2,
+              "end": 100.37
+            },
+            {
+              "word": "U6",
+              "start": 100.37,
+              "end": 101.21
+            },
+            {
+              "word": "und",
+              "start": 101.21,
+              "end": 101.48
+            },
+            {
+              "word": "fährst",
+              "start": 101.48,
+              "end": 101.77
+            },
+            {
+              "word": "in",
+              "start": 101.77,
+              "end": 101.96
+            },
+            {
+              "word": "Richtung",
+              "start": 101.96,
+              "end": 102.5
+            },
+            {
+              "word": "Alt-Mariendorf",
+              "start": 102.5,
+              "end": 103.93
+            },
+            {
+              "word": "bis",
+              "start": 103.93,
+              "end": 104.26
+            },
+            {
+              "word": "zur",
+              "start": 104.26,
+              "end": 104.59
+            },
+            {
+              "word": "Friedrichstraße.",
+              "start": 104.59,
+              "end": 105.56
+            }
+          ]
+        }
+      },
+      {
+        "index": 8,
+        "de": "Wenn ich mich nicht täusche, sind das sieben Stationen.",
+        "zh": "如果我没记错的话，一共是七站。",
+        "p1": {
+          "start": 34.91,
+          "end": 37.49,
+          "words": [
+            {
+              "word": "Wenn",
+              "start": 35.0,
+              "end": 35.24
+            },
+            {
+              "word": "ich",
+              "start": 35.24,
+              "end": 35.32
+            },
+            {
+              "word": "mich",
+              "start": 35.32,
+              "end": 35.47
+            },
+            {
+              "word": "nicht",
+              "start": 35.47,
+              "end": 35.68
+            },
+            {
+              "word": "täusche,",
+              "start": 35.68,
+              "end": 36.15
+            },
+            {
+              "word": "sind",
+              "start": 36.15,
+              "end": 36.29
+            },
+            {
+              "word": "das",
+              "start": 36.29,
+              "end": 36.48
+            },
+            {
+              "word": "sieben",
+              "start": 36.48,
+              "end": 36.82
+            },
+            {
+              "word": "Stationen.",
+              "start": 36.82,
+              "end": 37.43
+            }
+          ]
+        },
+        "p2": {
+          "start": 106.54,
+          "end": 109.45,
+          "words": [
+            {
+              "word": "Wenn",
+              "start": 106.64,
+              "end": 106.87
+            },
+            {
+              "word": "ich",
+              "start": 106.87,
+              "end": 106.96
+            },
+            {
+              "word": "mich",
+              "start": 106.96,
+              "end": 107.12
+            },
+            {
+              "word": "nicht",
+              "start": 107.12,
+              "end": 107.32
+            },
+            {
+              "word": "täusche,",
+              "start": 107.32,
+              "end": 107.8
+            },
+            {
+              "word": "sind",
+              "start": 107.8,
+              "end": 107.94
+            },
+            {
+              "word": "das",
+              "start": 107.94,
+              "end": 108.12
+            },
+            {
+              "word": "sieben",
+              "start": 108.12,
+              "end": 108.46
+            },
+            {
+              "word": "Stationen.",
+              "start": 108.46,
+              "end": 109.05
+            }
+          ]
+        }
+      },
+      {
+        "index": 9,
+        "de": "Dann steigst du entweder in die U9 um oder du nimmst die S-Bahn in Richtung Spandau.",
+        "zh": "然后你要么换乘 U9，要么乘坐开往 Spandau 方向的 S-Bahn 城铁。",
+        "p1": {
+          "start": 38.04,
+          "end": 44.09,
+          "words": [
+            {
+              "word": "Dann",
+              "start": 38.23,
+              "end": 38.56
+            },
+            {
+              "word": "steigst",
+              "start": 38.56,
+              "end": 38.82
+            },
+            {
+              "word": "du",
+              "start": 38.82,
+              "end": 39.0
+            },
+            {
+              "word": "entweder",
+              "start": 39.0,
+              "end": 39.68
+            },
+            {
+              "word": "in",
+              "start": 39.68,
+              "end": 39.86
+            },
+            {
+              "word": "die",
+              "start": 39.86,
+              "end": 40.21
+            },
+            {
+              "word": "U9",
+              "start": 40.21,
+              "end": 40.6
+            },
+            {
+              "word": "um",
+              "start": 40.6,
+              "end": 41.46
+            },
+            {
+              "word": "oder",
+              "start": 41.46,
+              "end": 41.84
+            },
+            {
+              "word": "du",
+              "start": 41.84,
+              "end": 41.89
+            },
+            {
+              "word": "nimmst",
+              "start": 41.88,
+              "end": 42.24
+            },
+            {
+              "word": "die",
+              "start": 42.24,
+              "end": 42.54
+            },
+            {
+              "word": "S-Bahn",
+              "start": 42.54,
+              "end": 42.81
+            },
+            {
+              "word": "in",
+              "start": 42.81,
+              "end": 42.96
+            },
+            {
+              "word": "Richtung",
+              "start": 42.96,
+              "end": 43.42
+            },
+            {
+              "word": "Spandau.",
+              "start": 43.42,
+              "end": 43.96
+            }
+          ]
+        },
+        "p2": {
+          "start": 109.69,
+          "end": 115.72,
+          "words": [
+            {
+              "word": "Dann",
+              "start": 109.86,
+              "end": 110.2
+            },
+            {
+              "word": "steigst",
+              "start": 110.2,
+              "end": 110.48
+            },
+            {
+              "word": "du",
+              "start": 110.48,
+              "end": 110.64
+            },
+            {
+              "word": "entweder",
+              "start": 110.64,
+              "end": 111.32
+            },
+            {
+              "word": "in",
+              "start": 111.32,
+              "end": 111.51
+            },
+            {
+              "word": "die",
+              "start": 111.51,
+              "end": 111.66
+            },
+            {
+              "word": "U9",
+              "start": 111.66,
+              "end": 112.24
+            },
+            {
+              "word": "um",
+              "start": 112.24,
+              "end": 113.02
+            },
+            {
+              "word": "oder",
+              "start": 113.02,
+              "end": 113.48
+            },
+            {
+              "word": "du",
+              "start": 113.48,
+              "end": 113.53
+            },
+            {
+              "word": "nimmst",
+              "start": 113.52,
+              "end": 113.88
+            },
+            {
+              "word": "die",
+              "start": 113.88,
+              "end": 114.18
+            },
+            {
+              "word": "S-Bahn",
+              "start": 114.18,
+              "end": 114.44
+            },
+            {
+              "word": "in",
+              "start": 114.44,
+              "end": 114.6
+            },
+            {
+              "word": "Richtung",
+              "start": 114.6,
+              "end": 115.06
+            },
+            {
+              "word": "Spandau.",
+              "start": 115.06,
+              "end": 115.6
+            }
+          ]
+        }
+      },
+      {
+        "index": 10,
+        "de": "So oder so.",
+        "zh": "不管坐哪一种都行。",
+        "p1": {
+          "start": 44.8,
+          "end": 45.72,
+          "words": [
+            {
+              "word": "So",
+              "start": 44.9,
+              "end": 45.2
+            },
+            {
+              "word": "oder",
+              "start": 45.2,
+              "end": 45.47
+            },
+            {
+              "word": "so.",
+              "start": 45.47,
+              "end": 45.69
+            }
+          ]
+        },
+        "p2": {
+          "start": 115.8,
+          "end": 117.36,
+          "words": [
+            {
+              "word": "So",
+              "start": 116.54,
+              "end": 116.82
+            },
+            {
+              "word": "oder",
+              "start": 116.82,
+              "end": 117.12
+            },
+            {
+              "word": "so.",
+              "start": 117.12,
+              "end": 117.32
+            }
+          ]
+        }
+      },
+      {
+        "index": 11,
+        "de": "Du fährst bis zur Station Zoologischer Garten.",
+        "zh": "你坐到 Zoologischer Garten（动物园）站下车。",
+        "p1": {
+          "start": 46.17,
+          "end": 49.39,
+          "words": [
+            {
+              "word": "Du",
+              "start": 46.27,
+              "end": 46.39
+            },
+            {
+              "word": "fährst",
+              "start": 46.39,
+              "end": 46.89
+            },
+            {
+              "word": "bis",
+              "start": 46.89,
+              "end": 47.16
+            },
+            {
+              "word": "zur",
+              "start": 47.16,
+              "end": 47.46
+            },
+            {
+              "word": "Station",
+              "start": 47.46,
+              "end": 48.04
+            },
+            {
+              "word": "Zoologischer",
+              "start": 48.04,
+              "end": 48.86
+            },
+            {
+              "word": "Garten.",
+              "start": 48.86,
+              "end": 49.3
+            }
+          ]
+        },
+        "p2": {
+          "start": 117.82,
+          "end": 121.08,
+          "words": [
+            {
+              "word": "Du",
+              "start": 117.91,
+              "end": 118.02
+            },
+            {
+              "word": "fährst",
+              "start": 118.02,
+              "end": 118.52
+            },
+            {
+              "word": "bis",
+              "start": 118.52,
+              "end": 118.8
+            },
+            {
+              "word": "zur",
+              "start": 118.8,
+              "end": 119.09
+            },
+            {
+              "word": "Station",
+              "start": 119.09,
+              "end": 119.68
+            },
+            {
+              "word": "Zoologischer",
+              "start": 119.68,
+              "end": 120.51
+            },
+            {
+              "word": "Garten.",
+              "start": 120.51,
+              "end": 120.94
+            }
+          ]
+        }
+      },
+      {
+        "index": 12,
+        "de": "Rechne, dass du für die Fahrt so etwa 35 Minuten brauchst.",
+        "zh": "算下来这趟路程大概要花 35 分钟左右。",
+        "p1": {
+          "start": 50.47,
+          "end": 54.13,
+          "words": [
+            {
+              "word": "Rechne,",
+              "start": 50.57,
+              "end": 51.2
+            },
+            {
+              "word": "dass",
+              "start": 51.2,
+              "end": 51.47
+            },
+            {
+              "word": "du",
+              "start": 51.47,
+              "end": 51.57
+            },
+            {
+              "word": "für",
+              "start": 51.57,
+              "end": 51.62
+            },
+            {
+              "word": "die",
+              "start": 51.62,
+              "end": 51.86
+            },
+            {
+              "word": "Fahrt",
+              "start": 51.86,
+              "end": 52.1
+            },
+            {
+              "word": "so",
+              "start": 52.1,
+              "end": 52.32
+            },
+            {
+              "word": "etwa",
+              "start": 52.32,
+              "end": 52.76
+            },
+            {
+              "word": "35",
+              "start": 52.76,
+              "end": 53.18
+            },
+            {
+              "word": "Minuten",
+              "start": 53.18,
+              "end": 53.6
+            },
+            {
+              "word": "brauchst.",
+              "start": 53.6,
+              "end": 54.08
+            }
+          ]
+        },
+        "p2": {
+          "start": 122.11,
+          "end": 125.64,
+          "words": [
+            {
+              "word": "Rechne,",
+              "start": 122.21,
+              "end": 122.82
+            },
+            {
+              "word": "dass",
+              "start": 122.82,
+              "end": 123.1
+            },
+            {
+              "word": "du",
+              "start": 123.1,
+              "end": 123.21
+            },
+            {
+              "word": "für",
+              "start": 123.21,
+              "end": 123.26
+            },
+            {
+              "word": "die",
+              "start": 123.26,
+              "end": 123.5
+            },
+            {
+              "word": "Fahrt",
+              "start": 123.5,
+              "end": 123.74
+            },
+            {
+              "word": "so",
+              "start": 123.74,
+              "end": 123.96
+            },
+            {
+              "word": "etwa",
+              "start": 123.96,
+              "end": 124.18
+            },
+            {
+              "word": "35",
+              "start": 124.18,
+              "end": 124.82
+            },
+            {
+              "word": "Minuten",
+              "start": 124.82,
+              "end": 125.24
+            },
+            {
+              "word": "brauchst.",
+              "start": 125.24,
+              "end": 125.62
+            }
+          ]
+        }
+      },
+      {
+        "index": 13,
+        "de": "Wenn du aus dem Bahnhof rauskommst, siehst du direkt gegenüber den Eingang zum Zoo.",
+        "zh": "你从车站出来后，正对面就能看到动物园的入口。",
+        "p1": {
+          "start": 55.03,
+          "end": 59.83,
+          "words": [
+            {
+              "word": "Wenn",
+              "start": 55.13,
+              "end": 55.36
+            },
+            {
+              "word": "du",
+              "start": 55.36,
+              "end": 55.5
+            },
+            {
+              "word": "aus",
+              "start": 55.5,
+              "end": 55.68
+            },
+            {
+              "word": "dem",
+              "start": 55.68,
+              "end": 55.88
+            },
+            {
+              "word": "Bahnhof",
+              "start": 55.88,
+              "end": 56.28
+            },
+            {
+              "word": "rauskommst,",
+              "start": 56.28,
+              "end": 57.29
+            },
+            {
+              "word": "siehst",
+              "start": 57.29,
+              "end": 57.57
+            },
+            {
+              "word": "du",
+              "start": 57.57,
+              "end": 57.7
+            },
+            {
+              "word": "direkt",
+              "start": 57.7,
+              "end": 58.03
+            },
+            {
+              "word": "gegenüber",
+              "start": 58.03,
+              "end": 58.61
+            },
+            {
+              "word": "den",
+              "start": 58.61,
+              "end": 58.82
+            },
+            {
+              "word": "Eingang",
+              "start": 58.82,
+              "end": 59.24
+            },
+            {
+              "word": "zum",
+              "start": 59.24,
+              "end": 59.46
+            },
+            {
+              "word": "Zoo.",
+              "start": 59.46,
+              "end": 59.78
+            }
+          ]
+        },
+        "p2": {
+          "start": 126.67,
+          "end": 131.47,
+          "words": [
+            {
+              "word": "Wenn",
+              "start": 126.77,
+              "end": 127.0
+            },
+            {
+              "word": "du",
+              "start": 127.0,
+              "end": 127.15
+            },
+            {
+              "word": "aus",
+              "start": 127.15,
+              "end": 127.32
+            },
+            {
+              "word": "dem",
+              "start": 127.32,
+              "end": 127.52
+            },
+            {
+              "word": "Bahnhof",
+              "start": 127.52,
+              "end": 127.92
+            },
+            {
+              "word": "rauskommst,",
+              "start": 127.92,
+              "end": 128.93
+            },
+            {
+              "word": "siehst",
+              "start": 128.93,
+              "end": 129.22
+            },
+            {
+              "word": "du",
+              "start": 129.22,
+              "end": 129.34
+            },
+            {
+              "word": "direkt",
+              "start": 129.34,
+              "end": 129.67
+            },
+            {
+              "word": "gegenüber",
+              "start": 129.67,
+              "end": 130.24
+            },
+            {
+              "word": "den",
+              "start": 130.24,
+              "end": 130.46
+            },
+            {
+              "word": "Eingang",
+              "start": 130.46,
+              "end": 130.88
+            },
+            {
+              "word": "zum",
+              "start": 130.88,
+              "end": 131.08
+            },
+            {
+              "word": "Zoo.",
+              "start": 131.08,
+              "end": 131.41
+            }
+          ]
+        }
+      },
+      {
+        "index": 14,
+        "de": "Da erwarte ich dich gegen 10 Uhr.",
+        "zh": "我大概 10 点钟在那里等你。",
+        "p1": {
+          "start": 60.2,
+          "end": 62.01,
+          "words": [
+            {
+              "word": "Da",
+              "start": 60.3,
+              "end": 60.5
+            },
+            {
+              "word": "erwarte",
+              "start": 60.5,
+              "end": 60.88
+            },
+            {
+              "word": "ich",
+              "start": 60.88,
+              "end": 60.96
+            },
+            {
+              "word": "dich",
+              "start": 60.96,
+              "end": 61.14
+            },
+            {
+              "word": "gegen",
+              "start": 61.14,
+              "end": 61.38
+            },
+            {
+              "word": "10",
+              "start": 61.38,
+              "end": 61.64
+            },
+            {
+              "word": "Uhr.",
+              "start": 61.64,
+              "end": 61.96
+            }
+          ]
+        },
+        "p2": {
+          "start": 131.83,
+          "end": 133.65,
+          "words": [
+            {
+              "word": "Da",
+              "start": 131.94,
+              "end": 132.12
+            },
+            {
+              "word": "erwarte",
+              "start": 132.12,
+              "end": 132.5
+            },
+            {
+              "word": "ich",
+              "start": 132.5,
+              "end": 132.61
+            },
+            {
+              "word": "dich",
+              "start": 132.61,
+              "end": 132.78
+            },
+            {
+              "word": "gegen",
+              "start": 132.78,
+              "end": 133.02
+            },
+            {
+              "word": "10",
+              "start": 133.02,
+              "end": 133.28
+            },
+            {
+              "word": "Uhr.",
+              "start": 133.28,
+              "end": 133.6
+            }
+          ]
+        }
+      },
+      {
+        "index": 15,
+        "de": "Ruf mich zurück, wenn du noch etwas fragen möchtest.",
+        "zh": "如果你还有什么想问的，给我回个电话。",
+        "p1": {
+          "start": 62.53,
+          "end": 64.84,
+          "words": [
+            {
+              "word": "Ruf",
+              "start": 62.63,
+              "end": 62.8
+            },
+            {
+              "word": "mich",
+              "start": 62.8,
+              "end": 62.96
+            },
+            {
+              "word": "zurück,",
+              "start": 62.96,
+              "end": 63.38
+            },
+            {
+              "word": "wenn",
+              "start": 63.38,
+              "end": 63.54
+            },
+            {
+              "word": "du",
+              "start": 63.54,
+              "end": 63.7
+            },
+            {
+              "word": "noch",
+              "start": 63.7,
+              "end": 63.84
+            },
+            {
+              "word": "etwas",
+              "start": 63.84,
+              "end": 64.0
+            },
+            {
+              "word": "fragen",
+              "start": 64.0,
+              "end": 64.34
+            },
+            {
+              "word": "möchtest.",
+              "start": 64.34,
+              "end": 64.8
+            }
+          ]
+        },
+        "p2": {
+          "start": 134.17,
+          "end": 136.48,
+          "words": [
+            {
+              "word": "Ruf",
+              "start": 134.27,
+              "end": 134.44
+            },
+            {
+              "word": "mich",
+              "start": 134.44,
+              "end": 134.6
+            },
+            {
+              "word": "zurück,",
+              "start": 134.6,
+              "end": 135.02
+            },
+            {
+              "word": "wenn",
+              "start": 135.02,
+              "end": 135.14
+            },
+            {
+              "word": "du",
+              "start": 135.14,
+              "end": 135.34
+            },
+            {
+              "word": "noch",
+              "start": 135.34,
+              "end": 135.46
+            },
+            {
+              "word": "etwas",
+              "start": 135.46,
+              "end": 135.66
+            },
+            {
+              "word": "fragen",
+              "start": 135.66,
+              "end": 135.98
+            },
+            {
+              "word": "möchtest.",
+              "start": 135.98,
+              "end": 136.45
+            }
+          ]
+        }
+      },
+      {
+        "index": 16,
+        "de": "Ich bin den ganzen Abend zu Hause.",
+        "zh": "我整个晚上都在家。",
+        "p1": {
+          "start": 65.06,
+          "end": 66.65,
+          "words": [
+            {
+              "word": "Ich",
+              "start": 65.19,
+              "end": 65.29
+            },
+            {
+              "word": "bin",
+              "start": 65.29,
+              "end": 65.5
+            },
+            {
+              "word": "den",
+              "start": 65.5,
+              "end": 65.55
+            },
+            {
+              "word": "ganzen",
+              "start": 65.54,
+              "end": 65.76
+            },
+            {
+              "word": "Abend",
+              "start": 65.76,
+              "end": 66.07
+            },
+            {
+              "word": "zu",
+              "start": 66.07,
+              "end": 66.14
+            },
+            {
+              "word": "Hause.",
+              "start": 66.14,
+              "end": 66.62
+            }
+          ]
+        },
+        "p2": {
+          "start": 136.71,
+          "end": 138.29,
+          "words": [
+            {
+              "word": "Ich",
+              "start": 136.82,
+              "end": 136.92
+            },
+            {
+              "word": "bin",
+              "start": 136.92,
+              "end": 137.14
+            },
+            {
+              "word": "den",
+              "start": 137.14,
+              "end": 137.27
+            },
+            {
+              "word": "ganzen",
+              "start": 137.27,
+              "end": 137.39
+            },
+            {
+              "word": "Abend",
+              "start": 137.39,
+              "end": 137.71
+            },
+            {
+              "word": "zu",
+              "start": 137.71,
+              "end": 137.79
+            },
+            {
+              "word": "Hause.",
+              "start": 137.79,
+              "end": 138.25
+            }
+          ]
+        }
+      },
+      {
+        "index": 17,
+        "de": "Mach's gut.",
+        "zh": "回见啦 / 保重。",
+        "p1": {
+          "start": 67.21,
+          "end": 67.85,
+          "words": [
+            {
+              "word": "Mach's",
+              "start": 67.3,
+              "end": 67.56
+            },
+            {
+              "word": "gut.",
+              "start": 67.56,
+              "end": 67.8
+            }
+          ]
+        },
+        "p2": {
+          "start": 138.85,
+          "end": 139.47,
+          "words": [
+            {
+              "word": "Mach's",
+              "start": 138.94,
+              "end": 139.12
+            },
+            {
+              "word": "gut.",
+              "start": 139.12,
+              "end": 139.45
+            }
+          ]
+        }
+      }
+    ]
+  }
+]
