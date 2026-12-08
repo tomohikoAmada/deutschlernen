@@ -1,0 +1,38 @@
+{
+  "baseline_commit": "74fba11f2c271f8fdaf88dcc7f1e21e8c08fce81",
+  "frozen_at": "2026-12-08",
+  "random_seed": 20261208,
+  "models_and_params": {
+    "asr_model": "whisperx-large-v3",
+    "compute_type": "float16",
+    "align_model": "wav2vec2_voxpopuli_base_10k_asr_de",
+    "refine_ctc_lag_s": 0.045,
+    "refine_step_ms": 10,
+    "refine_win_ms": 20,
+    "note": "Baseline tracks.json and 15-2.json are frozen; refine_words.py must not be re-run in place."
+  },
+  "sha256": {
+    "media/audio/full/15-1.mp3": "a6a79cb5242a6dfac5c96f3d04032bace421a92dc4ebe2f0fe1a18b0aa686c25",
+    "media/audio/full/15-2.mp3": "129d5f84f2968677df1e9db55d1b52d66ec982cebed4d767cd94b4f425a4f603",
+    "media/audio/clips/15-1_Beispiel.mp3": "f6b7e582e9e1bf2b2515ff2909baca1eae86594732b8164480cd6219915245dc",
+    "media/audio/clips/15-1_Text1.mp3": "152c8e6fe89c10291d16183c86e2fc26ee47bde1b18aae39fc488f094aec0e2f",
+    "media/audio/clips/15-1_Text2.mp3": "ad034e8a90fa5c8de2768e22b998395bc7bb3302a6411e47b74b9fd1fd56a0b2",
+    "media/audio/clips/15-1_Text3.mp3": "a1b00ab1e73fdf4cc38ea74bd5fb64d5a5a00d9a055ccf118d0759b104703623",
+    "media/audio/clips/15-1_Text4.mp3": "20e9b612f884b9a7bc36637ea2fc01a07e6940cd8a181fb09b8913670946ab6a",
+    "media/audio/clips/15-1_Text5.mp3": "54671c43d43f0eee30562e4eafd4cf881a56e647e6fc3dc380a16874c0a1dc4c",
+    "media/transcripts/tracks.json": "26b9053ceda99428ae17cb413ba48e0e5a2d8f431e7945a74ee1ee1cc629d1e9",
+    "media/transcripts/15-2.json": "ed2b08922aa64052cb731c3f4f5ac8a62c6e74e36f4dbe8d17cca130bc40a8cf",
+    "media/transcripts/glossary.json": "4aa42eba7ddcfbf8e6f5cb2a0ef5f9689912e587dfadfc1c9b22e84b7943307f",
+    "media/transcripts/transcripts_15-1_whisperx.json": "10878b05323d6ffdcf862d74d3ec951b6a49fea167b72fb20c144985f17d5a7a",
+    "media/transcripts/transcripts_15-2_whisperx.json": "b0d8cf835b99f8763fcb3e7421186d058ee6a35003690e3cc504e3e07d167c18",
+    "scripts/build_tracks.py": "6af5a8a663b64c3def2cac3be041d1f103de34e66cc62b3002f2d2ae2f130037",
+    "scripts/build_web.py": "b6fa6fdb18397d59ac894ef0717d5ea12119d6e7ec583ce009936ccd6fef5cd1",
+    "scripts/colab_whisperx_worker.py": "1b0342058564910e301890215510523865f077b2173acca8c02610a4cef9d858",
+    "scripts/refine_words.py": "320916a135acd9a6b68efbb817415667b5175a7953a403fddf5ee37605e55413",
+    "scripts/run_colab_whisperx.py": "b3d8651c6bc0dbf29545081f854da1eedfb55907bd6c69408d2218cb56e835d5",
+    "web/index.html": "55615211eae629fc322dd3689d308fde05443e9429f84b31f4c68208b4fb5f1d",
+    "web/standalone.html": "c919dbd8820d5303adbf150214edb361f29fa18c1d0f3bb5e13adebb7d565c2a",
+    "web/app.js": "e4c856fd34a32553e37fca1e4e9945c714d9dc034a9f1d732e452a7804fbc410",
+    "web/styles.css": "8e30cb17299afbfb7f296381dfc9a629a3869bdfc603ff7405c8f27059174c81"
+  }
+}

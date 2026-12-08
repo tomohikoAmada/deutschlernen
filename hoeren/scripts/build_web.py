@@ -47,6 +47,11 @@ HTML_SHELL = """<!DOCTYPE html>
         </div>
       </div>
 
+      <div class="decode-notice" id="decodeNotice" hidden>
+        <span class="decode-notice-text" id="decodeNoticeText"></span>
+        <a class="ctrl-btn pen-btn" href="./standalone.html">打开 standalone.html</a>
+      </div>
+
       <nav class="track-nav" id="trackNav" aria-label="音频选择"></nav>
 
       <section class="track-card" aria-live="polite">
@@ -76,8 +81,10 @@ HTML_SHELL = """<!DOCTYPE html>
       <button class="word-pen-close" id="penCloseBtn" type="button" aria-label="关闭">×</button>
     </div>
     <div class="word-pen-zh" id="penZh"></div>
+    <div class="word-pen-status" id="penStatus" hidden></div>
     <div class="word-pen-actions">
       <button class="ctrl-btn primary pen-btn" id="penSpeakAudioBtn" type="button">🔊 朗读单词</button>
+      <button class="ctrl-btn pen-btn" id="penPlaySentenceBtn" type="button" hidden>🔊 听整句原声</button>
       <button class="ctrl-btn pen-btn" id="penPlayFromBtn" type="button">▶ 从这里开始播放</button>
     </div>
   </div>

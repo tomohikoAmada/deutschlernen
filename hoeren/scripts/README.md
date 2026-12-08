@@ -24,16 +24,16 @@ colab --auth adc usage
 
 ## 2. On-Demand L4 / T4 Execution & Immediate Teardown
 
-Run Whisper `large-v3` + WhisperX German (`wav2vec2`) forced alignment on an L4 GPU (with automatic T4 fallback and guaranteed `colab stop` cleanup in `finally`):
+Run Whisper `large-v3` + WhisperX German (`wav2vec2`) forced alignment on an L4 GPU (with automatic T4 fallback and guaranteed `colab stop` cleanup in `finally`, run inside `hoeren/`):
 
 ```bash
-python3 scripts/run_colab_whisperx.py --gpu L4 --fallback-t4 --files media/audio/15-2.mp3 --out media/transcripts/transcripts_15-2_whisperx.json
+python3 scripts/run_colab_whisperx.py --gpu L4 --fallback-t4 --files media/audio/full/15-2.mp3 --out media/transcripts/transcripts_15-2_whisperx.json
 ```
 
 To enable optional speaker diarization (`pyannote`), set `HF_TOKEN` and pass `--diarize`:
 
 ```bash
-HF_TOKEN=hf_... python3 scripts/run_colab_whisperx.py --gpu L4 --fallback-t4 --diarize --files media/audio/15-2.mp3
+HF_TOKEN=hf_... python3 scripts/run_colab_whisperx.py --gpu L4 --fallback-t4 --diarize --files media/audio/full/15-2.mp3
 ```
 
 ## 3. Colab MCP Endpoint

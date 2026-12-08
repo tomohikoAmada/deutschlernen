@@ -107,6 +107,29 @@ def refine_words(words, sent_start, sent_end, env, thresh):
 
 
 def main():
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Refine word boundaries on isolated candidate JSONs.")
+    parser.add_argument(
+        "--out-dir",
+        default=None,
+        help="Isolated output directory (required to protect frozen baseline transcripts).",
+    )
+    parser.add_argument(
+        "--force-overwrite-frozen",
+        action="store_true",
+        help="Explicitly override M0 freeze guard (NOT recommended).",
+    )
+    args = parser.parse_args()
+
+    if not args.out_dir and not args.force_overwrite_frozen:
+        raise SystemExit(
+            "Refusing to overwrite frozen baseline media/transcripts/*.json in place (M0 freeze guard). "
+            "Pass --out-dir <isolated_dir> to write candidate outputs safely."
+        )
+
+    out_dir = os.path.abspath(args.out_dir) if args.out_dir else TRANSCRIPTS_DIR
+    os.makedirs(out_dir, exist_ok=True)
     env_cache = {}
 
     def get_env(rel_file):
@@ -125,7 +148,7 @@ def main():
                 span = s[pk]
                 if "words" in span:
                     span["words"] = refine_words(span["words"], span["start"], span["end"], env, thresh)
-    with open(t1_path, "w", encoding="utf-8") as fp:
+    with open(os.path.join(out_dir, "tracks.json"), "w", encoding="utf-8") as fp:
         json.dump(t1, fp, ensure_ascii=False, indent=2)
 
     # Refine 15-2.json
@@ -135,7 +158,7 @@ def main():
     env2, thresh2 = get_env(t2["file"])
     for s in t2["sentences"]:
         s["words"] = refine_words(s["words"], s["start"], s["end"], env2, thresh2)
-    with open(t2_path, "w", encoding="utf-8") as fp:
+    with open(os.path.join(out_dir, "15-2.json"), "w", encoding="utf-8") as fp:
         json.dump(t2, fp, ensure_ascii=False, indent=2)
 
     print("Sample 15-1 Beispiel s1 p1:", t1[0]["sentences"][0]["p1"]["words"])

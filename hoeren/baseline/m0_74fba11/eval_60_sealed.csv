@@ -1,0 +1,61 @@
+key,recording_id,track_id,sentence_idx,pass_key,word_idx,word,actual_reading_hint,prev_word,next_word,start,end,duration_ms,sentence_start,sentence_end,position_in_sentence,dispute_reasons,sentence_de
+15-1_Beispiel::2::p2::0,15-1_Beispiel,beispiel,2,p2,0,Leider,Leider,,rufen,44.65,44.97,320.0,44.55,47.21,start,,Leider rufen Sie außerhalb unserer Geschäftszeiten an.
+15-1_Beispiel::5::p1::6,15-1_Beispiel,beispiel,5,p1,6,melden.,melden,Ihnen,,27.61,28.07,460.0,25.66,28.43,end,,Wir werden uns schnellstmöglich bei Ihnen melden.
+15-1_Beispiel::2::p2::1,15-1_Beispiel,beispiel,2,p2,1,rufen,rufen,Leider,Sie,44.97,45.12,150.0,44.55,47.21,mid,,Leider rufen Sie außerhalb unserer Geschäftszeiten an.
+15-1_Beispiel::2::p2::4,15-1_Beispiel,beispiel,2,p2,4,unserer,unserer,außerhalb,Geschäftszeiten,45.79,46.14,350.0,44.55,47.21,mid,,Leider rufen Sie außerhalb unserer Geschäftszeiten an.
+15-1_Beispiel::2::p1::0,15-1_Beispiel,beispiel,2,p1,0,Leider,Leider,,rufen,11.04,11.36,320.0,10.94,13.6,start,,Leider rufen Sie außerhalb unserer Geschäftszeiten an.
+15-1_Beispiel::2::p1::6,15-1_Beispiel,beispiel,2,p1,6,an.,an,Geschäftszeiten,,13.22,13.56,340.0,10.94,13.6,end,,Leider rufen Sie außerhalb unserer Geschäftszeiten an.
+15-1_Beispiel::5::p2::5,15-1_Beispiel,beispiel,5,p2,5,Ihnen,Ihnen,bei,melden.,61.04,61.22,180.0,59.27,62.05,mid,,Wir werden uns schnellstmöglich bei Ihnen melden.
+15-1_Text1::4::p2::0,15-1_Text1,text1,4,p2,0,Der,Der,,Ansturm,85.59,85.74,150.0,85.49,96.48,start,,"Der Ansturm auf die Passämter hat bereits eingesetzt, doch werden noch rund 1,2 Millionen Kinder einen eigenen Pass benötigen, wenn sie heuer im Sommerurlaub ins Ausland reisen wollen."
+15-1_Text1::2::p2::21,15-1_Text1,text1,2,p2,21,Reisepass.,Reisepass,eigenen,,80.09,80.79,700.0,70.41,80.74,end,,"Wie vom Innenministerium beschlossen, benötigen ab 15. Juni Buben und Mädchen in Österreich schon ab der Geburt bei Auslandsreisen einen eigenen Reisepass."
+15-1_Text1::4::p2::17,15-1_Text1,text1,4,p2,17,Pass,Pass,eigenen,"benötigen,",92.66,92.92,260.0,85.49,96.48,mid,,"Der Ansturm auf die Passämter hat bereits eingesetzt, doch werden noch rund 1,2 Millionen Kinder einen eigenen Pass benötigen, wenn sie heuer im Sommerurlaub ins Ausland reisen wollen."
+15-1_Text1::2::p2::9,15-1_Text1,text1,2,p2,9,und,und,Buben,Mädchen,75.14,75.54,400.0,70.41,80.74,mid,,"Wie vom Innenministerium beschlossen, benötigen ab 15. Juni Buben und Mädchen in Österreich schon ab der Geburt bei Auslandsreisen einen eigenen Reisepass."
+15-1_Text1::4::p1::0,15-1_Text1,text1,4,p1,0,Der,Der,,Ansturm,24.82,24.98,160.0,24.73,35.72,start,,"Der Ansturm auf die Passämter hat bereits eingesetzt, doch werden noch rund 1,2 Millionen Kinder einen eigenen Pass benötigen, wenn sie heuer im Sommerurlaub ins Ausland reisen wollen."
+15-1_Text1::7::p1::8,15-1_Text1,text1,7,p1,8,fällig.,fällig,Euro,,48.0,48.38,380.0,45.0,48.75,end,,Von zwei bis zwölf Jahre sind 30 Euro fällig.
+15-1_Text1::4::p2::10,15-1_Text1,text1,4,p2,10,noch,noch,werden,rund,89.3,89.43,130.0,85.49,96.48,mid,,"Der Ansturm auf die Passämter hat bereits eingesetzt, doch werden noch rund 1,2 Millionen Kinder einen eigenen Pass benötigen, wenn sie heuer im Sommerurlaub ins Ausland reisen wollen."
+15-1_Text2::2::p1::0,15-1_Text2,text2,2,p1,0,Wenn,Wenn,,Sie,11.67,11.88,210.0,11.58,17.78,start,,"Wenn Sie eine Anzeige aufgeben wollen, wählen Sie die 1, Anzeigenschluss jeden Freitag, 15 Uhr."
+15-1_Text2::7::p2::6,15-1_Text2,text2,7,p2,6,800-302-056.,phone_digits (needs M2 listening verification),unter,,122.68,123.4,720.0,116.5,126.53,end,phone_number;numeral,Bestellung unter www.handelsblatt-shop.com oder telefonisch unter 800-302-056.
+15-1_Text2::3::p2::10,15-1_Text2,text2,3,p2,10,wählen,wählen,"wollen,",Sie,88.82,89.2,380.0,84.26,93.63,mid,,"Wenn Sie sich über das Angebot unseres Online-Sprachkurses informieren wollen, wählen Sie die 2, das Angebot gilt nur bis zum Letzten des Monats."
+15-1_Text2::2::p1::5,15-1_Text2,text2,2,p1,5,"wollen,",wollen,aufgeben,wählen,13.28,13.86,580.0,11.58,17.78,mid,,"Wenn Sie eine Anzeige aufgeben wollen, wählen Sie die 1, Anzeigenschluss jeden Freitag, 15 Uhr."
+15-1_Text2::2::p2::0,15-1_Text2,text2,2,p2,0,Wenn,Wenn,,Sie,77.31,77.52,210.0,77.22,83.42,start,,"Wenn Sie eine Anzeige aufgeben wollen, wählen Sie die 1, Anzeigenschluss jeden Freitag, 15 Uhr."
+15-1_Text2::1::p1::7,15-1_Text2,text2,1,p1,7,verbunden.,verbunden,Handelsblatts,,10.48,11.06,580.0,8.25,11.09,end,,Sie sind mit der Hotline des Handelsblatts verbunden.
+15-1_Text2::3::p2::14,15-1_Text2,text2,3,p2,14,das,das,"2,",Angebot,90.26,90.68,420.0,84.26,93.63,mid,,"Wenn Sie sich über das Angebot unseres Online-Sprachkurses informieren wollen, wählen Sie die 2, das Angebot gilt nur bis zum Letzten des Monats."
+15-1_Text3::13::p1::0,15-1_Text3,text3,13,p1,0,Am,Am,,Sonntag,56.14,56.32,180.0,55.84,58.68,start,,Am Sonntag bleibt es überall trocken.
+15-1_Text3::10::p1::10,15-1_Text3,text3,10,p1,10,kommen.,kommen,Vorschein,,46.46,46.75,290.0,44.22,46.79,end,,Hin und wieder kann aber auch die Sonne zum Vorschein kommen.
+15-1_Text3::1::p1::3,15-1_Text3,text3,1,p1,3,Damen,Damen,meine,und,5.06,5.3,240.0,3.96,5.81,mid,,"Guten Abend, meine Damen und Herren."
+15-1_Text3::5::p2::2,15-1_Text3,text3,5,p2,2,Wind,Wind,westnordwestliche,weht,85.24,85.71,470.0,83.59,87.33,mid,,Der westnordwestliche Wind weht schwach bis mäßig.
+15-1_Text3::10::p1::0,15-1_Text3,text3,10,p1,0,Hin,Hin,,und,44.33,44.44,110.0,44.22,46.79,start,,Hin und wieder kann aber auch die Sonne zum Vorschein kommen.
+15-1_Text3::13::p2::5,15-1_Text3,text3,13,p2,5,trocken.,trocken,überall,,117.73,118.1,370.0,115.71,118.13,end,,Am Sonntag bleibt es überall trocken.
+15-1_Text3::5::p2::5,15-1_Text3,text3,5,p2,5,bis,bis,schwach,mäßig.,86.44,86.62,180.0,83.59,87.33,mid,,Der westnordwestliche Wind weht schwach bis mäßig.
+15-1_Text4::5::p1::0,15-1_Text4,text4,5,p1,0,Wo,Wo,,die,20.15,20.43,280.0,20.06,32.26,start,,"Wo die Entwicklung hingeht, wie sich die Robotik entwickelt, darüber spricht der britische Onkologe und Informatiker am 14. Dezember um 17 Uhr bei der Queen's Lecture im Audimax der TU Berlin."
+15-1_Text4::4::p2::15,15-1_Text4,text4,4,p2,15,Brady.,Brady,Michael,,53.98,54.43,450.0,48.78,54.46,end,,"Man findet sie im Krankenhaus, zu Hause, in der Küche und im Kinderzimmer, sagt Michael Brady."
+15-1_Text4::4::p1::3,15-1_Text4,text4,4,p1,3,im,im,sie,"Krankenhaus,",14.25,14.35,100.0,13.56,19.24,mid,,"Man findet sie im Krankenhaus, zu Hause, in der Küche und im Kinderzimmer, sagt Michael Brady."
+15-1_Text4::5::p2::25,15-1_Text4,text4,5,p2,25,Lecture,Lecture,Queen's,im,65.0,65.48,480.0,54.5,67.48,mid,,"Wo die Entwicklung hingeht, wie sich die Robotik entwickelt, darüber spricht der britische Onkologe und Informatiker am 14. Dezember um 17 Uhr bei der Queen's Lecture im Audimax der TU Berlin."
+15-1_Text4::5::p2::0,15-1_Text4,text4,5,p2,0,Wo,Wo,,die,55.38,55.7,320.0,54.5,67.48,start,,"Wo die Entwicklung hingeht, wie sich die Robotik entwickelt, darüber spricht der britische Onkologe und Informatiker am 14. Dezember um 17 Uhr bei der Queen's Lecture im Audimax der TU Berlin."
+15-1_Text4::3::p1::5,15-1_Text4,text4,3,p1,5,aus.,aus,zügig,,12.9,13.32,420.0,11.58,13.35,end,,Doch sie breiten sich zügig aus.
+15-1_Text4::5::p1::7,15-1_Text4,text4,5,p1,7,Robotik,Robotik,die,"entwickelt,",22.32,22.87,550.0,20.06,32.26,mid,,"Wo die Entwicklung hingeht, wie sich die Robotik entwickelt, darüber spricht der britische Onkologe und Informatiker am 14. Dezember um 17 Uhr bei der Queen's Lecture im Audimax der TU Berlin."
+15-1_Text5::15::p2::0,15-1_Text5,text5,15,p2,0,Ruf,Ruf,,mich,134.27,134.44,170.0,134.17,136.48,start,,"Ruf mich zurück, wenn du noch etwas fragen möchtest."
+15-1_Text5::10::p2::2,15-1_Text5,text5,10,p2,2,so.,so,oder,,117.12,117.32,200.0,115.8,117.36,end,,So oder so.
+15-1_Text5::6::p2::14,15-1_Text5,text5,6,p2,14,dir,dir,ich,"kurz,",92.6,92.75,150.0,89.23,94.67,mid,,"Weil du dich ja in der Stadt noch nicht so gut auskennst, beschreibe ich dir kurz, wie du da am besten hinkommst."
+15-1_Text5::13::p2::6,15-1_Text5,text5,13,p2,6,siehst,siehst,"rauskommst,",du,128.93,129.22,290.0,126.67,131.47,mid,,"Wenn du aus dem Bahnhof rauskommst, siehst du direkt gegenüber den Eingang zum Zoo."
+15-1_Text5::13::p2::0,15-1_Text5,text5,13,p2,0,Wenn,Wenn,,du,126.77,127.0,230.0,126.67,131.47,start,,"Wenn du aus dem Bahnhof rauskommst, siehst du direkt gegenüber den Eingang zum Zoo."
+15-1_Text5::12::p1::10,15-1_Text5,text5,12,p1,10,brauchst.,brauchst,Minuten,,53.6,54.08,480.0,50.47,54.13,end,,"Rechne, dass du für die Fahrt so etwa 35 Minuten brauchst."
+15-1_Text5::15::p2::6,15-1_Text5,text5,15,p2,6,etwas,etwas,noch,fragen,135.46,135.66,200.0,134.17,136.48,mid,,"Ruf mich zurück, wenn du noch etwas fragen möchtest."
+15-2::21::p1::0,15-2,15-2,21,p1,0,"So,",So,,kommen,180.69,181.42,730.0,180.818,184.12,start,,"So, kommen wir nun zum Praktischen."
+15-2::25::p1::13,15-2,15-2,25,p1,13,verboten.,verboten,Freidecks,,206.76,207.28,520.0,202.228,207.869,end,,Leider ist das Rauchen sowohl in den Innenräumen als auch auf den Freidecks verboten.
+15-2::25::p1::5,15-2,15-2,25,p1,5,in,in,sowohl,den,203.92,204.04,120.0,202.228,207.869,mid,,Leider ist das Rauchen sowohl in den Innenräumen als auch auf den Freidecks verboten.
+15-2::27::p1::1,15-2,15-2,27,p1,1,Toiletten,Toiletten,Die,befinden,213.34,213.97,630.0,213.13,217.711,mid,,Die Toiletten befinden sich im Innenraum links von der Bar.
+15-2::30::p1::0,15-2,15-2,30,p1,0,Nach,Nach,,der,230.23,230.42,190.0,230.323,240.208,start,,"Nach der Legende ist Loreley der Name einer Nixe auf dem Felsen, die sich ihre langen, goldenen Haare kämmte und dabei mit ihrem Gesang die Schiffe anzog."
+15-2::12::p1::14,15-2,15-2,12,p1,14,Rhein.,Rhein,dem,,119.74,120.08,340.0,114.366,120.07,end,,Denn die Linie Weinand betreibt bereits seit über 100 Jahren die Personenbeförderung auf dem Rhein.
+15-2::26::p1::9,15-2,15-2,26,p1,9,es,es,ist,gestattet.,211.51,211.72,210.0,207.849,213.15,mid,,Nur in der Raucherkabine rechts hinter dem Restaurant ist es gestattet.
+15-2::26::p1::0,15-2,15-2,26,p1,0,Nur,Nur,,in,207.74,208.12,380.0,207.849,213.15,start,,Nur in der Raucherkabine rechts hinter dem Restaurant ist es gestattet.
+15-2::27::p1::4,15-2,15-2,27,p1,4,im,im,sich,Innenraum,214.54,214.76,220.0,213.13,217.711,mid,,Die Toiletten befinden sich im Innenraum links von der Bar.
+15-2::12::p1::2,15-2,15-2,12,p1,2,Linie,Linie,die,Weinand,114.64,114.94,300.0,114.366,120.07,mid,,Denn die Linie Weinand betreibt bereits seit über 100 Jahren die Personenbeförderung auf dem Rhein.
+15-2::25::p1::2,15-2,15-2,25,p1,2,das,das,ist,Rauchen,202.76,202.99,230.0,202.228,207.869,mid,,Leider ist das Rauchen sowohl in den Innenräumen als auch auf den Freidecks verboten.
+15-2::12::p1::7,15-2,15-2,12,p1,7,über,über,seit,100,116.72,117.2,480.0,114.366,120.07,mid,,Denn die Linie Weinand betreibt bereits seit über 100 Jahren die Personenbeförderung auf dem Rhein.
+15-2::14::p1::10,15-2,15-2,14,p1,10,Burg,Burg,gegenüberliegende,Rheinfels.,140.2,140.44,240.0,137.302,142.544,mid,,Von dort hat man übrigens auch Ausblick auf die gegenüberliegende Burg Rheinfels.
+15-2::19::p1::0,15-2,15-2,19,p1,0,Dort,Dort,,haben,169.56,169.68,120.0,169.591,177.578,start,,"Dort haben Sie die Möglichkeit, Siegfrieds mechanisches Musikkabinett, das Niederwalddenkmal oder die Drosselgasse zu besuchen."
+15-2::25::p1::6,15-2,15-2,25,p1,6,den,den,in,Innenräumen,204.04,204.22,180.0,202.228,207.869,mid,,Leider ist das Rauchen sowohl in den Innenräumen als auch auf den Freidecks verboten.
+15-2::26::p1::8,15-2,15-2,26,p1,8,ist,ist,Restaurant,es,211.26,211.51,250.0,207.849,213.15,mid,,Nur in der Raucherkabine rechts hinter dem Restaurant ist es gestattet.
+15-2::16::p1::17,15-2,15-2,16,p1,17,schönsten,schönsten,der,Städte,159.36,160.14,780.0,152.077,162.205,mid,,"Über Bacharach hat schon der französische Schriftsteller Victor Hugo im 19. Jahrhundert geschrieben, dass es eine der schönsten Städte der Welt ist."
+15-2::21::p1::2,15-2,15-2,21,p1,2,wir,wir,kommen,nun,181.77,181.9,130.0,180.818,184.12,mid,,"So, kommen wir nun zum Praktischen."

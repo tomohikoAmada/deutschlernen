@@ -1,0 +1,61 @@
+key,recording_id,track_id,sentence_idx,pass_key,word_idx,word,actual_reading_hint,prev_word,next_word,start,end,duration_ms,sentence_start,sentence_end,position_in_sentence,dispute_reasons,sentence_de
+15-1_Text4::7::p1::1,15-1_Text4,text4,7,p1,1,frei.,frei,Eintritt,,34.6,34.92,320.0,34.16,34.96,end,known_case_study,Eintritt frei.
+15-1_Text4::7::p2::1,15-1_Text4,text4,7,p2,1,frei.,frei,Eintritt,,69.8,70.14,340.0,69.39,70.19,end,known_case_study,Eintritt frei.
+15-1_Text4::7::p1::0,15-1_Text4,text4,7,p1,0,Eintritt,Eintritt,,frei.,34.26,34.6,340.0,34.16,34.96,start,known_case_study,Eintritt frei.
+15-1_Text1::8::p1::4,15-1_Text1,text1,8,p1,4,"75,90","fünfundsiebzig Euro neunzig (span 1/2: 75,90 + Euro)",sind,Euro,50.69,51.63,940.0,48.98,53.31,mid,amount_word_order;known_case_study,"Für ältere Kinder sind 75,90 Euro zu zahlen."
+15-1_Text1::8::p1::5,15-1_Text1,text1,8,p1,5,Euro,Euro (spoken between 75 and 90),"75,90",zu,51.63,52.24,610.0,48.98,53.31,mid,amount_word_order;known_case_study,"Für ältere Kinder sind 75,90 Euro zu zahlen."
+15-1_Text1::8::p2::4,15-1_Text1,text1,8,p2,4,"75,90","fünfundsiebzig Euro neunzig (span 1/2: 75,90 + Euro)",sind,Euro,111.46,112.4,940.0,109.26,113.69,mid,amount_word_order;known_case_study,"Für ältere Kinder sind 75,90 Euro zu zahlen."
+15-1_Text1::8::p2::5,15-1_Text1,text1,8,p2,5,Euro,Euro (spoken between 75 and 90),"75,90",zu,112.4,113.0,600.0,109.26,113.69,mid,amount_word_order;known_case_study,"Für ältere Kinder sind 75,90 Euro zu zahlen."
+15-1_Beispiel::1::p1::1,15-1_Beispiel,beispiel,1,p1,1,willkommen,willkommen,Herzlich,bei,8.82,9.34,520.0,8.24,10.77,mid,known_case_study,Herzlich willkommen bei der Firma Günthert.
+15-1_Beispiel::1::p2::0,15-1_Beispiel,beispiel,1,p2,0,Herzlich,Herzlich,,willkommen,41.95,42.43,480.0,41.96,44.37,start,known_case_study,Herzlich willkommen bei der Firma Günthert.
+15-2::11::p1::1,15-2,15-2,11,p1,1,haben,haben,Sie,sich,111.02,111.07,50.0,110.803,114.406,mid,short_le_80ms;known_case_study,Sie haben sich für eine altbewährte Reederei entschieden.
+15-2::1::p1::1,15-2,15-2,1,p1,1,2,numeral (2),Teil,Sie,1.92,2.94,1020.0,0.751,5.554,mid,numeral;known_case_study,Teil 2 Sie hören nun einen Text.
+15-2::10::p1::16,15-2,15-2,10,p1,16,Jahr,Jahr,im,2009.,108.54,108.92,380.0,100.249,109.154,mid,known_case_study,"Sie befinden sich auf dem zurzeit neuesten Schiff der Loreley-Linie Weinand, der Loreley Elegance, gebaut im Jahr 2009."
+15-2::6::p1::4,15-2,15-2,6,p1,4,Dampferschifffahrt,Dampferschifffahrt,einer,auf,84.44,85.36,920.0,83.638,88.721,mid,known_case_study,Sie nehmen an einer Dampferschifffahrt auf dem Rhein teil.
+15-1_Beispiel::3::p2::9,15-1_Beispiel,beispiel,3,p2,9,"Uhr,",Uhr,20,freitags,50.68,51.34,660.0,47.62,53.41,mid,,"Diese sind montags bis donnerstags von 9 bis 20 Uhr, freitags von 9 bis 19 Uhr."
+15-1_Text1::1::p2::10,15-1_Text1,text1,1,p2,10,wichtigen,wichtigen,einen,Hinweis,68.7,69.12,420.0,64.77,69.96,mid,,Zum Abschluss unseres wöchentlichen Reisekuriers möchten wir Ihnen noch einen wichtigen Hinweis geben.
+15-1_Text2::6::p2::17,15-1_Text2,text2,6,p2,17,zum,zum,und,Preis,113.64,113.84,200.0,104.44,116.42,mid,,"Wir bieten Ihnen den Online-Sprachkurs „WebPass Business English“, die flexible Alternative zum Privatunterricht, für 3 Monate und zum Preis von nur 99 Euro."
+15-1_Text3::9::p1::4,15-1_Text3,text3,9,p1,4,und,und,Gewitter,Regen,42.29,42.46,170.0,40.53,43.76,mid,,Am Samstag bestimmen Gewitter und Regen das Himmelsbild.
+15-1_Text4::1::p2::7,15-1_Text4,text4,1,p2,7,Ihnen,Ihnen,unter,eine,41.74,42.08,340.0,39.37,43.59,mid,,Nun möchten wir den technisch Interessierten unter Ihnen eine Veranstaltung empfehlen.
+15-1_Text5::3::p2::3,15-1_Text5,text5,3,p2,3,alles,alles,ist,in,82.87,83.11,240.0,82.44,83.7,mid,,Bei mir ist alles in Ordnung.
+15-2::29::p1::5,15-2,15-2,29,p1,5,berühmten,berühmten,den,"Loreley-Felsen,",225.42,226.08,660.0,224.452,229.413,mid,,"Sie sehen vor sich den berühmten Loreley-Felsen, der zum UNESCO-Welterbe zählt."
+15-1_Beispiel::4::p1::3,15-1_Beispiel,beispiel,4,p1,3,die,die,jedoch,"Möglichkeit,",21.06,21.17,110.0,20.28,25.43,mid,,"Sie haben jedoch die Möglichkeit, nach dem Signalton Ihren Namen und Ihre Telefonnummer zu hinterlassen."
+15-1_Text1::1::p2::4,15-1_Text1,text1,1,p2,4,Reisekuriers,Reisekuriers,wöchentlichen,möchten,66.7,67.62,920.0,64.77,69.96,mid,,Zum Abschluss unseres wöchentlichen Reisekuriers möchten wir Ihnen noch einen wichtigen Hinweis geben.
+15-1_Text2::4::p1::7,15-1_Text2,text2,4,p1,7,wählen,wählen,"werden,",Sie,30.92,31.34,420.0,28.24,33.8,mid,,"Wollen Sie mit dem Sekretariat verbunden werden, wählen Sie die 3 oder warten Sie bitte."
+15-1_Text3::9::p2::1,15-1_Text3,text3,9,p2,1,Samstag,Samstag,Am,bestimmen,100.48,101.08,600.0,100.2,103.43,mid,,Am Samstag bestimmen Gewitter und Regen das Himmelsbild.
+15-1_Text4::7::p2::0,15-1_Text4,text4,7,p2,0,Eintritt,Eintritt,,frei.,69.48,69.8,320.0,69.39,70.19,start,known_case_study,Eintritt frei.
+15-1_Text5::2::p1::4,15-1_Text5,text5,2,p1,4,dir,dir,geht,gut.,10.04,10.19,150.0,9.35,10.57,mid,,"Ich hoffe, es geht dir gut."
+15-2::15::p1::11,15-2,15-2,15,p1,11,heute,heute,die,als,147.61,147.96,350.0,142.504,151.107,mid,,"Wir passieren ebenfalls das romantische Bacharach mit der Burg Stahleck, die heute als eine der schönsten Jugendherbergen im Rheintal gilt."
+15-1_Beispiel::4::p2::14,15-1_Beispiel,beispiel,4,p2,14,hinterlassen.,hinterlassen,zu,,58.44,59.02,580.0,53.89,59.04,end,,"Sie haben jedoch die Möglichkeit, nach dem Signalton Ihren Namen und Ihre Telefonnummer zu hinterlassen."
+15-1_Text1::1::p1::1,15-1_Text1,text1,1,p1,1,Abschluss,Abschluss,Zum,unseres,4.38,4.8,420.0,4.01,9.19,mid,,Zum Abschluss unseres wöchentlichen Reisekuriers möchten wir Ihnen noch einen wichtigen Hinweis geben.
+15-1_Text2::5::p2::2,15-1_Text2,text2,5,p2,2,sich,sich,Sie,jetzt,101.66,101.84,180.0,100.94,104.1,mid,,Sichern Sie sich jetzt Ihre Karriere am Arbeitsplatz.
+15-1_Text3::4::p2::4,15-1_Text3,text3,4,p2,4,Temperaturen,Temperaturen,die,Werte,80.3,81.06,760.0,78.64,83.15,mid,,Im Tagesverlauf erreichen die Temperaturen Werte von 8 bis 18 Grad.
+15-1_Text4::6::p2::0,15-1_Text4,text4,6,p2,0,In,In,,englischer,68.05,68.2,150.0,67.95,69.27,start,,In englischer Sprache.
+15-1_Text5::1::p1::2,15-1_Text5,text5,1,p1,2,Claudia,Claudia,"Dennis,",am,8.01,8.34,330.0,7.21,9.09,mid,,"Hallo Dennis, Claudia am Apparat."
+15-2::8::p1::1,15-2,15-2,8,p1,1,Kinder.,Kinder,Hallo,,90.79,91.29,500.0,90.562,92.003,end,,Hallo Kinder.
+15-1_Beispiel::3::p1::1,15-1_Beispiel,beispiel,3,p1,1,sind,sind,Diese,montags,14.43,14.62,190.0,14.01,19.8,mid,,"Diese sind montags bis donnerstags von 9 bis 20 Uhr, freitags von 9 bis 19 Uhr."
+15-1_Text1::1::p1::9,15-1_Text1,text1,1,p1,9,einen,einen,noch,wichtigen,7.74,7.94,200.0,4.01,9.19,mid,,Zum Abschluss unseres wöchentlichen Reisekuriers möchten wir Ihnen noch einen wichtigen Hinweis geben.
+15-1_Text2::6::p2::15,15-1_Text2,text2,6,p2,15,Monate,Monate,3,und,112.62,113.35,730.0,104.44,116.42,mid,,"Wir bieten Ihnen den Online-Sprachkurs „WebPass Business English“, die flexible Alternative zum Privatunterricht, für 3 Monate und zum Preis von nur 99 Euro."
+15-1_Text3::2::p1::18,15-1_Text3,text3,2,p1,18,Wochenende.,Wochenende,kommende,,12.7,13.38,680.0,6.31,13.43,end,,"Hören Sie jetzt das Wetter in Berlin für morgen, Donnerstag, 20. Juni, sowie die Wetterprognose für das kommende Wochenende."
+15-1_Text4::2::p2::4,15-1_Text4,text4,2,p2,4,Roboter,Roboter,meisten,in,44.92,45.24,320.0,43.95,46.67,mid,,Noch sind die meisten Roboter in der Industrie zu finden.
+15-1_Text5::2::p2::3,15-1_Text5,text5,2,p2,3,geht,geht,es,dir,81.54,81.68,140.0,80.98,82.2,mid,,"Ich hoffe, es geht dir gut."
+15-2::22::p1::1,15-2,15-2,22,p1,1,dem,dem,Auf,Dampfer,184.18,184.33,150.0,184.1,192.463,mid,,Auf dem Dampfer können Sie an der Bar Kaffee und verschiedene andere warme und kalte Getränke kaufen und sich mit einem kleinen Snack versorgen.
+15-1_Beispiel::3::p1::13,15-1_Beispiel,beispiel,3,p1,13,bis,bis,9,19,18.96,19.26,300.0,14.01,19.8,mid,,"Diese sind montags bis donnerstags von 9 bis 20 Uhr, freitags von 9 bis 19 Uhr."
+15-1_Text1::3::p1::6,15-1_Text1,text1,3,p1,6,Maßnahme,Maßnahme,eine,gegen,22.08,22.67,590.0,20.31,24.51,mid,,Es handelt sich dabei um eine Maßnahme gegen den weltweiten Kinderschmuggel.
+15-1_Text2::6::p2::16,15-1_Text2,text2,6,p2,16,und,und,Monate,zum,113.35,113.64,290.0,104.44,116.42,mid,,"Wir bieten Ihnen den Online-Sprachkurs „WebPass Business English“, die flexible Alternative zum Privatunterricht, für 3 Monate und zum Preis von nur 99 Euro."
+15-1_Text3::9::p1::0,15-1_Text3,text3,9,p1,0,Am,Am,,Samstag,40.63,40.82,190.0,40.53,43.76,start,,Am Samstag bestimmen Gewitter und Regen das Himmelsbild.
+15-1_Text4::1::p1::6,15-1_Text4,text4,1,p1,6,unter,unter,Interessierten,Ihnen,6.28,6.51,230.0,4.15,8.51,mid,,Nun möchten wir den technisch Interessierten unter Ihnen eine Veranstaltung empfehlen.
+15-1_Text5::16::p1::5,15-1_Text5,text5,16,p1,5,zu,zu,Abend,Hause.,66.07,66.14,70.0,65.06,66.65,mid,short_le_80ms,Ich bin den ganzen Abend zu Hause.
+15-2::4::p1::16,15-2,15-2,4,p1,16,Aufgaben,Aufgaben,die,11,18.23,18.74,510.0,11.296,20.901,mid,,"Wählen Sie bei jeder Aufgabe die richtige Lösung A, B oder C. Lesen Sie jetzt die Aufgaben 11 bis 15."
+15-1_Beispiel::3::p2::1,15-1_Beispiel,beispiel,3,p2,1,sind,sind,Diese,montags,47.96,48.22,260.0,47.62,53.41,mid,,"Diese sind montags bis donnerstags von 9 bis 20 Uhr, freitags von 9 bis 19 Uhr."
+15-1_Text1::1::p1::5,15-1_Text1,text1,1,p1,5,möchten,möchten,Reisekuriers,wir,6.85,7.15,300.0,4.01,9.19,mid,,Zum Abschluss unseres wöchentlichen Reisekuriers möchten wir Ihnen noch einen wichtigen Hinweis geben.
+15-1_Text2::6::p1::16,15-1_Text2,text2,6,p1,16,und,und,Monate,zum,47.74,48.0,260.0,38.8,50.78,mid,,"Wir bieten Ihnen den Online-Sprachkurs „WebPass Business English“, die flexible Alternative zum Privatunterricht, für 3 Monate und zum Preis von nur 99 Euro."
+15-1_Text3::2::p1::6,15-1_Text3,text3,2,p1,6,Berlin,Berlin,in,für,7.6,8.0,400.0,6.31,13.43,mid,,"Hören Sie jetzt das Wetter in Berlin für morgen, Donnerstag, 20. Juni, sowie die Wetterprognose für das kommende Wochenende."
+15-1_Text4::6::p1::1,15-1_Text4,text4,6,p1,1,englischer,englischer,In,Sprache.,32.97,33.5,530.0,32.73,33.97,mid,,In englischer Sprache.
+15-1_Text5::4::p2::3,15-1_Text5,text5,4,p2,3,wegen,wegen,dich,unserer,84.82,84.95,130.0,84.29,86.59,mid,,Ich rufe dich wegen unserer Verabredung am Sonntag an.
+15-2::9::p1::0,15-2,15-2,9,p1,0,Ich,Ich,,bin,91.84,92.1,260.0,91.963,100.289,start,,Ich bin Kapitän Gerd Mainzer und ich begrüße Sie hier auf der Tagesdampferfahrt von Boppard nach Rüdesheim.
+15-1_Beispiel::4::p2::8,15-1_Beispiel,beispiel,4,p2,8,Ihren,Ihren,Signalton,Namen,56.46,56.69,230.0,53.89,59.04,mid,,"Sie haben jedoch die Möglichkeit, nach dem Signalton Ihren Namen und Ihre Telefonnummer zu hinterlassen."
+15-1_Text1::6::p2::4,15-1_Text1,text1,6,p2,4,Jahre,Jahre,zwei,ist,103.9,104.32,420.0,102.63,105.75,mid,,Für Babys bis zwei Jahre ist das Dokument gratis.
+15-1_Text2::6::p1::6,15-1_Text2,text2,6,p1,6,Business,Business,„WebPass,"English“,",42.02,42.54,520.0,38.8,50.78,mid,,"Wir bieten Ihnen den Online-Sprachkurs „WebPass Business English“, die flexible Alternative zum Privatunterricht, für 3 Monate und zum Preis von nur 99 Euro."
+15-1_Text3::7::p2::1,15-1_Text3,text3,7,p2,1,zum,zum,Bis,Nachmittag,91.88,92.1,220.0,91.64,95.87,mid,,Bis zum Nachmittag steigen die Temperaturen auf Werte bis 24 Grad.
+15-1_Text4::2::p1::5,15-1_Text4,text4,2,p1,5,in,in,Roboter,der,10.11,10.2,90.0,8.72,11.45,mid,,Noch sind die meisten Roboter in der Industrie zu finden.
